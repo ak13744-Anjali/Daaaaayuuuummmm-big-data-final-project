@@ -1,0 +1,6 @@
+predicate,gemini,inkling
+civil/toxicity,lts_yield,lts
+cuad/clause,lts_yield,lts_yield
+jigsaw/threat,lts_yield,strat_al
+jigsaw/toxic,lts_yield,lts_yield
+scifact/evidence,strat_al,strat_al

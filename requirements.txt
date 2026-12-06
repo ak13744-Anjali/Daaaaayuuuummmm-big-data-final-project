@@ -1,0 +1,18 @@
+# Pipeline (pipeline/p6, tests)
+numpy
+pandas
+pyarrow
+scikit-learn
+google-genai        # Gemini teacher, needs GEMINI_API_KEY
+
+# Notebooks
+matplotlib
+tqdm
+openai              # alternative teachers in project6_study.ipynb (Inkling / Nemotron comparison)
+
+# Embedding notebooks (notebooks/embeddings, GPU recommended)
+FlagEmbedding
+torch
+transformers
+datasets
+huggingface_hub

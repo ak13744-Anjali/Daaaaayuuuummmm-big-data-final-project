@@ -1,0 +1,6 @@
+predicate,yield > strat_al (seeds of 5),yield > lts (seeds of 5)
+civil/toxicity,5,3
+cuad/clause,1,3
+jigsaw/threat,1,5
+jigsaw/toxic,5,4
+scifact/evidence,1,2
