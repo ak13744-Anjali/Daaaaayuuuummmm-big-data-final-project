@@ -1,0 +1,8 @@
+,f1,f1,f1,f1,ap,ap,ap,ap,gold_pos_found,gold_pos_found,gold_pos_found,gold_pos_found
+arm,lts,lts_yield,random,strat_al,lts,lts_yield,random,strat_al,lts,lts_yield,random,strat_al
+predicate,,,,,,,,,,,,
+civil/toxicity,0.38,0.383,0.293,0.327,0.343,0.348,0.343,0.345,826.0,842.6,159.2,229.4
+cuad/clause,0.187,0.21,0.11,0.224,0.24,0.294,0.15,0.284,77.0,81.4,17.8,94.0
+jigsaw/threat,0.112,0.135,0.056,0.137,0.432,0.439,0.222,0.395,56.2,89.4,4.2,43.6
+jigsaw/toxic,0.605,0.648,0.448,0.542,0.747,0.759,0.712,0.734,781.6,956.4,190.2,396.2
+scifact/evidence,0.204,0.217,0.119,0.231,0.139,0.136,0.067,0.152,133.6,139.6,20.2,166.4
