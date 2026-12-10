@@ -1,19 +1,45 @@
-# Big Data Final Project: cheap LLM labels for rare-positive filters (Project 6, team Dayummmm)
+# Track A: real-teacher label budgets for rare-positive filters (Big Data final project, Group 5)
 
-We study how to spend a fixed budget of LLM "teacher" labels to train a cheap proxy classifier for a semantic filter
+This branch holds **Track A** of the Group 5 final project (NYU Big Data, Project 6): proxy models for
+needle-in-a-haystack semantic filters, trained on labels from a **real LLM teacher**. Everything here (code, notebook,
+results, label caches) belongs to Track A.
+
+Track A asks how to spend a fixed budget of LLM teacher labels to train a cheap proxy classifier for a semantic filter
 (for example "this comment contains a threat"). Three samplers pick which rows the teacher labels:
 
 - **Random** (Chung et al.'s default for AI.IF)
-- **Stratified active learning** (Chung et al.)
+- **Stratified active learning** (`strat_al`, Chung et al.)
 - **LTS**, a Thompson-sampling bandit over k-means clusters (Barbosa et al.), K=10, with two rewards: the original
-  dev-AP reward (needs 500 gold dev labels) and a gold-free yield reward (share of teacher positives in the batch);
-  plus a K=20 ablation
+  dev-AP reward (`lts`, needs 500 gold dev labels) and a gold-free yield reward (`lts_yield`, share of teacher
+  positives in the batch); plus a K=20 ablation on Jigsaw threat
 
 Each arm runs on five predicates with prevalence from 0.30% to 9.58% (Jigsaw threat, SciFact evidence, CUAD
 Non-Compete, Jigsaw toxic, Civil Comments toxicity on all 1,804,874 rows), at budgets of 250 to 2,000 teacher labels,
 over 5 paired seeds. Student: logistic regression (balanced class weights) on frozen bge-small-en-v1.5 embeddings.
-Teachers: Gemini 3.5 Flash-Lite (main run) and Inkling Small (full rerun); a pilot also compares Nemotron 3 Ultra.
-Total spend: $25.61.
+Teachers: Gemini 3.5 Flash-Lite (main run, thinking minimal) and Inkling Small (full rerun); a pilot also compares
+Nemotron 3 Ultra. Total spend: $25.61.
+
+## Headline results (budget 2,000, Gemini teacher, mean over 5 seeds)
+
+| Predicate | Random AP | strat_al AP | LTS AP | LTS-yield AP | Best arm (Gemini) | Best arm (Inkling) |
+|---|---|---|---|---|---|---|
+| Jigsaw threat | 0.222 | 0.395 | 0.432 | **0.439** | lts_yield | strat_al |
+| SciFact evidence | 0.067 | **0.152** | 0.139 | 0.136 | strat_al | strat_al |
+| CUAD Non-Compete | 0.150 | 0.284 | 0.240 | **0.294** | lts_yield | lts_yield |
+| Jigsaw toxic | 0.712 | 0.734 | 0.747 | **0.759** | lts_yield | lts_yield |
+| Civil Comments toxicity | 0.343 | 0.345 | 0.343 | **0.348** | lts_yield | lts |
+
+- Both active samplers beat random on every predicate. Dev-AP LTS wins at ~9% prevalence; `strat_al` is strongest on
+  the rare predicates.
+- LTS with the gold-free yield reward beats dev-AP LTS almost everywhere and has the best AP on 4 of 5 predicates.
+  It loses only on SciFact, where positives do not cluster in embedding space.
+- The better teacher (Inkling) mainly helps the rare predicates (threat, SciFact, CUAD); toxic is flat and Civil
+  Comments is slightly worse, because the gold label definition is the ceiling there.
+- Chung et al.'s proxy-quality gate is weak in this setting and passes less often with the better teacher, so we
+  report AP first.
+
+Sources: `results/gemini_teacher/yield_check/summary_at_2000.csv` and
+`results/inkling_teacher/compare_vs_gemini/best_arm_by_ap.csv`.
 
 ## How the results were produced
 
@@ -93,7 +119,7 @@ pyarrow, matplotlib, google-genai, openai. See `requirements.txt`.
 
 ## Earlier work (kept for the record, not used by the results)
 
-Before the final study the team built a larger design: `pipeline/` (a package with checkpoints C0–C7, fault-injection
+Before the final Track A study we built a larger design: `pipeline/` (a package with checkpoints C0–C7, fault-injection
 tests and a synthetic smoke run), `docs/PIPELINE.md`, `notebooks/run_pipeline_colab.ipynb`, and separate embedding
 notebooks in `notebooks/embeddings/` with their SciFact outputs in `data/embeddings/scifact/`. On 2026-11-25 the study
 was rebuilt as the single notebook above, which recomputes all embeddings in Cell 1 (for SciFact it uses
