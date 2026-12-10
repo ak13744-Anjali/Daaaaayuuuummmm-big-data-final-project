@@ -47,6 +47,7 @@ Total spend: $25.61.
 │   └── embeddings/scifact/         earlier embeddings (pre-restart); not used by the results
 ├── pipeline/, docs/PIPELINE.md     earlier pipeline design; not used by the results
 ├── pyproject.toml, uv.lock     packages and locked versions (see "Installation and setup")
+├── LICENSE                     MIT
 └── .gitignore
 ```
 
@@ -157,6 +158,41 @@ openai. The full list is in `pyproject.toml`.
 - Per-row raw results: `results/*/results.csv` (columns: predicate, arm, seed, budget, f1, precision, recall, ap,
   gold_pos_found, teacher_pos_found, f1_proxy_eval, f1_llm, gate_pass, select_s)
 
+## References
+
+1. Y. Chung, R. Desai, J. He, Y. Xiao, T. Hottelier, Y.-L. Kom Samo, P. Khadilkar, X. Chen, S. Idicula, F. Özcan,
+   A. Halevy and Y. Papakonstantinou. 2026. [100x Cost & Latency Reduction: Performance Analysis of AI Query
+   Approximation using Lightweight Proxy Models](https://doi.org/10.1145/3802002). Proc. ACM Manag. Data 4, 3 (SIGMOD).
+2. J. Barbosa, U. Gondhali, G. Petrossian, K. Sharma, S. Chakraborty, J. Jacquet and J. Freire. 2025.
+   [A Cost-Effective LLM-based Approach to Identify Wildlife Trafficking in Online
+   Marketplaces](https://doi.org/10.1145/3725256). Proc. ACM Manag. Data (SIGMOD '25).
+3. O. Chapelle and L. Li. 2011. [An Empirical Evaluation of Thompson
+   Sampling](https://papers.nips.cc/paper_files/paper/2011/hash/e53a0a2978c28872a4505bdb51db06dc-Abstract.html).
+   NeurIPS 2011.
+4. H. Dai et al. 2024. [UQE: A Query Engine for Unstructured Databases](https://arxiv.org/abs/2407.09522). NeurIPS 2024.
+5. L. Patel et al. 2025. [Semantic Operators and Their Optimization (LOTUS)](https://arxiv.org/abs/2407.11418). PVLDB 18.
+6. C. Coleman et al. 2022. [Similarity Search for Efficient Active Learning and Search of Rare Concepts
+   (SEALS)](https://arxiv.org/abs/2007.00077). AAAI 2022.
+7. P. Lesci and A. Vlachos. 2024. [AnchorAL: Computationally Efficient Active Learning for Large and Imbalanced
+   Datasets](https://arxiv.org/abs/2404.05623). NAACL 2024.
+8. Jigsaw Toxic Comment Classification Challenge (159,571 Wikipedia comments), via Hugging Face: Track A
+   [thesofakillers/jigsaw-toxic-comment-classification-challenge](https://huggingface.co/datasets/thesofakillers/jigsaw-toxic-comment-classification-challenge),
+   Track B [tasksource/jigsaw_toxicity](https://huggingface.co/datasets/tasksource/jigsaw_toxicity) (pinned revision).
+9. Civil Comments (CC0), via Hugging Face: [google/civil_comments](https://huggingface.co/datasets/google/civil_comments).
+10. D. Hendrycks, C. Burns, A. Chen and S. Ball. 2021. [CUAD: An Expert-Annotated NLP Dataset for Legal Contract
+    Review](https://arxiv.org/abs/2103.06268). NeurIPS Datasets and Benchmarks (CC BY 4.0).
+11. SciFact, as distributed in the [BEIR](https://arxiv.org/abs/2104.08663) benchmark collection:
+    [BeIR/scifact](https://huggingface.co/datasets/BeIR/scifact).
+12. BAAI. bge-small-en-v1.5 text embedding model: [BAAI/bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5).
+13. Google. Gemini 3.5 Flash-Lite (`gemini-3.5-flash-lite`), via the [Gemini API](https://ai.google.dev/gemini-api/docs/models).
+14. K. Lang. 1995. [NewsWeeder: Learning to Filter Netnews](https://doi.org/10.1016/B978-1-55860-377-6.50048-7).
+    ICML 1995 ([20 Newsgroups](http://qwone.com/~jason/20Newsgroups/)).
+15. L. Hubert and P. Arabie. 1985. [Comparing Partitions](https://doi.org/10.1007/BF01908075). Journal of
+    Classification 2, 193–218.
+16. J. Attenberg and F. Provost. 2010. [Why Label When You Can Search? Alternatives to Active Learning for Applying
+    Human Resources to Build Classification Models Under Extreme Class Imbalance](https://doi.org/10.1145/1835804.1835859).
+    KDD 2010.
+
 ## Citation
 
 If you use this code, the label caches or the results, please cite:
@@ -171,3 +207,7 @@ If you use this code, the label caches or the results, please cite:
   url          = {https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project}
 }
 ```
+
+## License
+
+The code is released under the [MIT License](LICENSE). The datasets keep their own licenses (see References).
