@@ -15,6 +15,106 @@ over 5 paired seeds. Student: logistic regression (balanced class weights) on fr
 Teachers: Gemini 3.5 Flash-Lite (main run) and Inkling Small (full rerun); a pilot also compares Nemotron 3 Ultra.
 Total spend: $25.61.
 
+## Repository layout
+
+```
+.
+├── notebooks/
+│   ├── project6_study.ipynb        THE STUDY: cells 1–9 below, with their printed outputs
+│   ├── embeddings/                 earlier embedding notebooks; not used by the results
+│   └── run_pipeline_colab.ipynb    launcher for the earlier pipeline/ design; not used by the results
+├── results/
+│   ├── gemini_teacher/             = Drive p6/results/   (Cells 3–7)
+│   │   ├── results.csv             raw: 340 rows (85 trajectories × 4 budgets)
+│   │   ├── pilot.csv, gold_ceiling.csv
+│   │   ├── tables/                 summary.csv, paired_vs_random.csv, teacher_pilot.csv, gold_ceiling.csv
+│   │   ├── figures/                per predicate: f1, ap, positives_found, precision_recall, f1_vs_random;
+│   │   │                           overview: f1/ap at 2,000, gate pass rate, selection time
+│   │   ├── yield_check/            Cell 6: results_lts_yield.csv (80 rows), summary_at_2000.csv, paired_wins.csv
+│   │   └── teacher_compare/        Cell 7: teacher_compare.csv
+│   │   (summary.csv and paired_vs_random.csv at this level are older copies; use tables/)
+│   ├── inkling_teacher/            = Drive p6/results_inkling/   (Cells 8–9)
+│   │   ├── results.csv             raw: 420 rows (105 trajectories × 4 budgets)
+│   │   ├── pilot.csv, gold_ceiling.csv
+│   │   └── compare_vs_gemini/      summary_at_2000.csv, inkling_minus_gemini.csv, best_arm_by_ap.csv
+│   └── label_cache/
+│       ├── labels.sqlite           Gemini label cache + spend ledger (main run, pilot, yield check)
+│       ├── labels_inkling.sqlite   Inkling label cache + spend ledger (rerun)
+│       └── teacher_compare.sqlite  Inkling + Nemotron answers on the pilot rows (Cell 7)
+├── data/
+│   ├── README.md                   every Cell 1 output, its size, and why it is not in git
+│   ├── cuad_clause.json            the CUAD clause used (Non-Compete) and its definition
+│   └── embeddings/scifact/         earlier embeddings (pre-restart); not used by the results
+├── pipeline/, docs/PIPELINE.md     earlier pipeline design; not used by the results
+├── pyproject.toml, uv.lock     packages and locked versions (see "Installation and setup")
+└── .gitignore
+```
+
+## Installation and setup
+
+[uv](https://docs.astral.sh/uv/) is a tool that installs Python and every package this project needs into a private
+folder (`.venv/`) inside the repo, so nothing touches the rest of your computer. The exact versions we used are
+recorded in `uv.lock`, so everyone on the team gets the same setup.
+
+You don't need uv for Colab; see [On Colab](#on-colab) below.
+
+### 1. Install uv (once per computer)
+
+```bash
+# macOS / Linux
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Windows (PowerShell)
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+### 2. Set up the project
+
+From the repo folder:
+
+```bash
+uv sync
+```
+
+This downloads Python 3.12 (the version Colab uses) and installs everything the notebooks need: pandas,
+scikit-learn, matplotlib, the Gemini and OpenAI clients, and Jupyter. Run it again whenever someone changes the
+packages.
+
+### 3. Use it
+
+Put `uv run` in front of any command to run it with the project's Python and packages:
+
+| To... | Run |
+|---|---|
+| Open the notebooks and explore `results/` | `uv run jupyter lab` |
+| Run the pipeline tests | `uv run pytest` |
+| Run the synthetic smoke test (no API key, ~25 s) | `cd pipeline && uv run python -m tests.run_smoke` |
+
+The study notebook reads its data from Google Drive, so the full study (Cells 1–9) only runs in Colab.
+Locally you can read the notebook and its outputs, load the CSVs in `results/`, and run the tests.
+
+### Adding a package
+
+```bash
+uv add seaborn                   # add a package to the project
+uv add --group notebooks seaborn # or only for notebook use
+```
+
+Commit the updated `pyproject.toml` and `uv.lock` so the rest of the team gets it on their next `uv sync`.
+
+### Optional: embedding notebooks
+
+The notebooks in `notebooks/embeddings/` need PyTorch and FlagEmbedding (large downloads, GPU recommended):
+
+```bash
+uv sync --group embeddings
+```
+
+### On Colab
+
+Don't run `uv sync` on Colab. Colab already has most packages installed (including a GPU build of PyTorch), and the
+notebook installs the few that are missing with `!uv pip install --system ...`. Just open the notebook and run it.
+
 ## How the results were produced
 
 Everything in `results/` was produced by **one notebook, `notebooks/project6_study.ipynb`**, run top to bottom in
@@ -22,7 +122,7 @@ Google Colab (outputs are saved in the notebook). Data lives in a Google Drive f
 
 | Cell | What it does | Runtime | Cost | Writes (Drive `p6/`) | In this repo |
 |---|---|---|---|---|---|
-| 1 | Downloads Jigsaw, Civil Comments, CUAD, SciFact from Hugging Face; builds the 5 predicate tables; embeds them with bge-small (fp16, T4 GPU) | 30–60 min | $0 | `data/*.parquet`, `data/*.npy`, `data/scifact_cluster.npy`, `data/cuad_clause.json` | `data/cuad_clause.json` (the rest is too large, see below) |
+| 1 | Downloads Jigsaw, Civil Comments, CUAD, SciFact from Hugging Face; builds the 5 predicate tables; embeds them with bge-small (fp16, T4 GPU) | 30–60 min | $0 | `data/*.parquet`, `data/*.npy`, `data/scifact_cluster.npy`, `data/cuad_clause.json` | `data/cuad_clause.json` (the rest is too large, see `data/README.md`) |
 | 2 | Study code: splits, teacher + label cache, samplers, loop, evaluation (definitions only) | 1 s | $0 | | |
 | 3 | Teacher pilot on the eval sets (kappa, precision at prevalence, projected cost) | ~5 min | $0.36 | `labels.sqlite`, `results/pilot.csv` | `results/gemini_teacher/pilot.csv` |
 | 4 | Full run: 85 trajectories (5 predicates × arms × 5 seeds), plus the gold-trained ceiling | 1.5–3 h | $8.19 | `results/results.csv`, `results/gold_ceiling.csv` | `results/gemini_teacher/` |
@@ -48,63 +148,6 @@ Packages (all preinstalled in Colab except `google-genai` and `openai`, which th
 `!uv pip install --system`): torch, transformers, scikit-learn, pandas, numpy, pyarrow, matplotlib, google-genai,
 openai. The full list is in `pyproject.toml`.
 
-## Running the project with uv
-
-Locally, the project is managed with [uv](https://docs.astral.sh/uv/). Packages are listed in `pyproject.toml`,
-exact versions are locked in `uv.lock`, and `.python-version` pins Python 3.12 (the same as Colab). Install uv once
-(`curl -LsSf https://astral.sh/uv/install.sh | sh` or `brew install uv`), then from the repo root:
-
-```
-uv sync                         # create .venv: pipeline packages + notebooks + pytest
-uv sync --group embeddings      # also torch / FlagEmbedding, for notebooks/embeddings
-uv run jupyter lab              # open notebooks/project6_study.ipynb in the project environment
-uv run pytest                   # pipeline fault-injection tests
-cd pipeline && uv run python -m tests.run_smoke   # synthetic smoke run, expect 146 PASS, 0 FAIL
-```
-
-`uv run` always uses the project's `.venv`, so there is no need to activate it. To add a package, run
-`uv add <pkg>` (or `uv add --group notebooks <pkg>`) and commit both `pyproject.toml` and `uv.lock`. If you need a
-plain pip file, `uv export --no-hashes --format requirements-txt > requirements.txt` generates one from the lock.
-
-On Colab, do not run `uv sync`: the notebook kernel uses Colab's system Python, and installing the locked versions
-would replace Colab's GPU build of torch. The notebooks install only the packages Colab lacks, with
-`!uv pip install --system`.
-
-## Repository layout
-
-```
-.
-├── notebooks/
-│   ├── project6_study.ipynb        THE STUDY: cells 1–9 above, with their printed outputs
-│   ├── embeddings/                 earlier embedding notebooks (pre-restart, see "Earlier work"); not used by the results
-│   └── run_pipeline_colab.ipynb    launcher for the earlier pipeline/ design; not used by the results
-├── results/
-│   ├── gemini_teacher/             = Drive p6/results/   (Cells 3–7)
-│   │   ├── results.csv             raw: 340 rows (85 trajectories × 4 budgets)
-│   │   ├── pilot.csv, gold_ceiling.csv
-│   │   ├── tables/                 summary.csv, paired_vs_random.csv, teacher_pilot.csv, gold_ceiling.csv
-│   │   ├── figures/                per predicate: f1, ap, positives_found, precision_recall, f1_vs_random;
-│   │   │                           overview: f1/ap at 2,000, gate pass rate, selection time
-│   │   ├── yield_check/            Cell 6: results_lts_yield.csv (80 rows), summary_at_2000.csv, paired_wins.csv
-│   │   └── teacher_compare/        Cell 7: teacher_compare.csv
-│   │   (summary.csv and paired_vs_random.csv at this level are older copies; use tables/)
-│   ├── inkling_teacher/            = Drive p6/results_inkling/   (Cells 8–9)
-│   │   ├── results.csv             raw: 420 rows (105 trajectories × 4 budgets)
-│   │   ├── pilot.csv, gold_ceiling.csv
-│   │   └── compare_vs_gemini/      summary_at_2000.csv, inkling_minus_gemini.csv, best_arm_by_ap.csv
-│   └── label_cache/
-│       ├── labels.sqlite           Gemini label cache + spend ledger (main run, pilot, yield check)
-│       ├── labels_inkling.sqlite   Inkling label cache + spend ledger (rerun)
-│       └── teacher_compare.sqlite  Inkling + Nemotron answers on the pilot rows (Cell 7)
-├── data/
-│   ├── README.md                   every Cell 1 output, its size, and why it is not in git
-│   ├── cuad_clause.json            the CUAD clause used (Non-Compete) and its definition
-│   └── embeddings/scifact/         earlier embeddings (pre-restart); not used by the results
-├── pipeline/, docs/PIPELINE.md     earlier design (see "Earlier work"); not used by the results
-├── pyproject.toml, uv.lock     packages and locked versions (see "Running the project with uv")
-└── .gitignore
-```
-
 ## Where to look for results
 
 - Headline tables: `results/gemini_teacher/tables/summary.csv` (mean ± sd per predicate, arm and budget) and
@@ -113,14 +156,6 @@ would replace Colab's GPU build of torch. The notebooks install only the package
 - Teacher comparison: `results/gemini_teacher/teacher_compare/` and `results/inkling_teacher/compare_vs_gemini/`
 - Per-row raw results: `results/*/results.csv` (columns: predicate, arm, seed, budget, f1, precision, recall, ap,
   gold_pos_found, teacher_pos_found, f1_proxy_eval, f1_llm, gate_pass, select_s)
-
-## Earlier work (kept for the record, not used by the results)
-
-Before the final study the team built a larger design: `pipeline/` (a package with checkpoints C0–C7, fault-injection
-tests and a synthetic smoke run), `docs/PIPELINE.md`, `notebooks/run_pipeline_colab.ipynb`, and separate embedding
-notebooks in `notebooks/embeddings/` with their SciFact outputs in `data/embeddings/scifact/`. On 2026-11-25 the study
-was rebuilt as the single notebook above, which recomputes all embeddings in Cell 1 (for SciFact it uses
-claim–abstract pair features, not these per-document vectors). Nothing in `results/` comes from these files.
 
 ## Citation
 
