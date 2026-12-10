@@ -70,8 +70,22 @@ except the one-call model probe in Cell 2.
 3. Add Colab secrets `BIG_DATA` (Gemini API key) and, for Cells 7–9, `OPENROUTER` (OpenRouter key). Never commit keys.
 4. Run Cells 2–9 in order. In a fresh session, run `drive.mount` before Cell 2.
 
-Packages (all preinstalled in Colab except `google-genai`): torch, transformers, scikit-learn, pandas, numpy,
-pyarrow, matplotlib, google-genai, openai. See `requirements.txt`.
+Packages (all preinstalled in Colab except `google-genai` and `openai`, which the notebook installs with
+`!uv pip install --system`): torch, transformers, scikit-learn, pandas, numpy, pyarrow, matplotlib, google-genai,
+openai. The full list is in `pyproject.toml`.
+
+### Run locally with uv
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then from this folder:
+
+```bash
+uv sync               # Python 3.12 and all dependencies, pinned in uv.lock
+uv run jupyter lab    # open the notebooks
+uv run pytest         # pipeline tests
+```
+
+For the GPU embedding notebooks in `notebooks/embeddings/`, use `uv sync --group embeddings`. Do not run `uv sync`
+on Colab: it would replace Colab's GPU build of PyTorch.
 
 ## Repository layout
 
@@ -104,7 +118,7 @@ pyarrow, matplotlib, google-genai, openai. See `requirements.txt`.
 │   ├── cuad_clause.json            the CUAD clause used (Non-Compete) and its definition
 │   └── embeddings/scifact/         earlier embeddings (pre-restart); not used by the results
 ├── pipeline/, docs/PIPELINE.md     earlier design (see "Earlier work"); not used by the results
-├── requirements.txt
+├── pyproject.toml, uv.lock         dependencies (see "Run locally with uv")
 └── .gitignore
 ```
 

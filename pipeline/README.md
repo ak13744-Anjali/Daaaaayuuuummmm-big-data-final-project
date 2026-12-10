@@ -11,9 +11,9 @@ Start with **[PIPELINE.md](../docs/PIPELINE.md)**. It is the full design: diagra
 
 ## Quick check
 ```bash
-pip install numpy pandas pyarrow scikit-learn google-genai
+uv sync                            # from the repo root
 cd pipeline
-python -m tests.test_harness    # expect: all fault-injection tests passed
-python -m tests.run_smoke       # expect: 146 PASS, 0 FAIL
+uv run python -m tests.test_harness    # expect: all fault-injection tests passed
+uv run python -m tests.run_smoke       # expect: 146 PASS, 0 FAIL
 ```
 The Gemini teacher needs `GEMINI_API_KEY`. The first real run is jigsaw/threat to the C5 teacher pilot (see "How to run" in PIPELINE.md).

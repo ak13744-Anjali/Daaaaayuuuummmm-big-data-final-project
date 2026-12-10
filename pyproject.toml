@@ -1,0 +1,43 @@
+[project]
+name = "project6"
+version = "0.1.0"
+description = "Project 6: proxy models for needle-in-a-haystack semantic filters (team Dayummmm)"
+readme = "README.md"
+requires-python = ">=3.10"
+# Pipeline (pipeline/p6, tests)
+dependencies = [
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "scikit-learn",
+    "google-genai",   # Gemini teacher, needs GEMINI_API_KEY
+]
+
+[dependency-groups]
+# Notebooks (project6_study.ipynb)
+notebooks = [
+    "matplotlib",
+    "tqdm",
+    "openai",         # alternative teachers (Inkling / Nemotron comparison)
+    "ipykernel",
+    "jupyterlab",
+]
+# Embedding notebooks (notebooks/embeddings, GPU recommended)
+embeddings = [
+    "FlagEmbedding",
+    "torch",
+    "transformers",
+    "datasets",
+    "huggingface_hub",
+]
+dev = [
+    "pytest",
+]
+
+[tool.uv]
+package = false
+default-groups = ["dev", "notebooks"]
+
+[tool.pytest.ini_options]
+testpaths = ["pipeline/tests"]
+pythonpath = ["pipeline"]
