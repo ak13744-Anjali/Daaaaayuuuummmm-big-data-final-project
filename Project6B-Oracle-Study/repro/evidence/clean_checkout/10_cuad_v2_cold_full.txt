@@ -1,0 +1,41 @@
+Token indices sequence length is longer than the specified maximum sequence length for this model (778 > 512). Running this sequence through the model will result in indexing errors
+CUAD: pool N=17121 (prev 0.0224) test N=7977 (prev 0.0273)
+embeddings: {'embed_pool_s': 584.3991972499061, 'embed_test_s': 297.87979687494226, 'pool_rows': 17121, 'test_rows': 7977}
+  pool_prev(deployment)=0.02243  test_prev=0.02733 -> F1_pi computed at POOL prevalence
+
+[1/5] S2 (eligibility first) ...
+  S2 F1_pi@1000 per paraphrase: [0.2337, 0.2265, 0.2433]
+  median = 0.23369547686299602 ; eligibility floor 0.25 -> INELIGIBLE
+
+[2/5] S0 x20 ...
+[3/5] S1 x3 ...
+[4/5] S3 x10x3 ...
+[5/5] FAST-LTS x10x3 ...
+
+=== CUAD v2 verdict ===
+  pool_prev=0.02243  S2 F1_pi@1000 per paraphrase=[0.2337, 0.2265, 0.2433]
+  median=0.2337  floor=0.25  -> H2 NOT TESTED — INELIGIBLE (median S2 F1_pi@1000 0.2337 < 0.25 at pool prevalence)
+    q1_plain: div Δ=+0.0000 CI[+0.0000,+0.0000] | F1π Δ@1000=+0.0233 CI[-0.0164,+0.0634]  (descriptive; H2 not tested)
+    q2_scope: div Δ=-0.0417 CI[-0.0667,-0.0167] | F1π Δ@1000=+0.0176 CI[-0.0218,+0.0589]  (descriptive; H2 not tested)
+    q3_legal: div Δ=-0.0333 CI[-0.0583,-0.0083] | F1π Δ@1000=+0.0053 CI[-0.0345,+0.0483]  (descriptive; H2 not tested)
+
+-> <scratch>/work/results/cuad_v2  (4997s)
+     4999.74 real      5478.09 user       536.62 sys
+           935673856  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2613167  page reclaims
+                5831  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  23  messages sent
+                  57  messages received
+                   0  signals received
+               10591  voluntary context switches
+             8512561  involuntary context switches
+      51692953052802  instructions retired
+      15291012009237  cycles elapsed
+           844252864  peak memory footprint
+RC=0

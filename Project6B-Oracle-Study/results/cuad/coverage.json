@@ -1,0 +1,4865 @@
+{
+  "dataset": "cuad",
+  "positive_kinds": [
+    "Non-Compete",
+    "Exclusivity",
+    "No-Solicit Of Customers"
+  ],
+  "n_kinds": 3,
+  "pool_positive_items": 408,
+  "pool_kind_counts": {
+    "Non-Compete": 153,
+    "Exclusivity": 227,
+    "No-Solicit Of Customers": 118
+  },
+  "by_method": {
+    "S0": [
+      {
+        "query_id": null,
+        "seed": 0,
+        "budget": 100,
+        "n_positive_items": 4,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.7547653506033232,
+        "coverage_minus_expected": -0.5570363704238508,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 0
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 0,
+        "budget": 250,
+        "n_positive_items": 7,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.4602329762891006,
+        "coverage_minus_expected": 0.12900386383667772,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 0,
+        "budget": 500,
+        "n_positive_items": 15,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.7047973432601427,
+        "coverage_minus_expected": 0.006104278477764513,
+        "per_kind_counts": {
+          "Non-Compete": 4,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 4
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 0,
+        "budget": 1000,
+        "n_positive_items": 28,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9053750439747414,
+        "coverage_minus_expected": 4.843701258439026e-05,
+        "per_kind_counts": {
+          "Non-Compete": 11,
+          "Exclusivity": 15,
+          "No-Solicit Of Customers": 8
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 1,
+        "budget": 100,
+        "n_positive_items": 5,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.729838563103603,
+        "coverage_minus_expected": 0.2902235964614066,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 1,
+        "budget": 250,
+        "n_positive_items": 11,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.813983887695534,
+        "coverage_minus_expected": 0.027463347681602635,
+        "per_kind_counts": {
+          "Non-Compete": 7,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 4
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 1,
+        "budget": 500,
+        "n_positive_items": 15,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8196928733480298,
+        "coverage_minus_expected": 0.006104278477764513,
+        "per_kind_counts": {
+          "Non-Compete": 9,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 4
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 1,
+        "budget": 1000,
+        "n_positive_items": 23,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8055054518879445,
+        "coverage_minus_expected": 0.0003123987441511211,
+        "per_kind_counts": {
+          "Non-Compete": 13,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 2,
+        "budget": 100,
+        "n_positive_items": 5,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.7494592739972052,
+        "coverage_minus_expected": 0.2902235964614066,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 2,
+        "budget": 250,
+        "n_positive_items": 9,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9069066786738817,
+        "coverage_minus_expected": 0.05902837207066458,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 2,
+        "budget": 500,
+        "n_positive_items": 16,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.992374826333642,
+        "coverage_minus_expected": 0.004204567972927897,
+        "per_kind_counts": {
+          "Non-Compete": 6,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 7
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 2,
+        "budget": 1000,
+        "n_positive_items": 29,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9213427123181535,
+        "coverage_minus_expected": 3.32977720653993e-05,
+        "per_kind_counts": {
+          "Non-Compete": 10,
+          "Exclusivity": 16,
+          "No-Solicit Of Customers": 10
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 3,
+        "budget": 100,
+        "n_positive_items": 3,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.8898815748423097,
+        "coverage_minus_expected": -0.31241799015620453,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 0
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 3,
+        "budget": 250,
+        "n_positive_items": 8,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.336573541485641,
+        "coverage_minus_expected": 0.08703061151084324,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 6,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 3,
+        "budget": 500,
+        "n_positive_items": 16,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.7728210020950432,
+        "coverage_minus_expected": 0.004204567972927897,
+        "per_kind_counts": {
+          "Non-Compete": 8,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 3,
+        "budget": 1000,
+        "n_positive_items": 37,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.7154034067873916,
+        "coverage_minus_expected": 1.6066190875463349e-06,
+        "per_kind_counts": {
+          "Non-Compete": 16,
+          "Exclusivity": 20,
+          "No-Solicit Of Customers": 6
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 4,
+        "budget": 100,
+        "n_positive_items": 3,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.82842712474619,
+        "coverage_minus_expected": 0.6875820098437955,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 4,
+        "budget": 250,
+        "n_positive_items": 5,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9999999999999996,
+        "coverage_minus_expected": 0.2902235964614066,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 2
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 4,
+        "budget": 500,
+        "n_positive_items": 11,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.937492502324356,
+        "coverage_minus_expected": 0.027463347681602635,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 4
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 4,
+        "budget": 1000,
+        "n_positive_items": 22,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.964341495935453,
+        "coverage_minus_expected": 0.0004529063590483773,
+        "per_kind_counts": {
+          "Non-Compete": 8,
+          "Exclusivity": 11,
+          "No-Solicit Of Customers": 8
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 5,
+        "budget": 100,
+        "n_positive_items": 5,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.381101577952299,
+        "coverage_minus_expected": 0.2902235964614066,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 5,
+        "budget": 250,
+        "n_positive_items": 6,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6004900059896596,
+        "coverage_minus_expected": 0.19257944128864946,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 5,
+        "budget": 500,
+        "n_positive_items": 12,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.745874928063433,
+        "coverage_minus_expected": 0.018808871989717257,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 5,
+        "budget": 1000,
+        "n_positive_items": 27,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8898482033797173,
+        "coverage_minus_expected": 7.040649695966295e-05,
+        "per_kind_counts": {
+          "Non-Compete": 11,
+          "Exclusivity": 14,
+          "No-Solicit Of Customers": 7
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 6,
+        "budget": 100,
+        "n_positive_items": 3,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.8898815748423097,
+        "coverage_minus_expected": -0.31241799015620453,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 0
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 6,
+        "budget": 250,
+        "n_positive_items": 6,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.8898815748423097,
+        "coverage_minus_expected": -0.8074205587113505,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 0
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 6,
+        "budget": 500,
+        "n_positive_items": 12,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6934836324728195,
+        "coverage_minus_expected": 0.018808871989717257,
+        "per_kind_counts": {
+          "Non-Compete": 6,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 2
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 6,
+        "budget": 1000,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.823040807253888,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 11,
+          "Exclusivity": 12,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 7,
+        "budget": 100,
+        "n_positive_items": 3,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.7547653506033232,
+        "coverage_minus_expected": -0.31241799015620453,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 7,
+        "budget": 250,
+        "n_positive_items": 9,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.568567607415555,
+        "coverage_minus_expected": 0.05902837207066458,
+        "per_kind_counts": {
+          "Non-Compete": 5,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 7,
+        "budget": 500,
+        "n_positive_items": 15,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.606479030434107,
+        "coverage_minus_expected": 0.006104278477764513,
+        "per_kind_counts": {
+          "Non-Compete": 9,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 2
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 7,
+        "budget": 1000,
+        "n_positive_items": 25,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.719960955254686,
+        "coverage_minus_expected": 0.00014846399514434339,
+        "per_kind_counts": {
+          "Non-Compete": 10,
+          "Exclusivity": 16,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 8,
+        "budget": 100,
+        "n_positive_items": 2,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9999999999999996,
+        "coverage_minus_expected": 1.0909572674277572,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 8,
+        "budget": 250,
+        "n_positive_items": 6,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.971004096610006,
+        "coverage_minus_expected": 0.19257944128864946,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 4
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 8,
+        "budget": 500,
+        "n_positive_items": 12,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9119433402881127,
+        "coverage_minus_expected": 0.018808871989717257,
+        "per_kind_counts": {
+          "Non-Compete": 7,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 7
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 8,
+        "budget": 1000,
+        "n_positive_items": 27,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9974302973567264,
+        "coverage_minus_expected": 7.040649695966295e-05,
+        "per_kind_counts": {
+          "Non-Compete": 12,
+          "Exclusivity": 11,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 9,
+        "budget": 100,
+        "n_positive_items": 3,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.8898815748423097,
+        "coverage_minus_expected": -0.31241799015620453,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 0
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 9,
+        "budget": 250,
+        "n_positive_items": 8,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.951151785867524,
+        "coverage_minus_expected": 0.08703061151084324,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 9,
+        "budget": 500,
+        "n_positive_items": 14,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.784111521385869,
+        "coverage_minus_expected": 0.008870790824423214,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 9,
+        "budget": 1000,
+        "n_positive_items": 31,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.913225590207984,
+        "coverage_minus_expected": 1.5696734612546948e-05,
+        "per_kind_counts": {
+          "Non-Compete": 9,
+          "Exclusivity": 16,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 10,
+        "budget": 100,
+        "n_positive_items": 3,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.7547653506033232,
+        "coverage_minus_expected": -0.31241799015620453,
+        "per_kind_counts": {
+          "Non-Compete": 0,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 10,
+        "budget": 250,
+        "n_positive_items": 6,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6004900059896596,
+        "coverage_minus_expected": 0.19257944128864946,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 4
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 10,
+        "budget": 500,
+        "n_positive_items": 10,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9744515192128187,
+        "coverage_minus_expected": 0.04019953079079164,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 4
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 10,
+        "budget": 1000,
+        "n_positive_items": 22,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9999999999999996,
+        "coverage_minus_expected": 0.0004529063590483773,
+        "per_kind_counts": {
+          "Non-Compete": 9,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 9
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 11,
+        "budget": 100,
+        "n_positive_items": 4,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.82842712474619,
+        "coverage_minus_expected": 0.4429636295761492,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 11,
+        "budget": 250,
+        "n_positive_items": 5,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9999999999999996,
+        "coverage_minus_expected": 0.2902235964614066,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 2
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 11,
+        "budget": 500,
+        "n_positive_items": 12,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8717458874925876,
+        "coverage_minus_expected": 0.018808871989717257,
+        "per_kind_counts": {
+          "Non-Compete": 6,
+          "Exclusivity": 6,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 11,
+        "budget": 1000,
+        "n_positive_items": 21,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8602627021414397,
+        "coverage_minus_expected": 0.0006564569365639095,
+        "per_kind_counts": {
+          "Non-Compete": 11,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 12,
+        "budget": 100,
+        "n_positive_items": 4,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8717458874925876,
+        "coverage_minus_expected": 0.4429636295761492,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 12,
+        "budget": 250,
+        "n_positive_items": 6,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6004900059896596,
+        "coverage_minus_expected": 0.19257944128864946,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 12,
+        "budget": 500,
+        "n_positive_items": 11,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2795070569547775,
+        "coverage_minus_expected": 0.027463347681602635,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 12,
+        "budget": 1000,
+        "n_positive_items": 25,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.690047357268725,
+        "coverage_minus_expected": 0.00014846399514434339,
+        "per_kind_counts": {
+          "Non-Compete": 10,
+          "Exclusivity": 17,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 13,
+        "budget": 100,
+        "n_positive_items": 1,
+        "normalised_coverage": 0.3333333333333333,
+        "effective_n_kinds": 1.0,
+        "coverage_minus_expected": -0.22058823529420435,
+        "per_kind_counts": {
+          "Non-Compete": 0,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 0
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 13,
+        "budget": 250,
+        "n_positive_items": 3,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.82842712474619,
+        "coverage_minus_expected": 0.6875820098437955,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 13,
+        "budget": 500,
+        "n_positive_items": 7,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5520279242808916,
+        "coverage_minus_expected": 0.12900386383667772,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 13,
+        "budget": 1000,
+        "n_positive_items": 21,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8242420241723645,
+        "coverage_minus_expected": 0.0006564569365639095,
+        "per_kind_counts": {
+          "Non-Compete": 6,
+          "Exclusivity": 13,
+          "No-Solicit Of Customers": 7
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 14,
+        "budget": 100,
+        "n_positive_items": 1,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9999999999999996,
+        "coverage_minus_expected": 1.7794117647057957,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 14,
+        "budget": 250,
+        "n_positive_items": 5,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.951151785867524,
+        "coverage_minus_expected": 0.2902235964614066,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 14,
+        "budget": 500,
+        "n_positive_items": 12,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.796571399569067,
+        "coverage_minus_expected": 0.018808871989717257,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 6
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 14,
+        "budget": 1000,
+        "n_positive_items": 31,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8676180536850797,
+        "coverage_minus_expected": 1.5696734612546948e-05,
+        "per_kind_counts": {
+          "Non-Compete": 9,
+          "Exclusivity": 19,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 15,
+        "budget": 100,
+        "n_positive_items": 3,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.82842712474619,
+        "coverage_minus_expected": 0.6875820098437955,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 2
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 15,
+        "budget": 250,
+        "n_positive_items": 5,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.729838563103603,
+        "coverage_minus_expected": 0.2902235964614066,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 15,
+        "budget": 500,
+        "n_positive_items": 16,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.765342095764147,
+        "coverage_minus_expected": 0.004204567972927897,
+        "per_kind_counts": {
+          "Non-Compete": 4,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 15,
+        "budget": 1000,
+        "n_positive_items": 28,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6068099102291056,
+        "coverage_minus_expected": 4.843701258439026e-05,
+        "per_kind_counts": {
+          "Non-Compete": 5,
+          "Exclusivity": 19,
+          "No-Solicit Of Customers": 9
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 16,
+        "budget": 100,
+        "n_positive_items": 3,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8717458874925876,
+        "coverage_minus_expected": 0.6875820098437955,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 16,
+        "budget": 250,
+        "n_positive_items": 4,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9999999999999996,
+        "coverage_minus_expected": 0.4429636295761492,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 2
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 16,
+        "budget": 500,
+        "n_positive_items": 10,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.889097705629067,
+        "coverage_minus_expected": 0.04019953079079164,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 6,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 16,
+        "budget": 1000,
+        "n_positive_items": 18,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8108644252762653,
+        "coverage_minus_expected": 0.001998689329253178,
+        "per_kind_counts": {
+          "Non-Compete": 4,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 10
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 17,
+        "budget": 100,
+        "n_positive_items": 5,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.7494592739972052,
+        "coverage_minus_expected": 0.2902235964614066,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 2
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 17,
+        "budget": 250,
+        "n_positive_items": 8,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.971004096610006,
+        "coverage_minus_expected": 0.08703061151084324,
+        "per_kind_counts": {
+          "Non-Compete": 4,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 3
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 17,
+        "budget": 500,
+        "n_positive_items": 15,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.872267013585745,
+        "coverage_minus_expected": 0.006104278477764513,
+        "per_kind_counts": {
+          "Non-Compete": 4,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 17,
+        "budget": 1000,
+        "n_positive_items": 22,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.861206870801364,
+        "coverage_minus_expected": 0.0004529063590483773,
+        "per_kind_counts": {
+          "Non-Compete": 7,
+          "Exclusivity": 12,
+          "No-Solicit Of Customers": 6
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 18,
+        "budget": 100,
+        "n_positive_items": 0,
+        "normalised_coverage": 0.0,
+        "effective_n_kinds": 0.0,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 0,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 0
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 18,
+        "budget": 250,
+        "n_positive_items": 2,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.8898815748423097,
+        "coverage_minus_expected": 0.09095726742775723,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 18,
+        "budget": 500,
+        "n_positive_items": 6,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.941713421083178,
+        "coverage_minus_expected": 0.19257944128864946,
+        "per_kind_counts": {
+          "Non-Compete": 2,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 2
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 18,
+        "budget": 1000,
+        "n_positive_items": 14,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9213427123181535,
+        "coverage_minus_expected": 0.008870790824423214,
+        "per_kind_counts": {
+          "Non-Compete": 5,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 19,
+        "budget": 100,
+        "n_positive_items": 2,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 2.0,
+        "coverage_minus_expected": 0.09095726742775723,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 0
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 19,
+        "budget": 250,
+        "n_positive_items": 4,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.82842712474619,
+        "coverage_minus_expected": 0.4429636295761492,
+        "per_kind_counts": {
+          "Non-Compete": 1,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 1
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 19,
+        "budget": 500,
+        "n_positive_items": 10,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9744515192128187,
+        "coverage_minus_expected": 0.04019953079079164,
+        "per_kind_counts": {
+          "Non-Compete": 3,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 4
+        }
+      },
+      {
+        "query_id": null,
+        "seed": 19,
+        "budget": 1000,
+        "n_positive_items": 20,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8592854510668007,
+        "coverage_minus_expected": 0.0009513828092537757,
+        "per_kind_counts": {
+          "Non-Compete": 5,
+          "Exclusivity": 11,
+          "No-Solicit Of Customers": 8
+        }
+      }
+    ],
+    "S1": [
+      {
+        "query_id": "q1_plain",
+        "seed": null,
+        "budget": 100,
+        "n_positive_items": 13,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.1233067957605125,
+        "coverage_minus_expected": 0.012906971010958834,
+        "per_kind_counts": {
+          "Non-Compete": 12,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 4
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": null,
+        "budget": 250,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.817371291837919,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 16,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 9
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": null,
+        "budget": 500,
+        "n_positive_items": 40,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8478423897616816,
+        "coverage_minus_expected": 5.064756383177382e-07,
+        "per_kind_counts": {
+          "Non-Compete": 26,
+          "Exclusivity": 12,
+          "No-Solicit Of Customers": 16
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": null,
+        "budget": 1000,
+        "n_positive_items": 71,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9651551017294393,
+        "coverage_minus_expected": 1.6577850203702837e-12,
+        "per_kind_counts": {
+          "Non-Compete": 39,
+          "Exclusivity": 28,
+          "No-Solicit Of Customers": 29
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": null,
+        "budget": 100,
+        "n_positive_items": 14,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.4073464893015086,
+        "coverage_minus_expected": 0.008870790824423214,
+        "per_kind_counts": {
+          "Non-Compete": 12,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 5
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": null,
+        "budget": 250,
+        "n_positive_items": 29,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.773456493393458,
+        "coverage_minus_expected": 3.32977720653993e-05,
+        "per_kind_counts": {
+          "Non-Compete": 20,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 9
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": null,
+        "budget": 500,
+        "n_positive_items": 48,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.847562604352805,
+        "coverage_minus_expected": 2.2092641049908934e-08,
+        "per_kind_counts": {
+          "Non-Compete": 31,
+          "Exclusivity": 14,
+          "No-Solicit Of Customers": 20
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": null,
+        "budget": 1000,
+        "n_positive_items": 75,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.93206226517196,
+        "coverage_minus_expected": 2.9265478929119126e-13,
+        "per_kind_counts": {
+          "Non-Compete": 42,
+          "Exclusivity": 25,
+          "No-Solicit Of Customers": 31
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": null,
+        "budget": 100,
+        "n_positive_items": 12,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.9843952490181156,
+        "coverage_minus_expected": -0.9811911280102827,
+        "per_kind_counts": {
+          "Non-Compete": 9,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 7
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": null,
+        "budget": 250,
+        "n_positive_items": 21,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5685676074155555,
+        "coverage_minus_expected": 0.0006564569365639095,
+        "per_kind_counts": {
+          "Non-Compete": 15,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 12
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": null,
+        "budget": 500,
+        "n_positive_items": 36,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.837166331746523,
+        "coverage_minus_expected": 2.3552675116889077e-06,
+        "per_kind_counts": {
+          "Non-Compete": 23,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 15
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": null,
+        "budget": 1000,
+        "n_positive_items": 61,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.927478374537465,
+        "coverage_minus_expected": 1.1330136828746618e-10,
+        "per_kind_counts": {
+          "Non-Compete": 33,
+          "Exclusivity": 19,
+          "No-Solicit Of Customers": 28
+        }
+      }
+    ],
+    "S2": [
+      {
+        "query_id": "q1_plain",
+        "seed": null,
+        "budget": 100,
+        "n_positive_items": 39,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2562134720004194,
+        "coverage_minus_expected": 7.450450127954866e-07,
+        "per_kind_counts": {
+          "Non-Compete": 31,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 25
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": null,
+        "budget": 250,
+        "n_positive_items": 90,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.428613048342396,
+        "coverage_minus_expected": 4.440892098500626e-16,
+        "per_kind_counts": {
+          "Non-Compete": 69,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 51
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": null,
+        "budget": 500,
+        "n_positive_items": 148,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.919080049166454,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 89,
+          "Exclusivity": 50,
+          "No-Solicit Of Customers": 66
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": null,
+        "budget": 1000,
+        "n_positive_items": 234,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9650858241505236,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 105,
+          "Exclusivity": 118,
+          "No-Solicit Of Customers": 81
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": null,
+        "budget": 100,
+        "n_positive_items": 37,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2062855508239183,
+        "coverage_minus_expected": 1.6066190875463349e-06,
+        "per_kind_counts": {
+          "Non-Compete": 32,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 18
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": null,
+        "budget": 250,
+        "n_positive_items": 76,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3866079414557193,
+        "coverage_minus_expected": 1.8918200339612667e-13,
+        "per_kind_counts": {
+          "Non-Compete": 61,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 42
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": null,
+        "budget": 500,
+        "n_positive_items": 159,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.952746004571532,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 90,
+          "Exclusivity": 59,
+          "No-Solicit Of Customers": 68
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": null,
+        "budget": 1000,
+        "n_positive_items": 236,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.960010615464095,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 104,
+          "Exclusivity": 120,
+          "No-Solicit Of Customers": 80
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": null,
+        "budget": 100,
+        "n_positive_items": 33,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.122124616317596,
+        "coverage_minus_expected": 7.372530725024973e-06,
+        "per_kind_counts": {
+          "Non-Compete": 30,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 19
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": null,
+        "budget": 250,
+        "n_positive_items": 80,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5195634296967064,
+        "coverage_minus_expected": 3.241851231905457e-14,
+        "per_kind_counts": {
+          "Non-Compete": 63,
+          "Exclusivity": 11,
+          "No-Solicit Of Customers": 44
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": null,
+        "budget": 500,
+        "n_positive_items": 159,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9344320963930657,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 94,
+          "Exclusivity": 57,
+          "No-Solicit Of Customers": 68
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": null,
+        "budget": 1000,
+        "n_positive_items": 237,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9583608609619083,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 105,
+          "Exclusivity": 121,
+          "No-Solicit Of Customers": 80
+        }
+      }
+    ],
+    "S3": [
+      {
+        "query_id": "q1_plain",
+        "seed": 0,
+        "budget": 100,
+        "n_positive_items": 26,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.987031523038424,
+        "coverage_minus_expected": 0.00010227042497890082,
+        "per_kind_counts": {
+          "Non-Compete": 13,
+          "Exclusivity": 12,
+          "No-Solicit Of Customers": 15
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 0,
+        "budget": 250,
+        "n_positive_items": 67,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.927356189032702,
+        "coverage_minus_expected": 9.15001407975069e-12,
+        "per_kind_counts": {
+          "Non-Compete": 43,
+          "Exclusivity": 25,
+          "No-Solicit Of Customers": 32
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 0,
+        "budget": 500,
+        "n_positive_items": 129,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9311912521739814,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 77,
+          "Exclusivity": 45,
+          "No-Solicit Of Customers": 61
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 0,
+        "budget": 1000,
+        "n_positive_items": 211,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.979274581414035,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 98,
+          "Exclusivity": 101,
+          "No-Solicit Of Customers": 77
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 1,
+        "budget": 100,
+        "n_positive_items": 21,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9970397790124674,
+        "coverage_minus_expected": 0.0006564569365639095,
+        "per_kind_counts": {
+          "Non-Compete": 11,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 1,
+        "budget": 250,
+        "n_positive_items": 73,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8175523622409355,
+        "coverage_minus_expected": 6.989964163039986e-13,
+        "per_kind_counts": {
+          "Non-Compete": 50,
+          "Exclusivity": 20,
+          "No-Solicit Of Customers": 36
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 1,
+        "budget": 500,
+        "n_positive_items": 128,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.918161875851082,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 79,
+          "Exclusivity": 44,
+          "No-Solicit Of Customers": 60
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 1,
+        "budget": 1000,
+        "n_positive_items": 196,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.980857730431919,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 86,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 2,
+        "budget": 100,
+        "n_positive_items": 25,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.93145080710268,
+        "coverage_minus_expected": 0.00014846399514434339,
+        "per_kind_counts": {
+          "Non-Compete": 15,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 17
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 2,
+        "budget": 250,
+        "n_positive_items": 74,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5653974279264253,
+        "coverage_minus_expected": 4.5297099404706387e-13,
+        "per_kind_counts": {
+          "Non-Compete": 60,
+          "Exclusivity": 12,
+          "No-Solicit Of Customers": 41
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 2,
+        "budget": 500,
+        "n_positive_items": 131,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.889119228860303,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 82,
+          "Exclusivity": 41,
+          "No-Solicit Of Customers": 62
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 2,
+        "budget": 1000,
+        "n_positive_items": 202,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9745713223713555,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 95,
+          "No-Solicit Of Customers": 73
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 3,
+        "budget": 100,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.906166489679934,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 15,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 3,
+        "budget": 250,
+        "n_positive_items": 72,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.698570111728523,
+        "coverage_minus_expected": 1.077360423096252e-12,
+        "per_kind_counts": {
+          "Non-Compete": 55,
+          "Exclusivity": 16,
+          "No-Solicit Of Customers": 36
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 3,
+        "budget": 500,
+        "n_positive_items": 137,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9265422961909504,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 82,
+          "Exclusivity": 47,
+          "No-Solicit Of Customers": 65
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 3,
+        "budget": 1000,
+        "n_positive_items": 199,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9844386201288735,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 87,
+          "No-Solicit Of Customers": 78
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 4,
+        "budget": 100,
+        "n_positive_items": 26,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9074685569999006,
+        "coverage_minus_expected": 0.00010227042497890082,
+        "per_kind_counts": {
+          "Non-Compete": 16,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 16
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 4,
+        "budget": 250,
+        "n_positive_items": 69,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6741145745563912,
+        "coverage_minus_expected": 3.907096868260851e-12,
+        "per_kind_counts": {
+          "Non-Compete": 52,
+          "Exclusivity": 14,
+          "No-Solicit Of Customers": 36
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 4,
+        "budget": 500,
+        "n_positive_items": 132,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8954525509198743,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 84,
+          "Exclusivity": 43,
+          "No-Solicit Of Customers": 63
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 4,
+        "budget": 1000,
+        "n_positive_items": 210,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9765473262426623,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 101,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 5,
+        "budget": 100,
+        "n_positive_items": 26,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.963184001939551,
+        "coverage_minus_expected": 0.00010227042497890082,
+        "per_kind_counts": {
+          "Non-Compete": 15,
+          "Exclusivity": 11,
+          "No-Solicit Of Customers": 16
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 5,
+        "budget": 250,
+        "n_positive_items": 74,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.7733429081552776,
+        "coverage_minus_expected": 4.5297099404706387e-13,
+        "per_kind_counts": {
+          "Non-Compete": 51,
+          "Exclusivity": 18,
+          "No-Solicit Of Customers": 42
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 5,
+        "budget": 500,
+        "n_positive_items": 134,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8789340619448702,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 85,
+          "Exclusivity": 41,
+          "No-Solicit Of Customers": 65
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 5,
+        "budget": 1000,
+        "n_positive_items": 202,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.979806562431049,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 101,
+          "Exclusivity": 92,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 6,
+        "budget": 100,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.849251619182694,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 15,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 15
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 6,
+        "budget": 250,
+        "n_positive_items": 72,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.589559263539824,
+        "coverage_minus_expected": 1.077360423096252e-12,
+        "per_kind_counts": {
+          "Non-Compete": 56,
+          "Exclusivity": 12,
+          "No-Solicit Of Customers": 38
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 6,
+        "budget": 500,
+        "n_positive_items": 135,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9068971156397936,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 84,
+          "Exclusivity": 45,
+          "No-Solicit Of Customers": 62
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 6,
+        "budget": 1000,
+        "n_positive_items": 196,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.978024811106544,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 102,
+          "Exclusivity": 78,
+          "No-Solicit Of Customers": 81
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 7,
+        "budget": 100,
+        "n_positive_items": 20,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9860599679645397,
+        "coverage_minus_expected": 0.0009513828092537757,
+        "per_kind_counts": {
+          "Non-Compete": 11,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 9
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 7,
+        "budget": 250,
+        "n_positive_items": 67,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8535018742936353,
+        "coverage_minus_expected": 9.15001407975069e-12,
+        "per_kind_counts": {
+          "Non-Compete": 45,
+          "Exclusivity": 20,
+          "No-Solicit Of Customers": 34
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 7,
+        "budget": 500,
+        "n_positive_items": 130,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9132866004161455,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 79,
+          "Exclusivity": 43,
+          "No-Solicit Of Customers": 62
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 7,
+        "budget": 1000,
+        "n_positive_items": 208,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.982885794310765,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 98,
+          "No-Solicit Of Customers": 78
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 8,
+        "budget": 100,
+        "n_positive_items": 33,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.573050078446118,
+        "coverage_minus_expected": 7.372530725024973e-06,
+        "per_kind_counts": {
+          "Non-Compete": 24,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 22
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 8,
+        "budget": 250,
+        "n_positive_items": 75,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.4463852820223475,
+        "coverage_minus_expected": 2.9265478929119126e-13,
+        "per_kind_counts": {
+          "Non-Compete": 58,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 44
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 8,
+        "budget": 500,
+        "n_positive_items": 132,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.892073494240218,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 83,
+          "Exclusivity": 42,
+          "No-Solicit Of Customers": 62
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 8,
+        "budget": 1000,
+        "n_positive_items": 206,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.97670883398463,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 97,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 9,
+        "budget": 100,
+        "n_positive_items": 22,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.944418538012726,
+        "coverage_minus_expected": 0.0004529063590483773,
+        "per_kind_counts": {
+          "Non-Compete": 9,
+          "Exclusivity": 14,
+          "No-Solicit Of Customers": 10
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 9,
+        "budget": 250,
+        "n_positive_items": 68,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9213505328145217,
+        "coverage_minus_expected": 5.983658013519744e-12,
+        "per_kind_counts": {
+          "Non-Compete": 28,
+          "Exclusivity": 41,
+          "No-Solicit Of Customers": 24
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 9,
+        "budget": 500,
+        "n_positive_items": 135,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9262786072433475,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 55,
+          "Exclusivity": 78,
+          "No-Solicit Of Customers": 46
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 9,
+        "budget": 1000,
+        "n_positive_items": 208,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9749350018400476,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 93,
+          "Exclusivity": 106,
+          "No-Solicit Of Customers": 77
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 0,
+        "budget": 100,
+        "n_positive_items": 32,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.238548084298771,
+        "coverage_minus_expected": 1.0762696937227645e-05,
+        "per_kind_counts": {
+          "Non-Compete": 28,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 16
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 0,
+        "budget": 250,
+        "n_positive_items": 69,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.371673722736583,
+        "coverage_minus_expected": 3.907096868260851e-12,
+        "per_kind_counts": {
+          "Non-Compete": 56,
+          "Exclusivity": 6,
+          "No-Solicit Of Customers": 41
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 0,
+        "budget": 500,
+        "n_positive_items": 130,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8959951597121996,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 78,
+          "Exclusivity": 40,
+          "No-Solicit Of Customers": 66
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 0,
+        "budget": 1000,
+        "n_positive_items": 212,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9826230650125374,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 96,
+          "Exclusivity": 104,
+          "No-Solicit Of Customers": 80
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 1,
+        "budget": 100,
+        "n_positive_items": 31,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.454555595891148,
+        "coverage_minus_expected": 1.5696734612546948e-05,
+        "per_kind_counts": {
+          "Non-Compete": 24,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 12
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 1,
+        "budget": 250,
+        "n_positive_items": 76,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.51262821813113,
+        "coverage_minus_expected": 1.8918200339612667e-13,
+        "per_kind_counts": {
+          "Non-Compete": 58,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 39
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 1,
+        "budget": 500,
+        "n_positive_items": 133,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9560327981339443,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 75,
+          "Exclusivity": 49,
+          "No-Solicit Of Customers": 62
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 1,
+        "budget": 1000,
+        "n_positive_items": 209,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.973357558745279,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 102,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 2,
+        "budget": 100,
+        "n_positive_items": 31,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.347230565787614,
+        "coverage_minus_expected": 1.5696734612546948e-05,
+        "per_kind_counts": {
+          "Non-Compete": 27,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 15
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 2,
+        "budget": 250,
+        "n_positive_items": 69,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.4814701964941968,
+        "coverage_minus_expected": 3.907096868260851e-12,
+        "per_kind_counts": {
+          "Non-Compete": 56,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 35
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 2,
+        "budget": 500,
+        "n_positive_items": 130,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9092246989894375,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 80,
+          "Exclusivity": 43,
+          "No-Solicit Of Customers": 61
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 2,
+        "budget": 1000,
+        "n_positive_items": 203,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.979806562431049,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 101,
+          "Exclusivity": 92,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 3,
+        "budget": 100,
+        "n_positive_items": 29,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3358305203250564,
+        "coverage_minus_expected": 3.32977720653993e-05,
+        "per_kind_counts": {
+          "Non-Compete": 26,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 3,
+        "budget": 250,
+        "n_positive_items": 69,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.380945392787106,
+        "coverage_minus_expected": 3.907096868260851e-12,
+        "per_kind_counts": {
+          "Non-Compete": 54,
+          "Exclusivity": 6,
+          "No-Solicit Of Customers": 39
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 3,
+        "budget": 500,
+        "n_positive_items": 131,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8898614946221706,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 80,
+          "Exclusivity": 40,
+          "No-Solicit Of Customers": 63
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 3,
+        "budget": 1000,
+        "n_positive_items": 202,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9786640188069042,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 102,
+          "Exclusivity": 89,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 4,
+        "budget": 100,
+        "n_positive_items": 32,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.325496593503194,
+        "coverage_minus_expected": 1.0762696937227645e-05,
+        "per_kind_counts": {
+          "Non-Compete": 29,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 16
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 4,
+        "budget": 250,
+        "n_positive_items": 70,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.588460082844421,
+        "coverage_minus_expected": 2.547295707699959e-12,
+        "per_kind_counts": {
+          "Non-Compete": 52,
+          "Exclusivity": 11,
+          "No-Solicit Of Customers": 38
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 4,
+        "budget": 500,
+        "n_positive_items": 133,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.92077060731591,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 80,
+          "Exclusivity": 45,
+          "No-Solicit Of Customers": 61
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 4,
+        "budget": 1000,
+        "n_positive_items": 216,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9652432058539904,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 98,
+          "Exclusivity": 109,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 5,
+        "budget": 100,
+        "n_positive_items": 26,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.245859107147123,
+        "coverage_minus_expected": 0.00010227042497890082,
+        "per_kind_counts": {
+          "Non-Compete": 23,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 5,
+        "budget": 250,
+        "n_positive_items": 74,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.523488838226815,
+        "coverage_minus_expected": 4.5297099404706387e-13,
+        "per_kind_counts": {
+          "Non-Compete": 57,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 42
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 5,
+        "budget": 500,
+        "n_positive_items": 135,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.92252001655155,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 81,
+          "Exclusivity": 46,
+          "No-Solicit Of Customers": 61
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 5,
+        "budget": 1000,
+        "n_positive_items": 211,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9755953219523037,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 102,
+          "Exclusivity": 99,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 6,
+        "budget": 100,
+        "n_positive_items": 32,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.238548084298771,
+        "coverage_minus_expected": 1.0762696937227645e-05,
+        "per_kind_counts": {
+          "Non-Compete": 28,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 16
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 6,
+        "budget": 250,
+        "n_positive_items": 64,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3365886612395244,
+        "coverage_minus_expected": 3.241762414063487e-11,
+        "per_kind_counts": {
+          "Non-Compete": 51,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 33
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 6,
+        "budget": 500,
+        "n_positive_items": 130,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.866343169882364,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 80,
+          "Exclusivity": 37,
+          "No-Solicit Of Customers": 62
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 6,
+        "budget": 1000,
+        "n_positive_items": 210,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.979491572782402,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 99,
+          "No-Solicit Of Customers": 77
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 7,
+        "budget": 100,
+        "n_positive_items": 31,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2774926656617165,
+        "coverage_minus_expected": 1.5696734612546948e-05,
+        "per_kind_counts": {
+          "Non-Compete": 26,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 17
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 7,
+        "budget": 250,
+        "n_positive_items": 70,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.4797215026068047,
+        "coverage_minus_expected": 2.547295707699959e-12,
+        "per_kind_counts": {
+          "Non-Compete": 52,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 38
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 7,
+        "budget": 500,
+        "n_positive_items": 136,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.921770220624211,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 80,
+          "Exclusivity": 45,
+          "No-Solicit Of Customers": 63
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 7,
+        "budget": 1000,
+        "n_positive_items": 213,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9811295374103652,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 101,
+          "Exclusivity": 101,
+          "No-Solicit Of Customers": 79
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 8,
+        "budget": 100,
+        "n_positive_items": 31,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.329455439441885,
+        "coverage_minus_expected": 1.5696734612546948e-05,
+        "per_kind_counts": {
+          "Non-Compete": 28,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 15
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 8,
+        "budget": 250,
+        "n_positive_items": 74,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.40779956970383,
+        "coverage_minus_expected": 4.5297099404706387e-13,
+        "per_kind_counts": {
+          "Non-Compete": 57,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 40
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 8,
+        "budget": 500,
+        "n_positive_items": 130,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8932321606279072,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 79,
+          "Exclusivity": 40,
+          "No-Solicit Of Customers": 61
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 8,
+        "budget": 1000,
+        "n_positive_items": 205,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9755906036492554,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 98,
+          "Exclusivity": 98,
+          "No-Solicit Of Customers": 74
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 9,
+        "budget": 100,
+        "n_positive_items": 33,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2355387603052037,
+        "coverage_minus_expected": 7.372530725024973e-06,
+        "per_kind_counts": {
+          "Non-Compete": 29,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 17
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 9,
+        "budget": 250,
+        "n_positive_items": 68,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5115058642117156,
+        "coverage_minus_expected": 5.983658013519744e-12,
+        "per_kind_counts": {
+          "Non-Compete": 53,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 38
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 9,
+        "budget": 500,
+        "n_positive_items": 132,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.93366208794682,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 78,
+          "Exclusivity": 46,
+          "No-Solicit Of Customers": 63
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 9,
+        "budget": 1000,
+        "n_positive_items": 206,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9739590817768065,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 96,
+          "Exclusivity": 103,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 0,
+        "budget": 100,
+        "n_positive_items": 26,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.162493665356341,
+        "coverage_minus_expected": 0.00010227042497890082,
+        "per_kind_counts": {
+          "Non-Compete": 24,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 16
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 0,
+        "budget": 250,
+        "n_positive_items": 65,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3753755633227955,
+        "coverage_minus_expected": 2.1297630325989303e-11,
+        "per_kind_counts": {
+          "Non-Compete": 53,
+          "Exclusivity": 6,
+          "No-Solicit Of Customers": 34
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 0,
+        "budget": 500,
+        "n_positive_items": 131,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9047122826433367,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 81,
+          "Exclusivity": 43,
+          "No-Solicit Of Customers": 60
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 0,
+        "budget": 1000,
+        "n_positive_items": 209,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9766551759116027,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 100,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 1,
+        "budget": 100,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.156134074660585,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 22,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 1,
+        "budget": 250,
+        "n_positive_items": 67,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3345220202883956,
+        "coverage_minus_expected": 9.15001407975069e-12,
+        "per_kind_counts": {
+          "Non-Compete": 53,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 37
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 1,
+        "budget": 500,
+        "n_positive_items": 130,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.903387682685054,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 80,
+          "Exclusivity": 42,
+          "No-Solicit Of Customers": 62
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 1,
+        "budget": 1000,
+        "n_positive_items": 202,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9808371116348926,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 97,
+          "Exclusivity": 95,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 2,
+        "budget": 100,
+        "n_positive_items": 25,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.283759351622577,
+        "coverage_minus_expected": 0.00014846399514434339,
+        "per_kind_counts": {
+          "Non-Compete": 23,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 2,
+        "budget": 250,
+        "n_positive_items": 65,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3289019230364514,
+        "coverage_minus_expected": 2.1297630325989303e-11,
+        "per_kind_counts": {
+          "Non-Compete": 53,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 35
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 2,
+        "budget": 500,
+        "n_positive_items": 131,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8968666719798506,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 80,
+          "Exclusivity": 41,
+          "No-Solicit Of Customers": 65
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 2,
+        "budget": 1000,
+        "n_positive_items": 206,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9803551466123634,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 94,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 3,
+        "budget": 100,
+        "n_positive_items": 29,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.398472993830891,
+        "coverage_minus_expected": 3.32977720653993e-05,
+        "per_kind_counts": {
+          "Non-Compete": 25,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 17
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 3,
+        "budget": 250,
+        "n_positive_items": 69,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.311438577726771,
+        "coverage_minus_expected": 3.907096868260851e-12,
+        "per_kind_counts": {
+          "Non-Compete": 56,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 36
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 3,
+        "budget": 500,
+        "n_positive_items": 135,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9032049035473544,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 82,
+          "Exclusivity": 43,
+          "No-Solicit Of Customers": 64
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 3,
+        "budget": 1000,
+        "n_positive_items": 205,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.979911248515902,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 95,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 4,
+        "budget": 100,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.288137475135322,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 22,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 12
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 4,
+        "budget": 250,
+        "n_positive_items": 69,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3659625341436508,
+        "coverage_minus_expected": 3.907096868260851e-12,
+        "per_kind_counts": {
+          "Non-Compete": 56,
+          "Exclusivity": 6,
+          "No-Solicit Of Customers": 38
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 4,
+        "budget": 500,
+        "n_positive_items": 135,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8930337240562736,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 83,
+          "Exclusivity": 42,
+          "No-Solicit Of Customers": 64
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 4,
+        "budget": 1000,
+        "n_positive_items": 211,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.980285833393411,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 102,
+          "Exclusivity": 98,
+          "No-Solicit Of Customers": 78
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 5,
+        "budget": 100,
+        "n_positive_items": 22,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2689614447794386,
+        "coverage_minus_expected": 0.0004529063590483773,
+        "per_kind_counts": {
+          "Non-Compete": 21,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 10
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 5,
+        "budget": 250,
+        "n_positive_items": 65,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.345441347544868,
+        "coverage_minus_expected": 2.1297630325989303e-11,
+        "per_kind_counts": {
+          "Non-Compete": 51,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 36
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 5,
+        "budget": 500,
+        "n_positive_items": 134,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8467796578152775,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 85,
+          "Exclusivity": 37,
+          "No-Solicit Of Customers": 64
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 5,
+        "budget": 1000,
+        "n_positive_items": 209,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.97461386224326,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 102,
+          "Exclusivity": 97,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 6,
+        "budget": 100,
+        "n_positive_items": 28,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2687522248983973,
+        "coverage_minus_expected": 4.843701258439026e-05,
+        "per_kind_counts": {
+          "Non-Compete": 26,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 16
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 6,
+        "budget": 250,
+        "n_positive_items": 65,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.335975066662049,
+        "coverage_minus_expected": 2.1297630325989303e-11,
+        "per_kind_counts": {
+          "Non-Compete": 52,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 35
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 6,
+        "budget": 500,
+        "n_positive_items": 127,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8823009817311513,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 80,
+          "Exclusivity": 39,
+          "No-Solicit Of Customers": 62
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 6,
+        "budget": 1000,
+        "n_positive_items": 203,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.98102054326875,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 92,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 7,
+        "budget": 100,
+        "n_positive_items": 28,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3651618497858395,
+        "coverage_minus_expected": 4.843701258439026e-05,
+        "per_kind_counts": {
+          "Non-Compete": 26,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 15
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 7,
+        "budget": 250,
+        "n_positive_items": 73,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6533803329195558,
+        "coverage_minus_expected": 6.989964163039986e-13,
+        "per_kind_counts": {
+          "Non-Compete": 55,
+          "Exclusivity": 14,
+          "No-Solicit Of Customers": 38
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 7,
+        "budget": 500,
+        "n_positive_items": 128,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9228482278877403,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 76,
+          "Exclusivity": 43,
+          "No-Solicit Of Customers": 59
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 7,
+        "budget": 1000,
+        "n_positive_items": 203,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9808371116348926,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 97,
+          "Exclusivity": 95,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 8,
+        "budget": 100,
+        "n_positive_items": 26,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2643937966296144,
+        "coverage_minus_expected": 0.00010227042497890082,
+        "per_kind_counts": {
+          "Non-Compete": 24,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 8,
+        "budget": 250,
+        "n_positive_items": 73,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.415520376918526,
+        "coverage_minus_expected": 6.989964163039986e-13,
+        "per_kind_counts": {
+          "Non-Compete": 56,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 41
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 8,
+        "budget": 500,
+        "n_positive_items": 136,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9169036240795485,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 83,
+          "Exclusivity": 46,
+          "No-Solicit Of Customers": 63
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 8,
+        "budget": 1000,
+        "n_positive_items": 205,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.96899378899835,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 99,
+          "No-Solicit Of Customers": 72
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 9,
+        "budget": 100,
+        "n_positive_items": 28,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.1372657722518054,
+        "coverage_minus_expected": 4.843701258439026e-05,
+        "per_kind_counts": {
+          "Non-Compete": 26,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 16
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 9,
+        "budget": 250,
+        "n_positive_items": 68,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.437707895407249,
+        "coverage_minus_expected": 5.983658013519744e-12,
+        "per_kind_counts": {
+          "Non-Compete": 52,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 38
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 9,
+        "budget": 500,
+        "n_positive_items": 126,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.923514836069849,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 76,
+          "Exclusivity": 43,
+          "No-Solicit Of Customers": 61
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 9,
+        "budget": 1000,
+        "n_positive_items": 213,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9829919760303603,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 105,
+          "Exclusivity": 97,
+          "No-Solicit Of Customers": 81
+        }
+      }
+    ],
+    "FAST_LTS": [
+      {
+        "query_id": "q1_plain",
+        "seed": 0,
+        "budget": 100,
+        "n_positive_items": 30,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.291314373211875,
+        "coverage_minus_expected": 2.2871797431545104e-05,
+        "per_kind_counts": {
+          "Non-Compete": 25,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 17
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 0,
+        "budget": 250,
+        "n_positive_items": 65,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5083633368577356,
+        "coverage_minus_expected": 2.1297630325989303e-11,
+        "per_kind_counts": {
+          "Non-Compete": 52,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 33
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 0,
+        "budget": 500,
+        "n_positive_items": 114,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8588171141452574,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 75,
+          "Exclusivity": 34,
+          "No-Solicit Of Customers": 55
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 0,
+        "budget": 1000,
+        "n_positive_items": 210,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.957842526092724,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 104,
+          "No-Solicit Of Customers": 70
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 1,
+        "budget": 100,
+        "n_positive_items": 22,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.193800143154352,
+        "coverage_minus_expected": 0.0004529063590483773,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 12
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 1,
+        "budget": 250,
+        "n_positive_items": 70,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6577530916242287,
+        "coverage_minus_expected": 2.547295707699959e-12,
+        "per_kind_counts": {
+          "Non-Compete": 54,
+          "Exclusivity": 14,
+          "No-Solicit Of Customers": 36
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 1,
+        "budget": 500,
+        "n_positive_items": 111,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8752755388124647,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 73,
+          "Exclusivity": 35,
+          "No-Solicit Of Customers": 53
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 1,
+        "budget": 1000,
+        "n_positive_items": 200,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.963050418617191,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 95,
+          "Exclusivity": 100,
+          "No-Solicit Of Customers": 69
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 2,
+        "budget": 100,
+        "n_positive_items": 27,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.516148894770033,
+        "coverage_minus_expected": 7.040649695966295e-05,
+        "per_kind_counts": {
+          "Non-Compete": 22,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 2,
+        "budget": 250,
+        "n_positive_items": 75,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6911123440598868,
+        "coverage_minus_expected": 2.9265478929119126e-13,
+        "per_kind_counts": {
+          "Non-Compete": 57,
+          "Exclusivity": 16,
+          "No-Solicit Of Customers": 41
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 2,
+        "budget": 500,
+        "n_positive_items": 121,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.886663953874127,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 78,
+          "Exclusivity": 39,
+          "No-Solicit Of Customers": 56
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 2,
+        "budget": 1000,
+        "n_positive_items": 203,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9605840403506076,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 98,
+          "Exclusivity": 100,
+          "No-Solicit Of Customers": 69
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 3,
+        "budget": 100,
+        "n_positive_items": 28,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2643937966296144,
+        "coverage_minus_expected": 4.843701258439026e-05,
+        "per_kind_counts": {
+          "Non-Compete": 24,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 3,
+        "budget": 250,
+        "n_positive_items": 72,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.4267720789409726,
+        "coverage_minus_expected": 1.077360423096252e-12,
+        "per_kind_counts": {
+          "Non-Compete": 59,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 37
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 3,
+        "budget": 500,
+        "n_positive_items": 115,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8407021914942736,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 77,
+          "Exclusivity": 33,
+          "No-Solicit Of Customers": 56
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 3,
+        "budget": 1000,
+        "n_positive_items": 204,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9520071833101476,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 96,
+          "Exclusivity": 103,
+          "No-Solicit Of Customers": 67
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 4,
+        "budget": 100,
+        "n_positive_items": 22,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5457771405860634,
+        "coverage_minus_expected": 0.0004529063590483773,
+        "per_kind_counts": {
+          "Non-Compete": 16,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 4,
+        "budget": 250,
+        "n_positive_items": 71,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5619993777757855,
+        "coverage_minus_expected": 1.6577850203702837e-12,
+        "per_kind_counts": {
+          "Non-Compete": 55,
+          "Exclusivity": 11,
+          "No-Solicit Of Customers": 36
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 4,
+        "budget": 500,
+        "n_positive_items": 120,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8774299864596533,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 77,
+          "Exclusivity": 37,
+          "No-Solicit Of Customers": 58
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 4,
+        "budget": 1000,
+        "n_positive_items": 204,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9643401518483743,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 97,
+          "Exclusivity": 100,
+          "No-Solicit Of Customers": 70
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 5,
+        "budget": 100,
+        "n_positive_items": 35,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.352131768707347,
+        "coverage_minus_expected": 3.4489834042084055e-06,
+        "per_kind_counts": {
+          "Non-Compete": 28,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 17
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 5,
+        "budget": 250,
+        "n_positive_items": 70,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.4897335277332577,
+        "coverage_minus_expected": 2.547295707699959e-12,
+        "per_kind_counts": {
+          "Non-Compete": 56,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 38
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 5,
+        "budget": 500,
+        "n_positive_items": 119,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8724406602458434,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 78,
+          "Exclusivity": 37,
+          "No-Solicit Of Customers": 57
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 5,
+        "budget": 1000,
+        "n_positive_items": 204,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9698957444908394,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 98,
+          "Exclusivity": 99,
+          "No-Solicit Of Customers": 72
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 6,
+        "budget": 100,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.484511564512255,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 6,
+        "budget": 250,
+        "n_positive_items": 73,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.616543565479695,
+        "coverage_minus_expected": 6.989964163039986e-13,
+        "per_kind_counts": {
+          "Non-Compete": 56,
+          "Exclusivity": 13,
+          "No-Solicit Of Customers": 37
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 6,
+        "budget": 500,
+        "n_positive_items": 122,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.876774478520716,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 79,
+          "Exclusivity": 38,
+          "No-Solicit Of Customers": 58
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 6,
+        "budget": 1000,
+        "n_positive_items": 213,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9675964258202843,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 105,
+          "No-Solicit Of Customers": 74
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 7,
+        "budget": 100,
+        "n_positive_items": 23,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.592459512064485,
+        "coverage_minus_expected": 0.0003123987441511211,
+        "per_kind_counts": {
+          "Non-Compete": 18,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 7,
+        "budget": 250,
+        "n_positive_items": 72,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.535690845657546,
+        "coverage_minus_expected": 1.077360423096252e-12,
+        "per_kind_counts": {
+          "Non-Compete": 59,
+          "Exclusivity": 11,
+          "No-Solicit Of Customers": 38
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 7,
+        "budget": 500,
+        "n_positive_items": 116,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8349939901032855,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 78,
+          "Exclusivity": 33,
+          "No-Solicit Of Customers": 55
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 7,
+        "budget": 1000,
+        "n_positive_items": 208,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.953808937870803,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 96,
+          "Exclusivity": 106,
+          "No-Solicit Of Customers": 69
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 8,
+        "budget": 100,
+        "n_positive_items": 27,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.449956059234034,
+        "coverage_minus_expected": 7.040649695966295e-05,
+        "per_kind_counts": {
+          "Non-Compete": 21,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 14
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 8,
+        "budget": 250,
+        "n_positive_items": 70,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.632451355360095,
+        "coverage_minus_expected": 2.547295707699959e-12,
+        "per_kind_counts": {
+          "Non-Compete": 54,
+          "Exclusivity": 13,
+          "No-Solicit Of Customers": 37
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 8,
+        "budget": 500,
+        "n_positive_items": 114,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8667991479797217,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 75,
+          "Exclusivity": 35,
+          "No-Solicit Of Customers": 54
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 8,
+        "budget": 1000,
+        "n_positive_items": 204,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9566468127416696,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 96,
+          "Exclusivity": 102,
+          "No-Solicit Of Customers": 68
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 9,
+        "budget": 100,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.349999185593815,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 20,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 14
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 9,
+        "budget": 250,
+        "n_positive_items": 70,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3748529658896467,
+        "coverage_minus_expected": 2.547295707699959e-12,
+        "per_kind_counts": {
+          "Non-Compete": 60,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 36
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 9,
+        "budget": 500,
+        "n_positive_items": 109,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.881020136346376,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 70,
+          "Exclusivity": 34,
+          "No-Solicit Of Customers": 57
+        }
+      },
+      {
+        "query_id": "q1_plain",
+        "seed": 9,
+        "budget": 1000,
+        "n_positive_items": 207,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9615804296195973,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 100,
+          "No-Solicit Of Customers": 70
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 0,
+        "budget": 100,
+        "n_positive_items": 26,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.137818181814673,
+        "coverage_minus_expected": 0.00010227042497890082,
+        "per_kind_counts": {
+          "Non-Compete": 21,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 0,
+        "budget": 250,
+        "n_positive_items": 64,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.531454973530725,
+        "coverage_minus_expected": 3.241762414063487e-11,
+        "per_kind_counts": {
+          "Non-Compete": 50,
+          "Exclusivity": 9,
+          "No-Solicit Of Customers": 36
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 0,
+        "budget": 500,
+        "n_positive_items": 116,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8971486784324103,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 74,
+          "Exclusivity": 38,
+          "No-Solicit Of Customers": 57
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 0,
+        "budget": 1000,
+        "n_positive_items": 208,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.976264384695896,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 101,
+          "Exclusivity": 96,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 1,
+        "budget": 100,
+        "n_positive_items": 23,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.339359233680122,
+        "coverage_minus_expected": 0.0003123987441511211,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 1,
+        "budget": 250,
+        "n_positive_items": 67,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.532200717129156,
+        "coverage_minus_expected": 9.15001407975069e-12,
+        "per_kind_counts": {
+          "Non-Compete": 53,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 32
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 1,
+        "budget": 500,
+        "n_positive_items": 121,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8869771860747444,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 77,
+          "Exclusivity": 39,
+          "No-Solicit Of Customers": 53
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 1,
+        "budget": 1000,
+        "n_positive_items": 210,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9543097682516235,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 98,
+          "Exclusivity": 107,
+          "No-Solicit Of Customers": 70
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 2,
+        "budget": 100,
+        "n_positive_items": 25,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.0599357721347684,
+        "coverage_minus_expected": 0.00014846399514434339,
+        "per_kind_counts": {
+          "Non-Compete": 22,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 9
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 2,
+        "budget": 250,
+        "n_positive_items": 58,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3021794256778865,
+        "coverage_minus_expected": 3.907674184233656e-10,
+        "per_kind_counts": {
+          "Non-Compete": 48,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 33
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 2,
+        "budget": 500,
+        "n_positive_items": 111,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.867367576848276,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 71,
+          "Exclusivity": 33,
+          "No-Solicit Of Customers": 58
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 2,
+        "budget": 1000,
+        "n_positive_items": 209,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.980795307276938,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 97,
+          "No-Solicit Of Customers": 77
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 3,
+        "budget": 100,
+        "n_positive_items": 21,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.1303437552006064,
+        "coverage_minus_expected": 0.0006564569365639095,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 9
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 3,
+        "budget": 250,
+        "n_positive_items": 59,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.283844846724579,
+        "coverage_minus_expected": 2.590141434666293e-10,
+        "per_kind_counts": {
+          "Non-Compete": 50,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 32
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 3,
+        "budget": 500,
+        "n_positive_items": 116,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.881148254396653,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 76,
+          "Exclusivity": 37,
+          "No-Solicit Of Customers": 57
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 3,
+        "budget": 1000,
+        "n_positive_items": 208,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.982885794310765,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 98,
+          "No-Solicit Of Customers": 78
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 4,
+        "budget": 100,
+        "n_positive_items": 26,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.8635568016871564,
+        "coverage_minus_expected": -0.9998977295750211,
+        "per_kind_counts": {
+          "Non-Compete": 24,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 4,
+        "budget": 250,
+        "n_positive_items": 55,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3377359724686144,
+        "coverage_minus_expected": 1.3303504964312651e-09,
+        "per_kind_counts": {
+          "Non-Compete": 48,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 28
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 4,
+        "budget": 500,
+        "n_positive_items": 116,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.877343509746248,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 75,
+          "Exclusivity": 36,
+          "No-Solicit Of Customers": 57
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 4,
+        "budget": 1000,
+        "n_positive_items": 209,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.980176586213118,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 98,
+          "No-Solicit Of Customers": 77
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 5,
+        "budget": 100,
+        "n_positive_items": 23,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.35281662602392,
+        "coverage_minus_expected": 0.0003123987441511211,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 12
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 5,
+        "budget": 250,
+        "n_positive_items": 66,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5586827180879483,
+        "coverage_minus_expected": 1.397060245267312e-11,
+        "per_kind_counts": {
+          "Non-Compete": 51,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 35
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 5,
+        "budget": 500,
+        "n_positive_items": 124,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8787763659871,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 81,
+          "Exclusivity": 40,
+          "No-Solicit Of Customers": 55
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 5,
+        "budget": 1000,
+        "n_positive_items": 209,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.975050389099267,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 98,
+          "Exclusivity": 101,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 6,
+        "budget": 100,
+        "n_positive_items": 21,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.8361911957055914,
+        "coverage_minus_expected": -0.9993435430634361,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 8
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 6,
+        "budget": 250,
+        "n_positive_items": 56,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3743888938571454,
+        "coverage_minus_expected": 8.855947086772176e-10,
+        "per_kind_counts": {
+          "Non-Compete": 45,
+          "Exclusivity": 5,
+          "No-Solicit Of Customers": 30
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 6,
+        "budget": 500,
+        "n_positive_items": 106,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.7918003285099937,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 73,
+          "Exclusivity": 27,
+          "No-Solicit Of Customers": 55
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 6,
+        "budget": 1000,
+        "n_positive_items": 213,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.964207730746102,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 101,
+          "Exclusivity": 102,
+          "No-Solicit Of Customers": 72
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 7,
+        "budget": 100,
+        "n_positive_items": 25,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.846718073718018,
+        "coverage_minus_expected": -0.9998515360048557,
+        "per_kind_counts": {
+          "Non-Compete": 23,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 10
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 7,
+        "budget": 250,
+        "n_positive_items": 58,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.526663281088928,
+        "coverage_minus_expected": 3.907674184233656e-10,
+        "per_kind_counts": {
+          "Non-Compete": 45,
+          "Exclusivity": 8,
+          "No-Solicit Of Customers": 32
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 7,
+        "budget": 500,
+        "n_positive_items": 116,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8806238565252045,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 72,
+          "Exclusivity": 35,
+          "No-Solicit Of Customers": 60
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 7,
+        "budget": 1000,
+        "n_positive_items": 206,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9740412429840513,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 96,
+          "Exclusivity": 101,
+          "No-Solicit Of Customers": 74
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 8,
+        "budget": 100,
+        "n_positive_items": 20,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.8898815748423097,
+        "coverage_minus_expected": -0.9990486171907462,
+        "per_kind_counts": {
+          "Non-Compete": 18,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 9
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 8,
+        "budget": 250,
+        "n_positive_items": 56,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.310486206894351,
+        "coverage_minus_expected": 8.855947086772176e-10,
+        "per_kind_counts": {
+          "Non-Compete": 46,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 31
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 8,
+        "budget": 500,
+        "n_positive_items": 112,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8231456716470182,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 74,
+          "Exclusivity": 30,
+          "No-Solicit Of Customers": 59
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 8,
+        "budget": 1000,
+        "n_positive_items": 215,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9836173586173826,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 101,
+          "No-Solicit Of Customers": 80
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 9,
+        "budget": 100,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.339359233680122,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 9,
+        "budget": 250,
+        "n_positive_items": 56,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.488921569908433,
+        "coverage_minus_expected": 8.855947086772176e-10,
+        "per_kind_counts": {
+          "Non-Compete": 44,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 31
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 9,
+        "budget": 500,
+        "n_positive_items": 106,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.782989774808478,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 72,
+          "Exclusivity": 26,
+          "No-Solicit Of Customers": 57
+        }
+      },
+      {
+        "query_id": "q2_scope",
+        "seed": 9,
+        "budget": 1000,
+        "n_positive_items": 208,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9777768445006494,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 98,
+          "Exclusivity": 98,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 0,
+        "budget": 100,
+        "n_positive_items": 16,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2840648875829515,
+        "coverage_minus_expected": 0.004204567972927897,
+        "per_kind_counts": {
+          "Non-Compete": 13,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 9
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 0,
+        "budget": 250,
+        "n_positive_items": 64,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.768954477471602,
+        "coverage_minus_expected": 3.241762414063487e-11,
+        "per_kind_counts": {
+          "Non-Compete": 46,
+          "Exclusivity": 16,
+          "No-Solicit Of Customers": 33
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 0,
+        "budget": 500,
+        "n_positive_items": 118,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.841748594462356,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 77,
+          "Exclusivity": 33,
+          "No-Solicit Of Customers": 58
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 0,
+        "budget": 1000,
+        "n_positive_items": 209,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.977664721130681,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 97,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 1,
+        "budget": 100,
+        "n_positive_items": 16,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.607084494573249,
+        "coverage_minus_expected": 0.004204567972927897,
+        "per_kind_counts": {
+          "Non-Compete": 13,
+          "Exclusivity": 3,
+          "No-Solicit Of Customers": 8
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 1,
+        "budget": 250,
+        "n_positive_items": 66,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5506187481579086,
+        "coverage_minus_expected": 1.397060245267312e-11,
+        "per_kind_counts": {
+          "Non-Compete": 51,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 32
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 1,
+        "budget": 500,
+        "n_positive_items": 115,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8638583706263314,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 76,
+          "Exclusivity": 35,
+          "No-Solicit Of Customers": 56
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 1,
+        "budget": 1000,
+        "n_positive_items": 208,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.964411611983197,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 100,
+          "No-Solicit Of Customers": 71
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 2,
+        "budget": 100,
+        "n_positive_items": 18,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.9876669750024174,
+        "coverage_minus_expected": -0.9980013106707468,
+        "per_kind_counts": {
+          "Non-Compete": 15,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 12
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 2,
+        "budget": 250,
+        "n_positive_items": 56,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.7638042449479525,
+        "coverage_minus_expected": 8.855947086772176e-10,
+        "per_kind_counts": {
+          "Non-Compete": 38,
+          "Exclusivity": 13,
+          "No-Solicit Of Customers": 28
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 2,
+        "budget": 500,
+        "n_positive_items": 113,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.849451094474849,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 75,
+          "Exclusivity": 33,
+          "No-Solicit Of Customers": 55
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 2,
+        "budget": 1000,
+        "n_positive_items": 207,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9757088231840325,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 104,
+          "Exclusivity": 93,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 3,
+        "budget": 100,
+        "n_positive_items": 23,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.9492247075755442,
+        "coverage_minus_expected": -0.9996876012558489,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 12
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 3,
+        "budget": 250,
+        "n_positive_items": 67,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.6196167242181145,
+        "coverage_minus_expected": 9.15001407975069e-12,
+        "per_kind_counts": {
+          "Non-Compete": 51,
+          "Exclusivity": 12,
+          "No-Solicit Of Customers": 33
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 3,
+        "budget": 500,
+        "n_positive_items": 116,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8638583706263314,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 76,
+          "Exclusivity": 35,
+          "No-Solicit Of Customers": 56
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 3,
+        "budget": 1000,
+        "n_positive_items": 208,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.977204041227579,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 103,
+          "Exclusivity": 92,
+          "No-Solicit Of Customers": 76
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 4,
+        "budget": 100,
+        "n_positive_items": 18,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.277398570501717,
+        "coverage_minus_expected": 0.001998689329253178,
+        "per_kind_counts": {
+          "Non-Compete": 14,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 12
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 4,
+        "budget": 250,
+        "n_positive_items": 61,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.63614409371896,
+        "coverage_minus_expected": 1.1330136828746618e-10,
+        "per_kind_counts": {
+          "Non-Compete": 45,
+          "Exclusivity": 11,
+          "No-Solicit Of Customers": 30
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 4,
+        "budget": 500,
+        "n_positive_items": 118,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.868642484429974,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 78,
+          "Exclusivity": 38,
+          "No-Solicit Of Customers": 50
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 4,
+        "budget": 1000,
+        "n_positive_items": 213,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9594837119537174,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 105,
+          "No-Solicit Of Customers": 71
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 5,
+        "budget": 100,
+        "n_positive_items": 17,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.2933835021076887,
+        "coverage_minus_expected": 0.0028981539726045114,
+        "per_kind_counts": {
+          "Non-Compete": 13,
+          "Exclusivity": 1,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 5,
+        "budget": 250,
+        "n_positive_items": 67,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.687463955608951,
+        "coverage_minus_expected": 9.15001407975069e-12,
+        "per_kind_counts": {
+          "Non-Compete": 50,
+          "Exclusivity": 14,
+          "No-Solicit Of Customers": 34
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 5,
+        "budget": 500,
+        "n_positive_items": 128,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9090152073809907,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 81,
+          "Exclusivity": 45,
+          "No-Solicit Of Customers": 55
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 5,
+        "budget": 1000,
+        "n_positive_items": 213,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9639953369136625,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 103,
+          "No-Solicit Of Customers": 72
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 6,
+        "budget": 100,
+        "n_positive_items": 24,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.9689381838052655,
+        "coverage_minus_expected": -0.999784592301558,
+        "per_kind_counts": {
+          "Non-Compete": 20,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 14
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 6,
+        "budget": 250,
+        "n_positive_items": 70,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.523155902550342,
+        "coverage_minus_expected": 2.547295707699959e-12,
+        "per_kind_counts": {
+          "Non-Compete": 56,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 37
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 6,
+        "budget": 500,
+        "n_positive_items": 127,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8829996940042966,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 81,
+          "Exclusivity": 40,
+          "No-Solicit Of Customers": 58
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 6,
+        "budget": 1000,
+        "n_positive_items": 211,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.975268654495295,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 99,
+          "No-Solicit Of Customers": 75
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 7,
+        "budget": 100,
+        "n_positive_items": 24,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.3424494656831225,
+        "coverage_minus_expected": 0.00021540769844197172,
+        "per_kind_counts": {
+          "Non-Compete": 20,
+          "Exclusivity": 2,
+          "No-Solicit Of Customers": 13
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 7,
+        "budget": 250,
+        "n_positive_items": 60,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.5845673654662806,
+        "coverage_minus_expected": 1.7143397812446892e-10,
+        "per_kind_counts": {
+          "Non-Compete": 45,
+          "Exclusivity": 10,
+          "No-Solicit Of Customers": 26
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 7,
+        "budget": 500,
+        "n_positive_items": 118,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.885164095799831,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 74,
+          "Exclusivity": 37,
+          "No-Solicit Of Customers": 52
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 7,
+        "budget": 1000,
+        "n_positive_items": 210,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.970347101386633,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 98,
+          "Exclusivity": 101,
+          "No-Solicit Of Customers": 73
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 8,
+        "budget": 100,
+        "n_positive_items": 23,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.565249233117066,
+        "coverage_minus_expected": 0.0003123987441511211,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 4,
+          "No-Solicit Of Customers": 11
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 8,
+        "budget": 250,
+        "n_positive_items": 66,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.768954477471602,
+        "coverage_minus_expected": 1.397060245267312e-11,
+        "per_kind_counts": {
+          "Non-Compete": 46,
+          "Exclusivity": 16,
+          "No-Solicit Of Customers": 33
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 8,
+        "budget": 500,
+        "n_positive_items": 121,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.8593768598377336,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 80,
+          "Exclusivity": 37,
+          "No-Solicit Of Customers": 54
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 8,
+        "budget": 1000,
+        "n_positive_items": 213,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.9662412637633997,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 99,
+          "Exclusivity": 104,
+          "No-Solicit Of Customers": 73
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 9,
+        "budget": 100,
+        "n_positive_items": 22,
+        "normalised_coverage": 0.6666666666666666,
+        "effective_n_kinds": 1.9492247075755442,
+        "coverage_minus_expected": -0.9995470936409516,
+        "per_kind_counts": {
+          "Non-Compete": 19,
+          "Exclusivity": 0,
+          "No-Solicit Of Customers": 12
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 9,
+        "budget": 250,
+        "n_positive_items": 61,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.4449482521345716,
+        "coverage_minus_expected": 1.1330136828746618e-10,
+        "per_kind_counts": {
+          "Non-Compete": 48,
+          "Exclusivity": 7,
+          "No-Solicit Of Customers": 29
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 9,
+        "budget": 500,
+        "n_positive_items": 108,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.798408406107707,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 74,
+          "Exclusivity": 28,
+          "No-Solicit Of Customers": 53
+        }
+      },
+      {
+        "query_id": "q3_legal",
+        "seed": 9,
+        "budget": 1000,
+        "n_positive_items": 195,
+        "normalised_coverage": 1.0,
+        "effective_n_kinds": 2.971171051165785,
+        "coverage_minus_expected": 0.0,
+        "per_kind_counts": {
+          "Non-Compete": 100,
+          "Exclusivity": 85,
+          "No-Solicit Of Customers": 71
+        }
+      }
+    ]
+  },
+  "method_summary": {
+    "S0": {
+      "n_trajectories": 20,
+      "mean_normalised_coverage_over_budgets": 0.9416666666666668
+    },
+    "S1": {
+      "n_trajectories": 3,
+      "mean_normalised_coverage_over_budgets": 0.9722222222222222
+    },
+    "S2": {
+      "n_trajectories": 3,
+      "mean_normalised_coverage_over_budgets": 1.0
+    },
+    "S3": {
+      "n_trajectories": 30,
+      "mean_normalised_coverage_over_budgets": 1.0
+    },
+    "FAST_LTS": {
+      "n_trajectories": 30,
+      "mean_normalised_coverage_over_budgets": 0.9777777777777779
+    }
+  }
+}

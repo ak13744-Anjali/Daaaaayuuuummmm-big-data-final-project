@@ -1,0 +1,6 @@
+[PASS] cache cuad_competitive_restriction_pool_066416523bc1759f__00af0c9cd3ea5c5b.npz
+[PASS] cache cuad_competitive_restriction_pool_066416523bc1759f__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache cuad_competitive_restriction_test_066416523bc1759f__00af0c9cd3ea5c5b.npz
+[PASS] cache cuad_competitive_restriction_test_066416523bc1759f__00af0c9cd3ea5c5b.npz embedder metadata
+
+SUMMARY: 4 passed, 0 failed, 4 checks

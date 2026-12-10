@@ -1,0 +1,21 @@
+[PASS] python 3.13.x  -- found 3.13.7 (tested: 3.13.7)
+[PASS] running inside a virtualenv
+[PASS] pin numpy==2.3.3  -- installed 2.3.3
+[PASS] pin scipy==1.18.1  -- installed 1.18.1
+[PASS] pin scikit-learn==1.9.1  -- installed 1.9.1
+[PASS] pin pandas==3.1.1  -- installed 3.1.1
+[PASS] pin torch==2.8.0  -- installed 2.8.0
+[PASS] pin transformers==4.56.1  -- installed 4.56.1
+[PASS] pin tokenizers==0.22.0  -- installed 0.22.0
+[PASS] pin safetensors==0.6.2  -- installed 0.6.2
+[PASS] pin huggingface_hub==0.36.2  -- installed 0.36.2
+[PASS] pin datasets==2.21.0  -- installed 2.21.0
+[PASS] pin PyYAML==6.0.2  -- installed 6.0.2
+[PASS] pin matplotlib==3.11.2  -- installed 3.11.2
+[PASS] pin pytest==9.2.0  -- installed 9.2.0
+[PASS] pin google-genai==1.75.0  -- installed 1.75.0
+[PASS] torch device  -- cpu build=True cuda=False threads=4
+hardware: macOS-15.3-arm64-arm-64bit-Mach-O machine=arm64 cpus=10 ram_gib=16.0
+[PASS] RAM >= 8 GiB (16 GiB recommended for Civil/Jigsaw)  -- 16.0 GiB
+
+SUMMARY: 18 passed, 0 failed, 18 checks

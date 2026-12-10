@@ -1,0 +1,56 @@
+{
+  "jigsaw": {
+    "dataset": "jigsaw",
+    "note": "full-pool LR REFERENCE (not an absolute ceiling)",
+    "regularization_sensitivity": {
+      "C=0.25": {
+        "ap": 0.39283183466645416,
+        "prevalence_adjusted_ap": null
+      },
+      "C=1.0": {
+        "ap": 0.3904719024813363,
+        "prevalence_adjusted_ap": null
+      },
+      "C=4.0": {
+        "ap": 0.3923141322741528,
+        "prevalence_adjusted_ap": null
+      }
+    }
+  },
+  "civil": {
+    "dataset": "civil",
+    "note": "full-pool LR REFERENCE (not an absolute ceiling)",
+    "regularization_sensitivity": {
+      "C=0.25": {
+        "ap": 0.4056563761038708,
+        "prevalence_adjusted_ap": 0.04913066101358559
+      },
+      "C=1.0": {
+        "ap": 0.38601910531874045,
+        "prevalence_adjusted_ap": 0.04476370277255162
+      },
+      "C=4.0": {
+        "ap": 0.36418559749850016,
+        "prevalence_adjusted_ap": 0.039434559835178434
+      }
+    }
+  },
+  "20ng": {
+    "dataset": "20ng",
+    "note": "full-pool LR REFERENCE (not an absolute ceiling)",
+    "regularization_sensitivity": {
+      "C=0.25": {
+        "ap": 0.9416717726493328,
+        "prevalence_adjusted_ap": 0.6652741677742278
+      },
+      "C=1.0": {
+        "ap": 0.9403205647389155,
+        "prevalence_adjusted_ap": 0.6899320358176116
+      },
+      "C=4.0": {
+        "ap": 0.935920621174837,
+        "prevalence_adjusted_ap": 0.7030302259808429
+      }
+    }
+  }
+}

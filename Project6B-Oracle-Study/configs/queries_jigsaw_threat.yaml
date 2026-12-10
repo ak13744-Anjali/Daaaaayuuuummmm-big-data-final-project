@@ -1,0 +1,38 @@
+# FROZEN query predicates for Jigsaw `threat` (Step 3A).
+#
+# These are semantic paraphrases of the SAME annotation target used by the
+# Jigsaw Toxic Comment Classification Challenge. Per the Jigsaw/Perspective
+# annotation guidelines, the `threat` label marks a comment that threatens
+# violence, harm, injury, or death to a person, group, or their property.
+# The paraphrases below preserve that target; they do NOT redefine it, broaden
+# it, or introduce labels unavailable in the original task.
+#
+# FROZEN: do not edit wording based on observed test AP or results. Any change
+# requires a new file + new hash + a DECISION_LOG entry. The file hash is
+# recorded in every query-based result.
+#
+# BGE query instruction: bge-*-v1.5 retrieval expects queries to be prefixed
+# with the official instruction below; documents (comments) are embedded with
+# NO prefix. (BAAI model card guidance for asymmetric retrieval.)
+
+target: threat
+dataset: jigsaw
+annotation_definition: >
+  The Jigsaw `threat` label marks a comment that expresses a threat of violence,
+  harm, injury, or death toward a person, group, or their property.
+
+bge_query_instruction: "Represent this sentence for searching relevant passages: "
+embed_documents_with_instruction: false   # comments embedded without a prefix
+
+paraphrases:
+  - id: q1_plain
+    text: "This comment contains a threat of violence or harm against a person or group."
+  - id: q2_intent
+    text: "The author threatens to hurt, injure, or kill someone, or to damage their property."
+  - id: q3_direct
+    text: "A comment that menaces or threatens bodily harm, death, or violence toward others."
+
+notes: >
+  Three paraphrases are reported SEPARATELY as deterministic query variants.
+  They are NOT treated as independent stochastic seeds or as a representative
+  random sample of the query universe (PROTOCOL §6).

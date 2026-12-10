@@ -1,0 +1,8 @@
+[PASS] DATA-jigsaw [exact/saved] (14 checks)
+[FAIL] FASTLTS-jigsaw [deterministic_float/saved] (288 checks)  -- by_query_budget/q1_plain/1000/FASTLTS_minus_S2_AP/ci95_hi: got 0.011185034978985844 want 0.0011850349789858437; by_query_budget/q1_plain/1000/FASTLTS_minus_S2_AP/excludes_zero: got True want False
+[FAIL] CUAD-v2-eligibility [deterministic_float/saved] (8 checks)  -- H2_verdict/eligible: got True want False
+
+SUMMARY: 1 passed, 2 failed, 3 checks
+[FAIL] INVALID-CUAD-PROBE  -- claim points at the INVALID results/cuad/ directory
+
+SUMMARY: 0 passed, 1 failed, 1 checks

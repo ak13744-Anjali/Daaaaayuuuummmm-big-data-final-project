@@ -1,0 +1,8 @@
+# Partition-sensitivity check applied to the REAL cold-k-means Civil refit run in round 1 (log 09 of repro/evidence/clean_checkout)
+# original = committed claims; refit = results/fastlts_eval/civil/bootstrap.json from that refit (kept in /tmp during round 1)
+# command: python scripts/repro.py claims --results-root <root with the refit bootstrap.json> --only FASTLTS-civil --tier regen_cold_clusters
+[DIFFERS] FASTLTS-civil [cluster_dependent/regen_cold_clusters]  -- 3 reported comparison(s) changed sign or significance: by_query_budget/q2_hostile/250/FASTLTS_minus_S2_F1pi: effect +0.0007[+0.0000,+0.0023] excl0=False -> refit +0.0000[+0.0000,+0.0000] excl0=False; by_query_budget/q2_hostile/500/FASTLTS_minus_S2_AP: effect -0.0056[-0.0117,-0.0017] excl0=True -> refit -0.0047[-0.0114,+0.0013] excl0=False; by_query_budget/q3_attack/500/FASTLTS_minus_S2_AP: effect +0.0009[-0.0081,+0.0115] excl0=False -> refit -0.0018[-0.0096,+0.0074] excl0=False
+partition-sensitivity table (original vs refit, every comparison) -> repro/evidence/partition_sensitivity_civil_table.json
+
+SUMMARY: 0 passed, 0 failed, 1 differs, 0 partition-sensitivity (not a pass), 1 checks
+(VERIFIED: for this same input the largest numeric leaf difference is 0.0117 < 0.03 and no leaf exceeds 0.03, so the removed 3e-2 / skip-boolean rule would have printed PASS despite the changed significance flag above)

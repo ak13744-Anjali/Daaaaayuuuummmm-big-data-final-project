@@ -1,0 +1,37 @@
+{
+  "category_strings_used": [
+    "Non-Compete",
+    "Exclusivity",
+    "No-Solicit Of Customers"
+  ],
+  "n_contracts": 510,
+  "n_test_contracts": 178,
+  "pool_passages": 17121,
+  "test_passages": 7977,
+  "union_pool_prevalence": 0.023830383739267567,
+  "union_test_prevalence": 0.028707534160712048,
+  "pool_positive_items": 408,
+  "pool_per_kind_counts": {
+    "Non-Compete": 153,
+    "Exclusivity": 227,
+    "No-Solicit Of Customers": 118
+  },
+  "kinds_with_fewer_than_20_pool_positives": {},
+  "split_fingerprint": "066416523bc1759f",
+  "passage_scheme": "<= 256 BGE tokens, sentence boundaries, positive iff char-range overlaps an expert span",
+  "max_passage_tokens": 256,
+  "frozen_kinds": [
+    "Non-Compete",
+    "Exclusivity",
+    "No-Solicit Of Customers"
+  ],
+  "git": {
+    "commit": "45945f477709506f6986d317e387a89ebe588c3d",
+    "dirty": true,
+    "diff_sha256": "d1a0be46dbaecc6ca251d674d9fd393100739362e369ccd39dc760359b049b10",
+    "dirty_note": "working tree had uncommitted changes when this run executed; diff hash recorded. Prefer committing before official runs."
+  },
+  "preregistration_commit": "45945f477709506f6986d317e387a89ebe588c3d",
+  "note": "READ-ONLY checks before any sampler. No sampler run, no API call. Split is BY CONTRACT (65/35, seed 0).",
+  "contract_split_leakage_overlap": 0
+}

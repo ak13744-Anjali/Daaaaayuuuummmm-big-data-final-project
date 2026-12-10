@@ -1,0 +1,27 @@
+# Civil Comments FAST-LTS: k-means cluster file is not bit-reproducible from the embeddings
+# Script: repro/evidence/kmeans_diag.py (KMeans(n_clusters=50, random_state=0, n_init=10) on the committed-cache Civil pool embeddings,
+# compared with (a) the cluster file used for the committed results and (b) the cluster file the clean-clone run built from scratch).
+# Raw output observed on the M4 (sklearn 1.9.1):
+threadpools [('openmp', 10)]
+recompute here: equals dev cached: False  equals work2: False  dev==work2: False sec 32
+ARI dev vs work2 0.9973374313101097 ARI here vs dev 0.6422651209854507
+# same, with OMP_NUM_THREADS=1:
+threadpools [('openmp', 1)]
+recompute here: equals dev cached: False  equals work2: False  dev==work2: False sec 33
+ARI dev vs work2 0.9973374313101097 ARI here vs dev 0.5812838274310796
+#
+# Effect on the committed Civil FAST-LTS results when the clean clone refit k-means (log 09_run_all_cache_3ds, step 9):
+#   S0, S1, S2, S3 acquisition sequences and summaries: IDENTICAL (S3-S2 table reproduces exactly)
+#   FAST_LTS acquisition ids differ (first difference FAST_LTS/0/acquired_ids/270: 'cc-7448' != 'cc-81984')
+#   FAST-LTS minus S2/S3 observed_diff: max absolute change 0.0077; per-seed FAST_LTS AP: max change 0.0229, mean change 0.0013 (110 rows)
+#   'excludes_zero' flags: 1 of the compared (query, budget, statistic) cells flipped: q2_hostile, budget 500, FASTLTS_minus_S2_AP (True -> False)
+#   budget 1000, AP: q1 0.0000 -> 0.00006 (CI includes 0 both), q2_hostile S2 0.01451 -> 0.01267 (excl 0 both), q3 S2 0.00567 -> 0.00719 (incl 0 both)
+#   non-FAST_LTS rows in metrics.json that differ: 0
+# With the checksummed cluster file supplied (log 12_run_all_civil_with_supplied_kmeans): every Civil JSON, the figure and RESULTS_PACKAGE.md
+# are byte-identical to the committed ones (4/4 compare checks, 4/4 claims).
+#
+# Repeatability within ONE thread configuration (repro/evidence/kmeans_diag2.py: two KMeans refits in the same process):
+same process, same threads, two refits identical: True ARI 1.0     (OMP_NUM_THREADS=1)
+same process, same threads, two refits identical: True ARI 1.0     (default threads)
+# Interpretation: the partition is repeatable for a fixed thread/BLAS configuration but changes with it (10 threads, 1 thread, and the thread
+# configuration inside the study process each gave a different partition). The configuration that produced the committed cluster file was not recorded.

@@ -1,0 +1,9 @@
+{
+  "git": {
+    "commit": "be4fda9662fb7dc243815d3d535066256bbca7cd",
+    "dirty": true,
+    "diff_sha256": "a3d0422f2d92f35df8b93e4b919c0b1e64bdea04e72e4ac25e09569d56e83811",
+    "dirty_note": "working tree had uncommitted changes when this run executed; diff hash recorded. Prefer committing before official runs."
+  },
+  "note": "timing-only rerun; re-walks committed FAST-LTS trajectory with per-component timers; NO new acquisition decisions"
+}

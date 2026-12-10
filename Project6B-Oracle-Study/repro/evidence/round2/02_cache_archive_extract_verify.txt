@@ -1,0 +1,65 @@
+archive sha256 (expected first line of repro/release/SHA256SUMS.txt):
+74ad00b701e9987f819913992e2c73e654d7770dc2ca92de867eca934b5e99dd  ta_cache_v1.tar.gz
+74ad00b701e9987f819913992e2c73e654d7770dc2ca92de867eca934b5e99dd  ta_cache_v1.tar.gz
+ta_cache_v1.tar.gz: OK
+total 1381664
+drwxr-xr-x@ 18 user  wheel        576 Dec  7 11:50 .
+drwxr-xr-x@ 20 user  wheel        640 Dec  7 11:50 ..
+-rw-r--r--@  1 user  wheel   15237609 Dec 31  1969 20newsgroups_rec_autos_moto_baseball_hockey_pool_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel   10282143 Dec 31  1969 20newsgroups_rec_autos_moto_baseball_hockey_test_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel     118578 Dec 31  1969 20ng_5ad9f1d48fb10d0b__kmeans50__d8b5d4b49c688ff3.npz
+-rw-r--r--@  1 user  wheel     937770 Dec 31  1969 civil_3515bac8f86f2df1__kmeans50__d8b5d4b49c688ff3.npz
+-rw-r--r--@  1 user  wheel  125005876 Dec 31  1969 civil_comments_toxicity_ge_0.5_pool_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel  115367843 Dec 31  1969 civil_comments_toxicity_ge_0.5_pool_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel   67312026 Dec 31  1969 civil_comments_toxicity_ge_0.5_test_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel   67312026 Dec 31  1969 civil_comments_toxicity_ge_0.5_test_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel    1448609 Dec 31  1969 cuad_066416523bc1759f__kmeans50__d8b5d4b49c688ff3.npz
+-rw-r--r--@  1 user  wheel   28791078 Dec 31  1969 cuad_competitive_restriction_pool_066416523bc1759f__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel   13451085 Dec 31  1969 cuad_competitive_restriction_test_066416523bc1759f__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel    2175583 Dec 31  1969 jigsaw_31b92dad9bc03e1d__kmeans50__d8b5d4b49c688ff3.npz
+-rw-r--r--@  1 user  wheel    2175583 Dec 31  1969 jigsaw_threat_31b92dad9bc03e1d__kmeans50__d8b5d4b49c688ff3.npz
+-rw-r--r--@  1 user  wheel  167545165 Dec 31  1969 jigsaw_threat_pool_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel   90216091 Dec 31  1969 jigsaw_threat_test_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz
+-rw-r--r--@  1 user  wheel       1131 Dec  7 11:49 manifest_threat.json
+.cache_embeddings/20newsgroups_rec_autos_moto_baseball_hockey_pool_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz: OK
+.cache_embeddings/20newsgroups_rec_autos_moto_baseball_hockey_test_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz: OK
+.cache_embeddings/20ng_5ad9f1d48fb10d0b__kmeans50__d8b5d4b49c688ff3.npz: OK
+.cache_embeddings/civil_3515bac8f86f2df1__kmeans50__d8b5d4b49c688ff3.npz: OK
+.cache_embeddings/civil_comments_toxicity_ge_0.5_pool_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz: OK
+.cache_embeddings/civil_comments_toxicity_ge_0.5_pool_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz: OK
+.cache_embeddings/civil_comments_toxicity_ge_0.5_test_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz: OK
+.cache_embeddings/civil_comments_toxicity_ge_0.5_test_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz: OK
+.cache_embeddings/cuad_066416523bc1759f__kmeans50__d8b5d4b49c688ff3.npz: OK
+.cache_embeddings/cuad_competitive_restriction_pool_066416523bc1759f__00af0c9cd3ea5c5b.npz: OK
+.cache_embeddings/cuad_competitive_restriction_test_066416523bc1759f__00af0c9cd3ea5c5b.npz: OK
+.cache_embeddings/jigsaw_31b92dad9bc03e1d__kmeans50__d8b5d4b49c688ff3.npz: OK
+.cache_embeddings/jigsaw_threat_31b92dad9bc03e1d__kmeans50__d8b5d4b49c688ff3.npz: OK
+.cache_embeddings/jigsaw_threat_pool_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz: OK
+.cache_embeddings/jigsaw_threat_test_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz: OK
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_pool_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_pool_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_test_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_test_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache 20ng_5ad9f1d48fb10d0b__kmeans50__d8b5d4b49c688ff3.npz
+[PASS] cache civil_3515bac8f86f2df1__kmeans50__d8b5d4b49c688ff3.npz
+[PASS] cache civil_comments_toxicity_ge_0.5_pool_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz
+[PASS] cache civil_comments_toxicity_ge_0.5_pool_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache civil_comments_toxicity_ge_0.5_pool_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz
+[PASS] cache civil_comments_toxicity_ge_0.5_pool_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache civil_comments_toxicity_ge_0.5_test_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz
+[PASS] cache civil_comments_toxicity_ge_0.5_test_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache civil_comments_toxicity_ge_0.5_test_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz
+[PASS] cache civil_comments_toxicity_ge_0.5_test_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache cuad_066416523bc1759f__kmeans50__d8b5d4b49c688ff3.npz
+[PASS] cache cuad_competitive_restriction_pool_066416523bc1759f__00af0c9cd3ea5c5b.npz
+[PASS] cache cuad_competitive_restriction_pool_066416523bc1759f__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache cuad_competitive_restriction_test_066416523bc1759f__00af0c9cd3ea5c5b.npz
+[PASS] cache cuad_competitive_restriction_test_066416523bc1759f__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache jigsaw_31b92dad9bc03e1d__kmeans50__d8b5d4b49c688ff3.npz
+[PASS] cache jigsaw_threat_31b92dad9bc03e1d__kmeans50__d8b5d4b49c688ff3.npz
+[PASS] cache jigsaw_threat_pool_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz
+[PASS] cache jigsaw_threat_pool_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache jigsaw_threat_test_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz
+[PASS] cache jigsaw_threat_test_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz embedder metadata
+
+SUMMARY: 25 passed, 0 failed, 25 checks

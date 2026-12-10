@@ -1,0 +1,66 @@
+# ---- Secrets & credentials (NEVER commit) ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.yaml
+.secrets/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.Python
+.venv/
+venv/
+env/
+# requirements.lock.txt IS committed (reproducibility); venv dir is not.
+.ipynb_checkpoints/
+
+# ---- Caches: embeddings, datasets, models (large, regenerable) ----
+data/raw/
+data/cache/
+*.parquet
+*.npy
+*.npz
+*.faiss
+.cache/
+.hf_cache/
+.cache_embeddings/
+models_cache/
+
+# ---- Experiment outputs (keep structure, not large artifacts) ----
+results/**/*.json
+results/**/*.csv
+results/**/*.pkl
+figures/**/*.png
+figures/**/*.pdf
+!**/.gitkeep
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# ---- Logs ----
+*.log
+logs/
+results/step3b_jigsaw_threat/raw_trajectories.json
+results/step3b_jigsaw_threat_v1_coldstart_deviation/raw_trajectories.json
+results/**/raw_trajectories.json
+*.zip
+
+# ---- CUAD large regenerable artifacts (rebuild from data/raw/cuad + src/data/cuad.py) ----
+results/cuad/pool_passages.jsonl
+results/cuad/test_passages.jsonl
+results/cuad/acquisition_histories.json
+results/cuad_v2/acquisition_histories.json
+
+results/**/*.lock
+*.lock

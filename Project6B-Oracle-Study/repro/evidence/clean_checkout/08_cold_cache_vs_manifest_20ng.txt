@@ -1,0 +1,10 @@
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_pool_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_pool_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_test_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_test_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz embedder metadata
+
+SUMMARY: 4 passed, 0 failed, 4 checks
+[PASS] pool: cold re-embed 64 rows vs cache  -- max|diff|=0.000e+00 (tol 0.0001) min cosine=0.99999976
+[PASS] test: cold re-embed 64 rows vs cache  -- max|diff|=0.000e+00 (tol 0.0001) min cosine=0.99999976
+
+SUMMARY: 2 passed, 0 failed, 2 checks

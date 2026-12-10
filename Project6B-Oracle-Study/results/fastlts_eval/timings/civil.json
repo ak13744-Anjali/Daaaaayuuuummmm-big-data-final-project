@@ -1,0 +1,68 @@
+{
+  "dataset": "civil",
+  "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+  "note": "Component timings C1 (embed+cluster, amortized once), C2 (query setup), C3 (selection), C4 (retraining), C6 (inference). C5 (paid LLM teacher call) is N/A under the simulated gold oracle. Oracle reveal overhead is reported separately from the compute components.",
+  "C5_note": "N/A \u2014 no LLM teacher call in the simulated gold-label oracle.",
+  "C1_embed_cluster": {
+    "embed_load_s": 0.26790425018407404,
+    "embed_detail": {
+      "embed_pool_s": 0.15429895906709135,
+      "embed_test_s": 0.08193591702729464,
+      "pool_rows": 71653,
+      "test_rows": 41806
+    },
+    "cluster_load_s": 0.006928417133167386,
+    "note": "C1 is amortized ONCE across all paraphrases/seeds; embeddings + k-means are cached (load time shown). A cold build re-embeds the pool (recorded in embed_detail) + fits k-means."
+  },
+  "per_run": [
+    {
+      "query_id": "q1_plain",
+      "seed": 0,
+      "budget": 1000,
+      "n_acquired": 1000,
+      "trajectory_matches_committed_history": true,
+      "components_s": {
+        "C2_query_setup_s": 0.2653581250924617,
+        "C3_selection_s": 2.5135585244279355,
+        "C4_retrain_s": 0.11102791572920978,
+        "C6_inference_s": 1.1241529549006373
+      },
+      "sum_components_s": 4.014097520150244,
+      "measured_total_s": 4.0221117089968175,
+      "oracle_reveal_overhead_s": 0.008014188846573234
+    },
+    {
+      "query_id": "q2_hostile",
+      "seed": 0,
+      "budget": 1000,
+      "n_acquired": 1000,
+      "trajectory_matches_committed_history": true,
+      "components_s": {
+        "C2_query_setup_s": 0.7068647919222713,
+        "C3_selection_s": 5.658357527805492,
+        "C4_retrain_s": 0.20349262515082955,
+        "C6_inference_s": 2.0810483740642667
+      },
+      "sum_components_s": 8.64976331894286,
+      "measured_total_s": 8.669293000129983,
+      "oracle_reveal_overhead_s": 0.01952968118712306
+    },
+    {
+      "query_id": "q3_attack",
+      "seed": 0,
+      "budget": 1000,
+      "n_acquired": 1000,
+      "trajectory_matches_committed_history": true,
+      "components_s": {
+        "C2_query_setup_s": 0.2497931660618633,
+        "C3_selection_s": 2.9976948793046176,
+        "C4_retrain_s": 0.11387104215100408,
+        "C6_inference_s": 1.2392405855935067
+      },
+      "sum_components_s": 4.600599673110992,
+      "measured_total_s": 4.607901999959722,
+      "oracle_reveal_overhead_s": 0.007302326848730445
+    }
+  ],
+  "all_trajectories_match_committed": true
+}

@@ -1,0 +1,290 @@
+== 1. environment
+[PASS] python 3.13.x  -- found 3.13.7 (tested: 3.13.7)
+[PASS] running inside a virtualenv
+[PASS] pin numpy==2.3.3  -- installed 2.3.3
+[PASS] pin scipy==1.18.1  -- installed 1.18.1
+[PASS] pin scikit-learn==1.9.1  -- installed 1.9.1
+[PASS] pin pandas==3.1.1  -- installed 3.1.1
+[PASS] pin torch==2.8.0  -- installed 2.8.0
+[PASS] pin transformers==4.56.1  -- installed 4.56.1
+[PASS] pin tokenizers==0.22.0  -- installed 0.22.0
+[PASS] pin safetensors==0.6.2  -- installed 0.6.2
+[PASS] pin huggingface_hub==0.36.2  -- installed 0.36.2
+[PASS] pin datasets==2.21.0  -- installed 2.21.0
+[PASS] pin PyYAML==6.0.2  -- installed 6.0.2
+[PASS] pin matplotlib==3.11.2  -- installed 3.11.2
+[PASS] pin pytest==9.2.0  -- installed 9.2.0
+[PASS] pin google-genai==1.75.0  -- installed 1.75.0
+[PASS] torch device  -- cpu build=True cuda=False threads=4
+hardware: macOS-15.3-arm64-arm-64bit-Mach-O machine=arm64 cpus=10 ram_gib=16.0
+[PASS] RAM >= 8 GiB (16 GiB recommended for Civil/Jigsaw)  -- 16.0 GiB
+
+SUMMARY: 18 passed, 0 failed, 18 checks
+== 2. repo-controlled input checksums
+[PASS] sha256 configs/jigsaw_threat_random.yaml
+[PASS] sha256 configs/queries_20newsgroups_rec.yaml
+[PASS] sha256 configs/queries_civil_comments_toxic.yaml
+[PASS] sha256 configs/queries_cuad_restrictive.yaml
+[PASS] sha256 configs/queries_jigsaw_threat.yaml
+[PASS] sha256 configs/step3a_jigsaw_threat.yaml
+[PASS] sha256 configs/step3b_jigsaw_threat.yaml
+[PASS] sha256 docs/PREREGISTRATION.md
+[PASS] sha256 docs/PROTOCOL.md
+[PASS] sha256 docs/RESULTS_PACKAGE.md
+[PASS] sha256 figures/step3b/20ng_s0_s2_s3.png
+[PASS] sha256 figures/step3b/civil_s0_s2_s3.png
+[PASS] sha256 figures/step3b/jigsaw_s0_s2_s3.png
+[PASS] sha256 figures/step3b/jigsaw_threat_s2_vs_s3_ap.png
+[PASS] sha256 results/archive_2026-11-30/README.md
+[PASS] sha256 results/archive_2026-11-30/step3b_study_20ng_histories_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_20ng_summary_15884ab_preP0.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_20ng_summary_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_civil_histories_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_civil_summary_15884ab_preP0.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_civil_summary_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_jigsaw_histories_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_jigsaw_summary_15884ab_preP0.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_jigsaw_summary_1ddc490.json
+[PASS] sha256 results/chung_anchor_civil/summary.json
+[PASS] sha256 results/cuad/INVALID.md
+[PASS] sha256 results/cuad/bootstrap.json
+[PASS] sha256 results/cuad/coverage.json
+[PASS] sha256 results/cuad/kinds_of_id.json
+[PASS] sha256 results/cuad/meta.json
+[PASS] sha256 results/cuad/readonly_report.json
+[PASS] sha256 results/cuad/summary.json
+[PASS] sha256 results/cuad_v2/bootstrap.json
+[PASS] sha256 results/cuad_v2/coverage.json
+[PASS] sha256 results/cuad_v2/summary.json
+[PASS] sha256 results/fastlts_eval/20ng/bootstrap.json
+[PASS] sha256 results/fastlts_eval/20ng/coverage_20ng.json
+[PASS] sha256 results/fastlts_eval/20ng/metrics.json
+[PASS] sha256 results/fastlts_eval/civil/bootstrap.json
+[PASS] sha256 results/fastlts_eval/civil/metrics.json
+[PASS] sha256 results/fastlts_eval/jigsaw/bootstrap.json
+[PASS] sha256 results/fastlts_eval/jigsaw/metrics.json
+[PASS] sha256 results/fastlts_eval/provenance.json
+[PASS] sha256 results/fastlts_eval/timings/20ng.json
+[PASS] sha256 results/fastlts_eval/timings/civil.json
+[PASS] sha256 results/fastlts_eval/timings/compare_jigsaw.json
+[PASS] sha256 results/fastlts_eval/timings/jigsaw.json
+[PASS] sha256 results/fastlts_eval/timings/provenance.json
+[PASS] sha256 results/step3a_jigsaw_threat/RESULTS_TABLE.md
+[PASS] sha256 results/step3a_jigsaw_threat/s0_runs.json
+[PASS] sha256 results/step3a_jigsaw_threat/summary.json
+[PASS] sha256 results/step3b3_diagnostics/full_pool_reference.json
+[PASS] sha256 results/step3b3_diagnostics/matched_controls.json
+[PASS] sha256 results/step3b3_diagnostics/matched_controls_raw_draws.json
+[PASS] sha256 results/step3b3_diagnostics/near_duplicate_jigsaw.json
+[PASS] sha256 results/step3b3_diagnostics/subtype_coverage_20ng.json
+[PASS] sha256 results/step3b_jigsaw_threat/acquisition_histories.json
+[PASS] sha256 results/step3b_jigsaw_threat/summary.json
+[PASS] sha256 results/step3b_jigsaw_threat_v1_coldstart_deviation/DEVIATION.md
+[PASS] sha256 results/step3b_jigsaw_threat_v1_coldstart_deviation/acquisition_histories.json
+[PASS] sha256 results/step3b_jigsaw_threat_v1_coldstart_deviation/summary.json
+[PASS] sha256 results/step3b_study_20ng/acquisition_histories.json
+[PASS] sha256 results/step3b_study_20ng/summary.json
+[PASS] sha256 results/step3b_study_civil/acquisition_histories.json
+[PASS] sha256 results/step3b_study_civil/summary.json
+[PASS] sha256 results/step3b_study_jigsaw/acquisition_histories.json
+[PASS] sha256 results/step3b_study_jigsaw/summary.json
+
+SUMMARY: 67 passed, 0 failed, 67 checks
+== 3. dataset construction check: 20ng
+SUMMARY: 15 passed, 0 failed, 15 checks
+== 4. embeddings (cache): 20ng
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_pool_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_pool_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_test_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz
+[PASS] cache 20newsgroups_rec_autos_moto_baseball_hockey_test_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz embedder metadata
+
+SUMMARY: 4 passed, 0 failed, 4 checks
+== 5. S0-S3 + FAST-LTS acquisition study: 20ng
+SIMULATED GOLD-LABEL ACQUISITION — NOT LLM LABELING  [20ng]
+pool=9467 (prev 0.01003) test=6388 (prev 0.2099) target_prev=0.01 ap_key=prevalence_adjusted_ap
+embeddings (cache): {'embed_pool_s': 0.03781445790082216, 'embed_test_s': 0.022671084152534604, 'pool_rows': 9467, 'test_rows': 6388}
+
+=== [20ng] S0 random (20 seeds) — prevalence_adjusted_ap ===
+  b100: posμ=1.1 fail=35% condAP=0.271(n=13) ITT=0.180
+  b250: posμ=2.6 fail=10% condAP=0.342(n=18) ITT=0.309
+  b500: posμ=5.7 fail=0% condAP=0.377(n=20) ITT=0.377
+  b1000: posμ=10.7 fail=0% condAP=0.529(n=20) ITT=0.529
+=== [20ng] PRIMARY S3-S2 @1000 (two-level bootstrap) ===
+    q1_plain: S2=0.700(p88) S3=0.701(p87.4) Δ=+0.0013 CI=[-0.0046,+0.0071] excl0=False
+    q2_hobby: S2=0.700(p88) S3=0.700(p87.4) Δ=-0.0002 CI=[-0.0059,+0.0047] excl0=False
+      q3_fan: S2=0.700(p88) S3=0.700(p87.3) Δ=-0.0001 CI=[-0.0062,+0.0052] excl0=False
+Figure -> <scratch>/work2/figures/step3b/20ng_s0_s2_s3.png
+
+Summary -> <scratch>/work2/results/step3b_study_20ng/summary.json
+== 6. FAST-LTS CIs, F1_pi, diversity: 20ng
+
+===== 20ng =====
+  metrics: 344 method/query/seed/budget cells in 2s
+  bootstrap FAST-LTS @1000 (AP):
+    q1_plain vs S2: d=-0.0203 CI=[-0.0309,-0.0080] excl0=True
+    q1_plain vs S3: d=-0.0217 CI=[-0.0336,-0.0077] excl0=True
+    q2_hobby vs S2: d=-0.0229 CI=[-0.0339,-0.0095] excl0=True
+    q2_hobby vs S3: d=-0.0227 CI=[-0.0348,-0.0087] excl0=True
+    q3_fan vs S2: d=-0.0222 CI=[-0.0332,-0.0088] excl0=True
+    q3_fan vs S3: d=-0.0221 CI=[-0.0342,-0.0081] excl0=True
+  20NG coverage written (exact pool-based rarefaction; N_pool_pos=95, kinds=4)
+    S0         mean_norm_cov=0.6 mean_obs-exp=-0.025360565852834853
+    S1         mean_norm_cov=1.0 mean_obs-exp=0.0017336244193050983
+    S2         mean_norm_cov=0.9583333333333334 mean_obs-exp=-0.16666494073466162
+    S3         mean_norm_cov=0.9645833333333333 mean_obs-exp=-0.14166491703742787
+    FAST_LTS   mean_norm_cov=0.9604166666666667 mean_obs-exp=-0.1576103337474775
+
+DONE -> <scratch>/work2/results/fastlts_eval
+== 3. dataset construction check: jigsaw
+SUMMARY: 16 passed, 0 failed, 16 checks
+== 4. embeddings (cache): jigsaw
+[PASS] cache jigsaw_threat_pool_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz
+[PASS] cache jigsaw_threat_pool_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache jigsaw_threat_test_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz
+[PASS] cache jigsaw_threat_test_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz embedder metadata
+
+SUMMARY: 4 passed, 0 failed, 4 checks
+== 5. S0-S3 + FAST-LTS acquisition study: jigsaw
+<scratch>/work2/scripts/run_step3b_study.py:281: RuntimeWarning: Mean of empty slice
+  means = [np.nanmean([metric(cp(r, b)) if metric(cp(r, b)) is not None else np.nan for r in runs]) for b in budgets]
+SIMULATED GOLD-LABEL ACQUISITION — NOT LLM LABELING  [jigsaw]
+pool=103550 (prev 0.00296) test=55757 (prev 0.0029) target_prev=None ap_key=average_precision
+embeddings (cache): {'embed_pool_s': 0.2072670829948038, 'embed_test_s': 0.105759666999802, 'pool_rows': 103550, 'test_rows': 55757}
+
+=== [jigsaw] S0 random (20 seeds) — average_precision ===
+  b100: posμ=0.2 fail=75% condAP=0.097(n=5) ITT=0.027
+  b250: posμ=0.7 fail=50% condAP=0.083(n=10) ITT=0.043
+  b500: posμ=1.6 fail=15% condAP=0.105(n=17) ITT=0.090
+  b1000: posμ=3.0 fail=0% condAP=0.141(n=20) ITT=0.141
+=== [jigsaw] PRIMARY S3-S2 @1000 (two-level bootstrap) ===
+    q1_plain: S2=0.417(p211) S3=0.401(p185.3) Δ=-0.0155 CI=[-0.0287,-0.0042] excl0=True
+   q2_intent: S2=0.412(p207) S3=0.399(p183.7) Δ=-0.0134 CI=[-0.0251,-0.0027] excl0=True
+   q3_direct: S2=0.423(p223) S3=0.417(p211.8) Δ=-0.0057 CI=[-0.0142,+0.0026] excl0=False
+Figure -> <scratch>/work2/figures/step3b/jigsaw_s0_s2_s3.png
+
+Summary -> <scratch>/work2/results/step3b_study_jigsaw/summary.json
+== 6. FAST-LTS CIs, F1_pi, diversity: jigsaw
+
+===== jigsaw =====
+  metrics: 344 method/query/seed/budget cells in 10s
+  bootstrap FAST-LTS @1000 (AP):
+    q1_plain vs S2: d=-0.0141 CI=[-0.0308,+0.0012] excl0=False
+    q1_plain vs S3: d=+0.0014 CI=[-0.0123,+0.0155] excl0=False
+    q2_intent vs S2: d=-0.0104 CI=[-0.0306,+0.0088] excl0=False
+    q2_intent vs S3: d=+0.0030 CI=[-0.0130,+0.0198] excl0=False
+    q3_direct vs S2: d=-0.0174 CI=[-0.0354,-0.0013] excl0=True
+    q3_direct vs S3: d=-0.0116 CI=[-0.0247,+0.0007] excl0=False
+
+DONE -> <scratch>/work2/results/fastlts_eval
+== 3. dataset construction check: civil
+SUMMARY: 16 passed, 0 failed, 16 checks
+== 4. embeddings (cache): civil
+[PASS] cache civil_comments_toxicity_ge_0.5_pool_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz
+[PASS] cache civil_comments_toxicity_ge_0.5_pool_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz embedder metadata
+[PASS] cache civil_comments_toxicity_ge_0.5_test_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz
+[PASS] cache civil_comments_toxicity_ge_0.5_test_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz embedder metadata
+
+SUMMARY: 4 passed, 0 failed, 4 checks
+== 5. S0-S3 + FAST-LTS acquisition study: civil
+<scratch>/work2/scripts/run_step3b_study.py:281: RuntimeWarning: Mean of empty slice
+  means = [np.nanmean([metric(cp(r, b)) if metric(cp(r, b)) is not None else np.nan for r in runs]) for b in budgets]
+SIMULATED GOLD-LABEL ACQUISITION — NOT LLM LABELING  [civil]
+pool=71653 (prev 0.00300) test=41806 (prev 0.0799) target_prev=0.003 ap_key=prevalence_adjusted_ap
+embeddings (cache): {'embed_pool_s': 0.12754487502388656, 'embed_test_s': 0.0670343330129981, 'pool_rows': 71653, 'test_rows': 41806}
+
+=== [civil] S0 random (20 seeds) — prevalence_adjusted_ap ===
+  b100: posμ=0.5 fail=65% condAP=0.006(n=7) ITT=0.004
+  b250: posμ=1.1 fail=35% condAP=0.006(n=13) ITT=0.005
+  b500: posμ=2.0 fail=15% condAP=0.006(n=17) ITT=0.005
+  b1000: posμ=3.6 fail=0% condAP=0.007(n=20) ITT=0.007
+=== [civil] PRIMARY S3-S2 @1000 (two-level bootstrap) ===
+    q1_plain: S2=0.006(p10) S3=0.006(p8.3) Δ=-0.0001 CI=[-0.0014,+0.0007] excl0=False
+  q2_hostile: S2=0.042(p27) S3=0.034(p24.4) Δ=-0.0072 CI=[-0.0188,+0.0010] excl0=False
+   q3_attack: S2=0.050(p32) S3=0.033(p20.5) Δ=-0.0168 CI=[-0.0310,-0.0054] excl0=True
+Figure -> <scratch>/work2/figures/step3b/civil_s0_s2_s3.png
+
+Summary -> <scratch>/work2/results/step3b_study_civil/summary.json
+== 6. FAST-LTS CIs, F1_pi, diversity: civil
+
+===== civil =====
+  metrics: 344 method/query/seed/budget cells in 4s
+  bootstrap FAST-LTS @1000 (AP):
+    q1_plain vs S2: d=+0.0001 CI=[-0.0016,+0.0013] excl0=False
+    q1_plain vs S3: d=+0.0001 CI=[-0.0010,+0.0014] excl0=False
+    q2_hostile vs S2: d=+0.0127 CI=[+0.0035,+0.0198] excl0=True
+    q2_hostile vs S3: d=+0.0198 CI=[+0.0113,+0.0300] excl0=True
+    q3_attack vs S2: d=+0.0072 CI=[-0.0024,+0.0147] excl0=False
+    q3_attack vs S3: d=+0.0240 CI=[+0.0116,+0.0367] excl0=True
+
+DONE -> <scratch>/work2/results/fastlts_eval
+== 7. matched-composition diagnostics
+SIMULATED GOLD-LABEL ACQUISITION — NOT LLM LABELING  [3B-3 diagnostics]
+
+[near-dup jigsaw] {'dataset': 'jigsaw', 'threshold': 0.99, 'n_test': 55757, 'n_near_dup': 716, 'near_dup_fraction': 0.012841436949620675, 'near_dup_positive_prevalence': 0.0013966480446927375, 'test_positive_prevalence': 0.002941334720304177, 's2q3_ap_full_test': 0.42259995772506814, 's2q3_ap_excluding_near_dups': 0.4260391615618231}
+[20ng subtype coverage] mean=1.00 min=1.00 max=1.00 (of 4 subclasses)
+[full-pool ref jigsaw] {'C=0.25': {'ap': 0.39283183466645416, 'prevalence_adjusted_ap': None}, 'C=1.0': {'ap': 0.3904719024813363, 'prevalence_adjusted_ap': None}, 'C=4.0': {'ap': 0.3923141322741528, 'prevalence_adjusted_ap': None}}
+[full-pool ref civil] {'C=0.25': {'ap': 0.4056563761038708, 'prevalence_adjusted_ap': 0.04913066101358559}, 'C=1.0': {'ap': 0.38601910531874045, 'prevalence_adjusted_ap': 0.04476370277255162}, 'C=4.0': {'ap': 0.36418559749850016, 'prevalence_adjusted_ap': 0.039434559835178434}}
+[full-pool ref 20ng] {'C=0.25': {'ap': 0.9416717726493328, 'prevalence_adjusted_ap': 0.6652741677742278}, 'C=1.0': {'ap': 0.9403205647389155, 'prevalence_adjusted_ap': 0.6899320358176116}, 'C=4.0': {'ap': 0.935920621174837, 'prevalence_adjusted_ap': 0.7030302259808429}}
+[matched controls jigsaw] running (200 draws; all S2 + 10 S3 seeds)...
+   jigsaw S2_greedy q1_plain: pct=1.0 sel=0.1249 posfix=0.312 negfix=0.3076
+   jigsaw S2_greedy q2_intent: pct=1.0 sel=0.1184 posfix=0.3064 negfix=0.2928
+   jigsaw S2_greedy q3_direct: pct=1.0 sel=0.1293 posfix=0.3021 negfix=0.1731
+   jigsaw S3 q1_plain: mean percentile over 10 seeds = 1.00
+   jigsaw S3 q2_intent: mean percentile over 10 seeds = 1.00
+   jigsaw S3 q3_direct: mean percentile over 10 seeds = 1.00
+[matched controls civil] running (200 draws; all S2 + 10 S3 seeds)...
+   civil S2_greedy q1_plain: pct=0.025 sel=-0.0065 posfix=0.0064 negfix=0.0041
+   civil S2_greedy q2_hostile: pct=1.0 sel=0.0212 posfix=0.0371 negfix=0.0034
+   civil S2_greedy q3_attack: pct=1.0 sel=0.027 posfix=0.0388 negfix=0.0033
+   civil S3 q1_plain: mean percentile over 10 seeds = 0.03
+   civil S3 q2_hostile: mean percentile over 10 seeds = 0.84
+   civil S3 q3_attack: mean percentile over 10 seeds = 0.82
+[matched controls 20ng] running (200 draws; all S2 + 10 S3 seeds)...
+   20ng S2_greedy q1_plain: pct=1.0 sel=0.0608 posfix=0.5976 negfix=0.7175
+   20ng S2_greedy q2_hobby: pct=1.0 sel=0.0607 posfix=0.5976 negfix=0.717
+   20ng S2_greedy q3_fan: pct=1.0 sel=0.0611 posfix=0.5976 negfix=0.7177
+   20ng S3 q1_plain: mean percentile over 10 seeds = 1.00
+   20ng S3 q2_hobby: mean percentile over 10 seeds = 1.00
+   20ng S3 q3_fan: mean percentile over 10 seeds = 1.00
+
+[3B-3] done in 595s -> <scratch>/work2/results/step3b3_diagnostics
+== 8. consolidated tables + figures
+wrote docs/RESULTS_PACKAGE.md (3/9 CIs exclude zero)
+figures regenerated by step 5: figures/step3b/*_s0_s2_s3.png (PNG bytes are not compared; matplotlib/platform dependent)
+== 9. compare regenerated JSON with committed baseline (rtol=1e-9)
+[PASS] compare results/step3b_study_20ng/summary.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/step3b_study_20ng/acquisition_histories.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/fastlts_eval/20ng/metrics.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/fastlts_eval/20ng/bootstrap.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/fastlts_eval/20ng/coverage_20ng.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/step3b_study_jigsaw/summary.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/step3b_study_jigsaw/acquisition_histories.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/fastlts_eval/jigsaw/metrics.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/fastlts_eval/jigsaw/bootstrap.json (rtol=1e-09, atol=1e-09)  -- identical
+[FAIL] compare results/step3b_study_civil/summary.json (rtol=1e-09, atol=1e-09)  -- 425 differences; first: FAST_LTS/0/checkpoints/2/average_precision: 0.1227798999135153 vs 0.12256615266891308
+[FAIL] compare results/step3b_study_civil/acquisition_histories.json (rtol=1e-09, atol=1e-09)  -- 13098 differences; first: FAST_LTS/0/acquired_ids/270: 'cc-7448' != 'cc-81984'
+[FAIL] compare results/fastlts_eval/civil/metrics.json (rtol=1e-09, atol=1e-09)  -- 144 differences; first: rows/226/ap: 0.0055528364404973315 vs 0.005543099409239736
+[FAIL] compare results/fastlts_eval/civil/bootstrap.json (rtol=1e-09, atol=1e-09)  -- 149 differences; first: by_query_budget/q1_plain/1000/FASTLTS_minus_S2_AP/ci95_hi: 0.0011912576358746195 vs 0.0012983317929481943
+[PASS] compare results/step3b3_diagnostics/matched_controls.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/step3b3_diagnostics/full_pool_reference.json (rtol=1e-09, atol=1e-09)  -- identical
+
+SUMMARY: 11 passed, 4 failed, 15 checks
+    10003.79 real      9553.89 user       597.72 sys
+          2497495040  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            37812303  page reclaims
+              201291  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 559  messages sent
+                1637  messages received
+                   0  signals received
+               46361  voluntary context switches
+            13448913  involuntary context switches
+            43961460  instructions retired
+            34500529  cycles elapsed
+             1327368  peak memory footprint
+RC=1

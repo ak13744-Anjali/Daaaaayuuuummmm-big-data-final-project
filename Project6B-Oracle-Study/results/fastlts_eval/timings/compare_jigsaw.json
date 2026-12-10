@@ -1,0 +1,131 @@
+{
+  "dataset": "jigsaw",
+  "budget": 1000,
+  "n_rounds": 40,
+  "n_reps": 5,
+  "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+  "C5_note": "N/A \u2014 no LLM teacher call in the simulated gold oracle.",
+  "C1_one_time_shared": {
+    "cold_kmeans_fit_s": 96.33456974988803,
+    "cached_embed_load_s": {
+      "embed_pool_s": 0.22363533405587077,
+      "embed_test_s": 0.12619112501852214,
+      "pool_rows": 103550,
+      "test_rows": 55757
+    },
+    "pool_rows": 103550,
+    "test_rows": 55757,
+    "embed_throughput_rows_per_s_planning": 30.8,
+    "true_embed_build_estimate_s": 3362.0129870129867,
+    "note": "C1 is ONE-TIME and shared across ALL samplers/paraphrases/seeds; cached across runs. cold embedding build cost not re-timed (uses cached vectors); see manifest / 30.8 rows/s"
+  },
+  "per_method": {
+    "S0": {
+      "n_reps": 5,
+      "total_s_median": 0.005966249853372574,
+      "total_s_worst": 0.006120666163042188,
+      "total_s_all": [
+        0.005966249853372574,
+        0.006120666163042188,
+        0.00544062489643693,
+        0.005782333202660084,
+        0.006104666972532868
+      ],
+      "per_round_overhead_s_median": 0.00014915624633431434,
+      "per_round_overhead_s_worst": 0.0001530166540760547,
+      "C4_retrain_s_median": 0.0,
+      "C4_retrain_s_worst": 0.0,
+      "C6_inference_s_median": 0.0,
+      "C6_inference_s_worst": 0.0,
+      "C3plusC2_selection_setup_s_median": 0.005966249853372574,
+      "has_lr": false
+    },
+    "S1": {
+      "n_reps": 5,
+      "total_s_median": 0.420194375095889,
+      "total_s_worst": 0.7222424999345094,
+      "total_s_all": [
+        0.7222424999345094,
+        0.4365204160567373,
+        0.420194375095889,
+        0.36957170790992677,
+        0.3426179161760956
+      ],
+      "per_round_overhead_s_median": 0.010504859377397225,
+      "per_round_overhead_s_worst": 0.018056062498362734,
+      "C4_retrain_s_median": 0.0,
+      "C4_retrain_s_worst": 0.0,
+      "C6_inference_s_median": 0.0,
+      "C6_inference_s_worst": 0.0,
+      "C3plusC2_selection_setup_s_median": 0.420194375095889,
+      "has_lr": false
+    },
+    "S2": {
+      "n_reps": 5,
+      "total_s_median": 6.240296582924202,
+      "total_s_worst": 6.367008917033672,
+      "total_s_all": [
+        6.242144166957587,
+        6.2161798749584705,
+        6.142029792070389,
+        6.240296582924202,
+        6.367008917033672
+      ],
+      "per_round_overhead_s_median": 0.15600741457310505,
+      "per_round_overhead_s_worst": 0.1591752229258418,
+      "C4_retrain_s_median": 0.12596895662136376,
+      "C4_retrain_s_worst": 0.1378188335802406,
+      "C6_inference_s_median": 0.7550953717436641,
+      "C6_inference_s_worst": 0.7905651673208922,
+      "C3plusC2_selection_setup_s_median": 5.359232254559174,
+      "has_lr": true
+    },
+    "S3": {
+      "n_reps": 5,
+      "total_s_median": 6.510709958150983,
+      "total_s_worst": 7.014440416824073,
+      "total_s_all": [
+        6.588506083004177,
+        7.014440416824073,
+        6.510709958150983,
+        6.468371875118464,
+        6.48541370802559
+      ],
+      "per_round_overhead_s_median": 0.16276774895377458,
+      "per_round_overhead_s_worst": 0.17536101042060181,
+      "C4_retrain_s_median": 0.11435874784365296,
+      "C4_retrain_s_worst": 0.12068999698385596,
+      "C6_inference_s_median": 0.6839781247545034,
+      "C6_inference_s_worst": 0.9837748729623854,
+      "C3plusC2_selection_setup_s_median": 5.7123730855528265,
+      "has_lr": true
+    },
+    "FAST_LTS": {
+      "n_reps": 5,
+      "total_s_median": 8.817071917001158,
+      "total_s_worst": 10.151963541982695,
+      "total_s_all": [
+        8.817071917001158,
+        8.806785291992128,
+        8.774430624907836,
+        8.931047833990306,
+        10.151963541982695
+      ],
+      "per_round_overhead_s_median": 0.22042679792502895,
+      "per_round_overhead_s_worst": 0.2537990885495674,
+      "C4_retrain_s_median": 0.1328501650132239,
+      "C4_retrain_s_worst": 0.16076716408133507,
+      "C6_inference_s_median": 0.7363181279506534,
+      "C6_inference_s_worst": 1.0121216245461255,
+      "C3plusC2_selection_setup_s_median": 7.947903624037281,
+      "has_lr": true
+    }
+  },
+  "note": "Comparative timing across S0/S1/S2/S3/FAST-LTS, 5 reps, per-round median + worst-case. C1 (embedding + cold k-means) is one-time and shared. Instrumentation equivalent: all LR-using samplers timed via the same LR fit/predict wrapper; totals via the same .acquire() call.",
+  "git": {
+    "commit": "45945f477709506f6986d317e387a89ebe588c3d",
+    "dirty": true,
+    "diff_sha256": "f861460a8b6c0da5f4ee3ad8076f7fa950d886b373697743afec106b8d61f6a6",
+    "dirty_note": "working tree had uncommitted changes when this run executed; diff hash recorded. Prefer committing before official runs."
+  }
+}

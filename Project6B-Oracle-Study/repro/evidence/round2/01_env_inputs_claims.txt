@@ -1,0 +1,120 @@
+# clone from bundle, commit 6ac17be7003f5957d58e1721b8504a9720981534
+[PASS] python 3.13.x  -- found 3.13.7 (tested: 3.13.7)
+[PASS] running inside a virtualenv
+[PASS] pin numpy==2.3.3  -- installed 2.3.3
+[PASS] pin scipy==1.18.1  -- installed 1.18.1
+[PASS] pin scikit-learn==1.9.1  -- installed 1.9.1
+[PASS] pin pandas==3.1.1  -- installed 3.1.1
+[PASS] pin torch==2.8.0  -- installed 2.8.0
+[PASS] pin transformers==4.56.1  -- installed 4.56.1
+[PASS] pin tokenizers==0.22.0  -- installed 0.22.0
+[PASS] pin safetensors==0.6.2  -- installed 0.6.2
+[PASS] pin huggingface_hub==0.36.2  -- installed 0.36.2
+[PASS] pin datasets==2.21.0  -- installed 2.21.0
+[PASS] pin PyYAML==6.0.2  -- installed 6.0.2
+[PASS] pin matplotlib==3.11.2  -- installed 3.11.2
+[PASS] pin pytest==9.2.0  -- installed 9.2.0
+[PASS] pin google-genai==1.75.0  -- installed 1.75.0
+[PASS] torch device  -- cpu build=True cuda=False threads=4
+hardware: macOS-15.3-arm64-arm-64bit-Mach-O machine=arm64 cpus=10 ram_gib=16.0
+[PASS] RAM >= 8 GiB (16 GiB recommended for Civil/Jigsaw)  -- 16.0 GiB
+
+SUMMARY: 18 passed, 0 failed, 18 checks
+[PASS] sha256 configs/jigsaw_threat_random.yaml
+[PASS] sha256 configs/queries_20newsgroups_rec.yaml
+[PASS] sha256 configs/queries_civil_comments_toxic.yaml
+[PASS] sha256 configs/queries_cuad_restrictive.yaml
+[PASS] sha256 configs/queries_jigsaw_threat.yaml
+[PASS] sha256 configs/step3a_jigsaw_threat.yaml
+[PASS] sha256 configs/step3b_jigsaw_threat.yaml
+[PASS] sha256 docs/PREREGISTRATION.md
+[PASS] sha256 docs/PROTOCOL.md
+[PASS] sha256 docs/RESULTS_PACKAGE.md
+[PASS] sha256 figures/step3b/20ng_s0_s2_s3.png
+[PASS] sha256 figures/step3b/civil_s0_s2_s3.png
+[PASS] sha256 figures/step3b/jigsaw_s0_s2_s3.png
+[PASS] sha256 figures/step3b/jigsaw_threat_s2_vs_s3_ap.png
+[PASS] sha256 results/archive_2026-11-30/README.md
+[PASS] sha256 results/archive_2026-11-30/step3b_study_20ng_histories_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_20ng_summary_15884ab_preP0.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_20ng_summary_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_civil_histories_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_civil_summary_15884ab_preP0.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_civil_summary_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_jigsaw_histories_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_jigsaw_summary_15884ab_preP0.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_jigsaw_summary_1ddc490.json
+[PASS] sha256 results/chung_anchor_civil/summary.json
+[PASS] sha256 results/cuad/INVALID.md
+[PASS] sha256 results/cuad/bootstrap.json
+[PASS] sha256 results/cuad/coverage.json
+[PASS] sha256 results/cuad/kinds_of_id.json
+[PASS] sha256 results/cuad/meta.json
+[PASS] sha256 results/cuad/readonly_report.json
+[PASS] sha256 results/cuad/summary.json
+[PASS] sha256 results/cuad_v2/acquisition_histories.json
+[PASS] sha256 results/cuad_v2/bootstrap.json
+[PASS] sha256 results/cuad_v2/coverage.json
+[PASS] sha256 results/cuad_v2/summary.json
+[PASS] sha256 results/fastlts_eval/20ng/bootstrap.json
+[PASS] sha256 results/fastlts_eval/20ng/coverage_20ng.json
+[PASS] sha256 results/fastlts_eval/20ng/metrics.json
+[PASS] sha256 results/fastlts_eval/civil/bootstrap.json
+[PASS] sha256 results/fastlts_eval/civil/metrics.json
+[PASS] sha256 results/fastlts_eval/jigsaw/bootstrap.json
+[PASS] sha256 results/fastlts_eval/jigsaw/metrics.json
+[PASS] sha256 results/fastlts_eval/provenance.json
+[PASS] sha256 results/fastlts_eval/timings/20ng.json
+[PASS] sha256 results/fastlts_eval/timings/civil.json
+[PASS] sha256 results/fastlts_eval/timings/compare_jigsaw.json
+[PASS] sha256 results/fastlts_eval/timings/jigsaw.json
+[PASS] sha256 results/fastlts_eval/timings/provenance.json
+[PASS] sha256 results/step3a_jigsaw_threat/RESULTS_TABLE.md
+[PASS] sha256 results/step3a_jigsaw_threat/s0_runs.json
+[PASS] sha256 results/step3a_jigsaw_threat/summary.json
+[PASS] sha256 results/step3b3_diagnostics/full_pool_reference.json
+[PASS] sha256 results/step3b3_diagnostics/matched_controls.json
+[PASS] sha256 results/step3b3_diagnostics/matched_controls_raw_draws.json
+[PASS] sha256 results/step3b3_diagnostics/near_duplicate_jigsaw.json
+[PASS] sha256 results/step3b3_diagnostics/subtype_coverage_20ng.json
+[PASS] sha256 results/step3b_jigsaw_threat/acquisition_histories.json
+[PASS] sha256 results/step3b_jigsaw_threat/summary.json
+[PASS] sha256 results/step3b_jigsaw_threat_v1_coldstart_deviation/DEVIATION.md
+[PASS] sha256 results/step3b_jigsaw_threat_v1_coldstart_deviation/acquisition_histories.json
+[PASS] sha256 results/step3b_jigsaw_threat_v1_coldstart_deviation/summary.json
+[PASS] sha256 results/step3b_study_20ng/acquisition_histories.json
+[PASS] sha256 results/step3b_study_20ng/summary.json
+[PASS] sha256 results/step3b_study_civil/acquisition_histories.json
+[PASS] sha256 results/step3b_study_civil/summary.json
+[PASS] sha256 results/step3b_study_jigsaw/acquisition_histories.json
+[PASS] sha256 results/step3b_study_jigsaw/summary.json
+
+SUMMARY: 68 passed, 0 failed, 68 checks
+[PASS] DATA-jigsaw [exact/saved] (14 checks)
+[PASS] DATA-civil [exact/saved] (14 checks)
+[PASS] DATA-20ng [exact/saved] (14 checks)
+[PASS] DATA-cuad_v2 [exact/saved] (8 checks)
+[PASS] S3S2-jigsaw [deterministic_float/saved] (51 checks)
+[PASS] S0-jigsaw [deterministic_float/saved] (20 checks)
+[PASS] S3S2-civil [deterministic_float/saved] (51 checks)
+[PASS] S0-civil [deterministic_float/saved] (20 checks)
+[PASS] S3S2-20ng [deterministic_float/saved] (51 checks)
+[PASS] S0-20ng [deterministic_float/saved] (20 checks)
+[PASS] FASTLTS-jigsaw [cluster_dependent/saved] (288 checks)
+[PASS] METRICS-jigsaw [cluster_dependent/saved] (127 checks)
+[PASS] FASTLTS-civil [cluster_dependent/saved] (272 checks)
+[PASS] METRICS-civil [cluster_dependent/saved] (127 checks)
+[PASS] FASTLTS-20ng [cluster_dependent/saved] (288 checks)
+[PASS] METRICS-20ng [cluster_dependent/saved] (127 checks)
+[PASS] DIVERSITY-20ng [cluster_dependent/saved] (436 checks)
+[PASS] CUAD-v2-eligibility [deterministic_float/saved] (8 checks)
+[PASS] CUAD-v2-bootstrap-present [hardware_dependent/saved] (3 checks)
+[PASS] MATCHED-jigsaw [deterministic_float/saved] (198 checks)
+[PASS] MATCHED-civil [deterministic_float/saved] (198 checks)
+[PASS] MATCHED-20ng [deterministic_float/saved] (198 checks)
+[PASS] ANCHOR-civil [deterministic_float/saved] (16 checks)
+[PASS] TIMING-jigsaw [hardware_dependent/saved] (3 checks)
+[PASS] TIMING-civil [hardware_dependent/saved] (3 checks)
+[PASS] TIMING-20ng [hardware_dependent/saved] (3 checks)
+
+SUMMARY: 26 passed, 0 failed, 26 checks

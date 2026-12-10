@@ -1,0 +1,32 @@
+git status (regenerated tree vs HEAD):
+ M results/fastlts_eval/provenance.json
+ M results/step3b_study_20ng/summary.json
+
+ results/fastlts_eval/provenance.json   |  4 ++--
+ results/step3b_study_20ng/summary.json | 13 ++++++-------
+ 2 files changed, 8 insertions(+), 9 deletions(-)
+
+sha256 of regenerated vs committed (byte identity):
+IDENTICAL results/step3b_study_20ng/acquisition_histories.json
+IDENTICAL results/fastlts_eval/20ng/metrics.json
+IDENTICAL results/fastlts_eval/20ng/bootstrap.json
+IDENTICAL results/fastlts_eval/20ng/coverage_20ng.json
+IDENTICAL docs/RESULTS_PACKAGE.md
+IDENTICAL figures/step3b/20ng_s0_s2_s3.png
+DIFFERS   results/step3b_study_20ng/summary.json
+
+[PASS] compare results/step3b_study_20ng/summary.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/step3b_study_20ng/acquisition_histories.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/fastlts_eval/20ng/metrics.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/fastlts_eval/20ng/bootstrap.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/fastlts_eval/20ng/coverage_20ng.json (rtol=1e-09, atol=1e-09)  -- identical
+
+SUMMARY: 5 passed, 0 failed, 5 checks
+
+[PASS] S3S2-20ng [deterministic_float/regen_same_platform] (51 checks)
+[PASS] S0-20ng [deterministic_float/regen_same_platform] (20 checks)
+[PASS] FASTLTS-20ng [deterministic_float/regen_same_platform] (288 checks)
+[PASS] METRICS-20ng [deterministic_float/regen_same_platform] (127 checks)
+[PASS] DIVERSITY-20ng [deterministic_float/regen_same_platform] (436 checks)
+
+SUMMARY: 5 passed, 0 failed, 5 checks

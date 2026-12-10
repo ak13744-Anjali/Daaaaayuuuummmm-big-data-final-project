@@ -1,0 +1,42 @@
+{
+  "target": "threat",
+  "embedder": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "tokenizer_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "pooling": "cls",
+    "max_length": 256,
+    "normalize": true,
+    "batch_size": 64
+  },
+  "timing": {
+    "embed_pool_s": 3337.7170502910158,
+    "embed_test_s": 1835.076314750011,
+    "pool_rows": 103550,
+    "test_rows": 55757
+  },
+  "total_s": 5172.9001810000045,
+  "throughput_rows_per_s": 30.796457388668074,
+  "pool_shape": [
+    103550,
+    384
+  ],
+  "test_shape": [
+    55757,
+    384
+  ],
+  "length_stats": {
+    "words_mean": 67.31873491067117,
+    "words_p95": 230.0,
+    "words_max": 1411,
+    "max_length_tokens": 256
+  },
+  "split_fingerprint": "31b92dad9bc03e1d",
+  "dataset_manifest": {
+    "n_rows": 159307,
+    "ids_sha256": "7fedd3a688cb9b411fd98d965bde8b764e6e296ddca0acc3d24e3e182ea828f4",
+    "texts_sha256": "34c5714e0fb18a49fcbd5103293061015b032a3d242d1eb0447d414b85d3ff36",
+    "labels_sha256": "08deeb9bc86c95246f82bba13d3cb32903c4148a9ee4ac95e9a1ba73a79ca1dd",
+    "n_positive": 470
+  }
+}

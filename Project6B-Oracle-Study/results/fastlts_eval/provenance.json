@@ -1,0 +1,9 @@
+{
+  "git": {
+    "commit": "8363ba02bc14238f41c102de1a228e27043038a3",
+    "dirty": true,
+    "diff_sha256": "de13ceab2cbd2c949e8518fd167852d226956d925d254300b1c08e92f63ede52",
+    "dirty_note": "working tree had uncommitted changes when this run executed; diff hash recorded. Prefer committing before official runs."
+  },
+  "note": "regenerated from saved acquisition histories + cached embeddings; NO re-acquisition"
+}

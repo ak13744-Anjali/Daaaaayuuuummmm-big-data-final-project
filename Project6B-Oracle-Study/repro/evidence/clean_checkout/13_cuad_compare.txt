@@ -1,0 +1,9 @@
+[PASS] compare results/cuad_v2/summary.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/cuad_v2/bootstrap.json (rtol=1e-09, atol=1e-09)  -- identical
+[PASS] compare results/cuad_v2/coverage.json (rtol=1e-09, atol=1e-09)  -- identical
+
+SUMMARY: 3 passed, 0 failed, 3 checks
+[PASS] DATA-cuad_v2 [exact/regen_same_platform] (8 checks)
+[PASS] CUAD-v2-eligibility [deterministic_float/regen_same_platform] (8 checks)
+
+SUMMARY: 2 passed, 0 failed, 2 checks

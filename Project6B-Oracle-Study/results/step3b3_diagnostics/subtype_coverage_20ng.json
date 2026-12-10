@@ -1,0 +1,340 @@
+{
+  "positive_subclasses": [
+    "rec.autos",
+    "rec.motorcycles",
+    "rec.sport.baseball",
+    "rec.sport.hockey"
+  ],
+  "by_method": {
+    "S2_q1_plain_None": {
+      "n_positive": 88,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S2_q2_hobby_None": {
+      "n_positive": 88,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S2_q3_fan_None": {
+      "n_positive": 88,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_0": {
+      "n_positive": 88,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_1": {
+      "n_positive": 89,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_2": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_3": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_4": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_5": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_6": {
+      "n_positive": 88,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_7": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_8": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q1_plain_9": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_0": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_1": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_2": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_3": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_4": {
+      "n_positive": 89,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_5": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_6": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_7": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_8": {
+      "n_positive": 89,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q2_hobby_9": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_0": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_1": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_2": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_3": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_4": {
+      "n_positive": 89,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_5": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_6": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_7": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_8": {
+      "n_positive": 88,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    },
+    "S3_q3_fan_9": {
+      "n_positive": 87,
+      "subtypes_covered": [
+        "rec.autos",
+        "rec.motorcycles",
+        "rec.sport.baseball",
+        "rec.sport.hockey"
+      ],
+      "coverage": 1.0
+    }
+  }
+}

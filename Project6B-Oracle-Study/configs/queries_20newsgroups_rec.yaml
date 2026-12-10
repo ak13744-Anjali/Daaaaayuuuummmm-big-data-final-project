@@ -1,0 +1,31 @@
+# FROZEN query predicates for 20 Newsgroups "recreation" positive (Step 3B).
+# Positive = membership in {rec.autos, rec.motorcycles, rec.sport.baseball,
+# rec.sport.hockey}. The paraphrases describe the SAME union concept (posts
+# about cars, motorcycles, baseball, or hockey) without naming the gold classes
+# in a way that would be a trivial label leak via the query string — they use
+# the natural topic vocabulary a user would type.
+#
+# FROZEN: do not edit wording based on test AP. Query instruction on queries
+# only; documents embedded without a prefix.
+
+target: rec_autos_moto_baseball_hockey
+dataset: 20newsgroups
+annotation_definition: >
+  Positive = Usenet post whose group is one of rec.autos, rec.motorcycles,
+  rec.sport.baseball, rec.sport.hockey (cars, motorcycles, baseball, hockey).
+
+bge_query_instruction: "Represent this sentence for searching relevant passages: "
+embed_documents_with_instruction: false
+
+paraphrases:
+  - id: q1_plain
+    text: "A discussion about cars, motorcycles, baseball, or hockey."
+  - id: q2_hobby
+    text: "Recreation and sports: automobiles, motorbikes, and ball games like baseball and hockey."
+  - id: q3_fan
+    text: "Fans talking about driving, riding, or watching baseball and hockey games."
+
+notes: >
+  Reported separately as deterministic query variants. Subtype coverage over the
+  4 positive classes is computed from ANALYSIS-ONLY metadata, never from
+  sampler-facing features.

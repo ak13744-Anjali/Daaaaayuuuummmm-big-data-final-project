@@ -1,0 +1,38 @@
+# Step 3B-1 config — S2/S3 on cached Jigsaw `threat` embeddings.
+dataset:
+  name: jigsaw
+  source: hf
+  target: threat
+  split_seed: 0
+  test_frac: 0.35
+  conflict_policy: drop_conflicts
+
+embedding:
+  model: BAAI/bge-small-en-v1.5
+  max_length: 256
+  normalize: true
+  batch_size: 64
+  cache_dir: .cache_embeddings
+
+query_config: configs/queries_jigsaw_threat.yaml
+
+proxy:
+  class_weight: balanced
+  C: 1.0
+  max_iter: 1000
+
+budgets: [100, 250, 500, 1000]
+max_budget: 1000
+threshold: 0.5
+
+s3_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # 10 stochastic seeds for S3
+
+matched_composition:
+  enabled: true
+  n_draws: 200
+  benchmark_draws: 20
+  time_budget_s: 1500
+
+output_dir: results/step3b_jigsaw_threat
+figures_dir: figures/step3b
+oracle: "SIMULATED GOLD-LABEL ACQUISITION — NOT LLM LABELING"

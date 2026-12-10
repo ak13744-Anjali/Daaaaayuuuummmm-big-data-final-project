@@ -1,0 +1,114 @@
+{
+ "archive": "ta_cache_v1.tar.gz",
+ "archive_bytes": 639884785,
+ "archive_sha256": "74ad00b701e9987f819913992e2c73e654d7770dc2ca92de867eca934b5e99dd",
+ "contains_raw_text": false,
+ "extract_root": "repository root (creates ./.cache_embeddings/)",
+ "files": [
+  {
+   "bytes": 15237609,
+   "dataset": "20ng",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/20newsgroups_rec_autos_moto_baseball_hockey_pool_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz",
+   "sha256": "55957665f492396fe6fc57cfc3320fe17f3a5305b55752b91c5c8a53e179ba53"
+  },
+  {
+   "bytes": 10282143,
+   "dataset": "20ng",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/20newsgroups_rec_autos_moto_baseball_hockey_test_5ad9f1d48fb10d0b__00af0c9cd3ea5c5b.npz",
+   "sha256": "f43804a974058f54722232450290c9efdecdf28d53f83872df8bc0d257825176"
+  },
+  {
+   "bytes": 118578,
+   "dataset": "20ng",
+   "kind": "other/kmeans",
+   "member": ".cache_embeddings/20ng_5ad9f1d48fb10d0b__kmeans50__d8b5d4b49c688ff3.npz",
+   "sha256": "6a791789326a78ced57d02c596eaf8eaa4f64dc8546ad67e2890d548c0e14ee5"
+  },
+  {
+   "bytes": 937770,
+   "dataset": "civil",
+   "kind": "other/kmeans",
+   "member": ".cache_embeddings/civil_3515bac8f86f2df1__kmeans50__d8b5d4b49c688ff3.npz",
+   "sha256": "24c9b06b4d18bb74e23d13d0ee4ae89e0fceea20a7a6aec37c878c2e69de4b06"
+  },
+  {
+   "bytes": 125005876,
+   "dataset": "civil_natural",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/civil_comments_toxicity_ge_0.5_pool_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz",
+   "sha256": "afcf655ae85d8f8f8e20342706971a0a69fa80b5401a3478ff9a1ce1ef27bff4"
+  },
+  {
+   "bytes": 115367843,
+   "dataset": "civil",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/civil_comments_toxicity_ge_0.5_pool_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz",
+   "sha256": "f586675f6a36dff254b6c9b6295b7f62868865e3a05186b39fd8322e57b5b162"
+  },
+  {
+   "bytes": 67312026,
+   "dataset": "civil_natural",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/civil_comments_toxicity_ge_0.5_test_0e8f2d13f0619138__00af0c9cd3ea5c5b.npz",
+   "sha256": "333ad6fc3294b26244b3954cf4fea3e3e32e73010e912c47f4b2d82a0493329e"
+  },
+  {
+   "bytes": 67312026,
+   "dataset": "civil",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/civil_comments_toxicity_ge_0.5_test_3515bac8f86f2df1__00af0c9cd3ea5c5b.npz",
+   "sha256": "333ad6fc3294b26244b3954cf4fea3e3e32e73010e912c47f4b2d82a0493329e"
+  },
+  {
+   "bytes": 1448609,
+   "dataset": "cuad",
+   "kind": "other/kmeans",
+   "member": ".cache_embeddings/cuad_066416523bc1759f__kmeans50__d8b5d4b49c688ff3.npz",
+   "sha256": "1c16402ae064aeb23ec3692db86516dac3ff8ce66241eb2944a6f887d97e540b"
+  },
+  {
+   "bytes": 28791078,
+   "dataset": "cuad",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/cuad_competitive_restriction_pool_066416523bc1759f__00af0c9cd3ea5c5b.npz",
+   "sha256": "e3079f36b7a1de9eded819de326780f223a5efc6e2666d8819414ba0e9e6daaf"
+  },
+  {
+   "bytes": 13451085,
+   "dataset": "cuad",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/cuad_competitive_restriction_test_066416523bc1759f__00af0c9cd3ea5c5b.npz",
+   "sha256": "662a57f27431e8d19779264de517909607085c9c01f3edf73aee112189ee08a6"
+  },
+  {
+   "bytes": 2175583,
+   "dataset": "jigsaw",
+   "kind": "other/kmeans",
+   "member": ".cache_embeddings/jigsaw_31b92dad9bc03e1d__kmeans50__d8b5d4b49c688ff3.npz",
+   "sha256": "7ba2a74108b700ac9139a2d39bec2ff7efadf3897fc2d5527e53a406a5d1e1b6"
+  },
+  {
+   "bytes": 2175583,
+   "dataset": "jigsaw",
+   "kind": "other/kmeans",
+   "member": ".cache_embeddings/jigsaw_threat_31b92dad9bc03e1d__kmeans50__d8b5d4b49c688ff3.npz",
+   "sha256": "a0a353e0b19be201dc928291d866eb43d3f5c7e963a2b8b0bd93c1e7f4f1eaca"
+  },
+  {
+   "bytes": 167545165,
+   "dataset": "jigsaw",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/jigsaw_threat_pool_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz",
+   "sha256": "e4801bc6eab33f684e2176cb3cabe05e06a567e499229b9b4f195efd8ffb3c2e"
+  },
+  {
+   "bytes": 90216091,
+   "dataset": "jigsaw",
+   "kind": "embeddings",
+   "member": ".cache_embeddings/jigsaw_threat_test_31b92dad9bc03e1d__00af0c9cd3ea5c5b.npz",
+   "sha256": "700d5a453a0de113f5350cc779814ff9bf14219ffcad300ee763920c9b66a4d0"
+  }
+ ]
+}

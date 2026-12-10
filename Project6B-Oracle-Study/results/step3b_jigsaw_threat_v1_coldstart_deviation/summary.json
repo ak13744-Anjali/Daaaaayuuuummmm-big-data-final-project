@@ -1,0 +1,2346 @@
+{
+  "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+  "stage": "Step3B-1_S2_vs_S3_jigsaw_threat",
+  "provenance": {
+    "git": {
+      "commit": "7998af6a08e3589462d1d841f4060b2da56c49bf",
+      "dirty": true,
+      "diff_sha256": "5ab2df84fa51353d1bc1fb9a1382e7b2a9d22d22c43e42f77d129aaeabf90986",
+      "dirty_note": "working tree had uncommitted changes when this run executed; diff hash recorded. Prefer committing before official runs."
+    },
+    "config_sha256": "f3a9371b89bed4fc39d5999e52e1ada0ca669b67dd03b8782ff98a24da59dc97",
+    "query_config_sha256": "d97ffd2124d0fcb14bd161c7114db3cc661f774dc1c68a640e88bc990ce38f97",
+    "protocol_sha256": "94f8553d3af5f76736bbbfc87475cfedc784ae468f3cc4e2924be507407da8fd"
+  },
+  "dataset_meta": {
+    "target": "threat",
+    "source": "hf",
+    "source_ref": "tasksource/jigsaw_toxicity",
+    "hf_revision": "d72c9a21492fe5db98cebb029f4fb0ec20e78e30",
+    "raw_validation": {
+      "n_rows_raw": 159571,
+      "n_missing_text": 0,
+      "n_empty_text": 0,
+      "n_duplicate_ids": 0,
+      "target": "threat",
+      "source": "hf"
+    },
+    "dedup_report": {
+      "n_rows": 159571,
+      "n_unique_text": 159313,
+      "n_duplicate_rows": 258,
+      "n_conflicting_text_groups": 6,
+      "n_rows_in_conflicting_groups": 12,
+      "n_rows_after": 159307,
+      "n_removed": 264,
+      "conflict_policy": "drop_conflicts",
+      "n_conflict_groups_dropped": 6,
+      "n_conflict_rows_dropped": 12,
+      "n_conflict_positives_dropped": 6
+    },
+    "dataset_manifest": {
+      "n_rows": 159307,
+      "ids_sha256": "7fedd3a688cb9b411fd98d965bde8b764e6e296ddca0acc3d24e3e182ea828f4",
+      "texts_sha256": "34c5714e0fb18a49fcbd5103293061015b032a3d242d1eb0447d414b85d3ff36",
+      "labels_sha256": "08deeb9bc86c95246f82bba13d3cb32903c4148a9ee4ac95e9a1ba73a79ca1dd",
+      "n_positive": 470
+    },
+    "split": "fixed pool/test 65/35, stratified, NO val (PROTOCOL)",
+    "split_seed": 0,
+    "test_frac": 0.35,
+    "split_fingerprint": "31b92dad9bc03e1d",
+    "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+    "license_caveat": "HF mirror tag apache-2.0 does NOT automatically supersede the original Jigsaw competition terms (Kaggle rules; annotations CC0).",
+    "note": "train split only; official competition test labels -1/unavailable",
+    "limitation": "single fixed split limits generalization claims"
+  },
+  "distribution": {
+    "train": {
+      "n": 103550,
+      "n_positive": 306,
+      "n_negative": 103244,
+      "prevalence": 0.0029550941574118784
+    },
+    "test": {
+      "n": 55757,
+      "n_positive": 164,
+      "n_negative": 55593,
+      "prevalence": 0.002941334720304177
+    }
+  },
+  "embedding": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "tokenizer_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "pooling": "cls",
+    "max_length": 256,
+    "normalize": true,
+    "batch_size": 64,
+    "embed_pool_s": 0.16960129200015217,
+    "embed_test_s": 0.102007917012088,
+    "pool_rows": 103550,
+    "test_rows": 55757
+  },
+  "test_prevalence": 0.002941334720304177,
+  "budgets": [
+    100,
+    250,
+    500,
+    1000
+  ],
+  "primary_comparison_S3_minus_S2_itt_ap_1000": {
+    "q1_plain": {
+      "s2_itt_ap_1000": 0.4167541283432026,
+      "s2_positives_1000": 211,
+      "s3_itt_ap_1000_mean": 0.4006085580914829,
+      "s3_itt_ap_1000_std": 0.002888666610134149,
+      "s3_positives_1000_mean": 190.4,
+      "s3_minus_s2_itt_mean": -0.0161455702517197,
+      "bootstrap_s3seed0_minus_s2_ap1000": {
+        "mean": -0.01708412116743214,
+        "lo": -0.028760623287787522,
+        "hi": -0.005559608207403143
+      }
+    },
+    "q2_intent": {
+      "s2_itt_ap_1000": 0.41206316555845335,
+      "s2_positives_1000": 207,
+      "s3_itt_ap_1000_mean": 0.39975921326412234,
+      "s3_itt_ap_1000_std": 0.004148905298217188,
+      "s3_positives_1000_mean": 191.5,
+      "s3_minus_s2_itt_mean": -0.012303952294331011,
+      "bootstrap_s3seed0_minus_s2_ap1000": {
+        "mean": -0.008302871721946624,
+        "lo": -0.016712577293595668,
+        "hi": -0.00021991662949862642
+      }
+    },
+    "q3_direct": {
+      "s2_itt_ap_1000": 0.42259995772506814,
+      "s2_positives_1000": 223,
+      "s3_itt_ap_1000_mean": 0.41646383200815007,
+      "s3_itt_ap_1000_std": 0.0010290361793340059,
+      "s3_positives_1000_mean": 212.4,
+      "s3_minus_s2_itt_mean": -0.006136125716918073,
+      "bootstrap_s3seed0_minus_s2_ap1000": {
+        "mean": -0.003949928856457676,
+        "lo": -0.012781976624547045,
+        "hi": 0.004531442432821432
+      }
+    }
+  },
+  "S2": [
+    {
+      "method": "S2_greedy",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 211,
+        "negatives_found": 789
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 3,
+          "negatives_found": 247,
+          "status": "ok",
+          "average_precision": 0.18474981049707206,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.225,
+          "precision": 0.35526315789473684,
+          "recall": 0.16463414634146342,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 109,
+          "negatives_found": 391,
+          "status": "ok",
+          "average_precision": 0.34470431722404715,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.39050131926121373,
+          "precision": 0.34418604651162793,
+          "recall": 0.45121951219512196,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 211,
+          "negatives_found": 789,
+          "status": "ok",
+          "average_precision": 0.4167541283432026,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.456973293768546,
+          "precision": 0.44508670520231214,
+          "recall": 0.4695121951219512,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S2_greedy",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 207,
+        "negatives_found": 793
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.012153068446716868,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 107,
+          "negatives_found": 393,
+          "status": "ok",
+          "average_precision": 0.3309277857401694,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3598130841121495,
+          "precision": 0.2916666666666667,
+          "recall": 0.4695121951219512,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 207,
+          "negatives_found": 793,
+          "status": "ok",
+          "average_precision": 0.41206316555845335,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4716417910447761,
+          "precision": 0.4619883040935672,
+          "recall": 0.4817073170731707,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S2_greedy",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 223,
+        "negatives_found": 777
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 23,
+          "negatives_found": 77,
+          "status": "ok",
+          "average_precision": 0.2662437445504224,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.32673267326732675,
+          "precision": 0.275,
+          "recall": 0.4024390243902439,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 98,
+          "negatives_found": 152,
+          "status": "ok",
+          "average_precision": 0.3567085618263792,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3524590163934426,
+          "precision": 0.5375,
+          "recall": 0.2621951219512195,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 172,
+          "negatives_found": 328,
+          "status": "ok",
+          "average_precision": 0.4007100649783044,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4186046511627907,
+          "precision": 0.574468085106383,
+          "recall": 0.32926829268292684,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 223,
+          "negatives_found": 777,
+          "status": "ok",
+          "average_precision": 0.42259995772506814,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4641638225255973,
+          "precision": 0.5271317829457365,
+          "recall": 0.4146341463414634,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "full_acquired_ids_n": 1000
+    }
+  ],
+  "S3": [
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 189,
+        "negatives_found": 811
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.019842237395464545,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 90,
+          "negatives_found": 410,
+          "status": "ok",
+          "average_precision": 0.32742263426053003,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.36285097192224625,
+          "precision": 0.2809364548494983,
+          "recall": 0.5121951219512195,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 189,
+          "negatives_found": 811,
+          "status": "ok",
+          "average_precision": 0.40036724078611297,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.44274809160305345,
+          "precision": 0.3799126637554585,
+          "recall": 0.5304878048780488,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 0,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 189,
+        "negatives_found": 811
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.017148470474898123,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 91,
+          "negatives_found": 409,
+          "status": "ok",
+          "average_precision": 0.3261749335628279,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.37583892617449666,
+          "precision": 0.2968197879858657,
+          "recall": 0.5121951219512195,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 189,
+          "negatives_found": 811,
+          "status": "ok",
+          "average_precision": 0.39820587304986177,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.44050632911392407,
+          "precision": 0.37662337662337664,
+          "recall": 0.5304878048780488,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 1,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 189,
+        "negatives_found": 811
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.020525421965814278,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 90,
+          "negatives_found": 410,
+          "status": "ok",
+          "average_precision": 0.3218949981499891,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.36363636363636365,
+          "precision": 0.28187919463087246,
+          "recall": 0.5121951219512195,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 189,
+          "negatives_found": 811,
+          "status": "ok",
+          "average_precision": 0.39848321440331197,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.43037974683544306,
+          "precision": 0.36796536796536794,
+          "recall": 0.5182926829268293,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 2,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 193,
+        "negatives_found": 807
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 12,
+          "negatives_found": 238,
+          "status": "ok",
+          "average_precision": 0.24488143796576925,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.2188679245283019,
+          "precision": 0.13787638668779714,
+          "recall": 0.5304878048780488,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 100,
+          "negatives_found": 400,
+          "status": "ok",
+          "average_precision": 0.33083443324865996,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3411513859275053,
+          "precision": 0.26229508196721313,
+          "recall": 0.4878048780487805,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 193,
+          "negatives_found": 807,
+          "status": "ok",
+          "average_precision": 0.4070002967264065,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4398976982097187,
+          "precision": 0.3788546255506608,
+          "recall": 0.524390243902439,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 3,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 192,
+        "negatives_found": 808
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 3,
+          "negatives_found": 247,
+          "status": "ok",
+          "average_precision": 0.021446297895149218,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.05851063829787234,
+          "precision": 0.05188679245283019,
+          "recall": 0.06707317073170732,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 91,
+          "negatives_found": 409,
+          "status": "ok",
+          "average_precision": 0.32682335779972727,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.36637931034482757,
+          "precision": 0.2833333333333333,
+          "recall": 0.5182926829268293,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 192,
+          "negatives_found": 808,
+          "status": "ok",
+          "average_precision": 0.40202178386960497,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.45,
+          "precision": 0.3813559322033898,
+          "recall": 0.5487804878048781,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 4,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 190,
+        "negatives_found": 810
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.020554368917027926,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 91,
+          "negatives_found": 409,
+          "status": "ok",
+          "average_precision": 0.322858874852282,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3442622950819672,
+          "precision": 0.25925925925925924,
+          "recall": 0.5121951219512195,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 190,
+          "negatives_found": 810,
+          "status": "ok",
+          "average_precision": 0.3970874852963169,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.44050632911392407,
+          "precision": 0.37662337662337664,
+          "recall": 0.5304878048780488,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 5,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 189,
+        "negatives_found": 811
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.02059290101862373,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 93,
+          "negatives_found": 407,
+          "status": "ok",
+          "average_precision": 0.32506681398202886,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3448275862068966,
+          "precision": 0.25835866261398177,
+          "recall": 0.5182926829268293,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 189,
+          "negatives_found": 811,
+          "status": "ok",
+          "average_precision": 0.3994521589098968,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4336734693877551,
+          "precision": 0.37280701754385964,
+          "recall": 0.5182926829268293,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 6,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 191,
+        "negatives_found": 809
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.022290176667196297,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 92,
+          "negatives_found": 408,
+          "status": "ok",
+          "average_precision": 0.3208424789588472,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.34331337325349304,
+          "precision": 0.2551928783382789,
+          "recall": 0.524390243902439,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 191,
+          "negatives_found": 809,
+          "status": "ok",
+          "average_precision": 0.3992651202216522,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.44389027431421446,
+          "precision": 0.3755274261603376,
+          "recall": 0.5426829268292683,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 7,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 191,
+        "negatives_found": 809
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.019741821925568108,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 90,
+          "negatives_found": 410,
+          "status": "ok",
+          "average_precision": 0.3223984643202832,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3652173913043478,
+          "precision": 0.28378378378378377,
+          "recall": 0.5121951219512195,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 191,
+          "negatives_found": 809,
+          "status": "ok",
+          "average_precision": 0.3998375582991102,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.44611528822055135,
+          "precision": 0.37872340425531914,
+          "recall": 0.5426829268292683,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 8,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 191,
+        "negatives_found": 809
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.022465045609501497,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 93,
+          "negatives_found": 407,
+          "status": "ok",
+          "average_precision": 0.33119660002312334,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.359504132231405,
+          "precision": 0.271875,
+          "recall": 0.5304878048780488,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 191,
+          "negatives_found": 809,
+          "status": "ok",
+          "average_precision": 0.40436484935255435,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.43902439024390244,
+          "precision": 0.36585365853658536,
+          "recall": 0.5487804878048781,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q1_plain",
+      "seed": 9,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 193,
+        "negatives_found": 807
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.01166214836643148,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 88,
+          "negatives_found": 412,
+          "status": "ok",
+          "average_precision": 0.3149948675318881,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.332657200811359,
+          "precision": 0.24924012158054712,
+          "recall": 0.5,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 193,
+          "negatives_found": 807,
+          "status": "ok",
+          "average_precision": 0.4039629869810356,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.445,
+          "precision": 0.3771186440677966,
+          "recall": 0.5426829268292683,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 0,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 192,
+        "negatives_found": 808
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.011601392315067507,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 88,
+          "negatives_found": 412,
+          "status": "ok",
+          "average_precision": 0.3138238987792252,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.33984375,
+          "precision": 0.25,
+          "recall": 0.5304878048780488,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 192,
+          "negatives_found": 808,
+          "status": "ok",
+          "average_precision": 0.3972734585707512,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.43564356435643564,
+          "precision": 0.36666666666666664,
+          "recall": 0.5365853658536586,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 1,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 189,
+        "negatives_found": 811
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.012365386971248206,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 86,
+          "negatives_found": 414,
+          "status": "ok",
+          "average_precision": 0.32532365710668765,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3459915611814346,
+          "precision": 0.2645161290322581,
+          "recall": 0.5,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 189,
+          "negatives_found": 811,
+          "status": "ok",
+          "average_precision": 0.40458574023146265,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4371859296482412,
+          "precision": 0.3717948717948718,
+          "recall": 0.5304878048780488,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 2,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 191,
+        "negatives_found": 809
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.01175723672983095,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 88,
+          "negatives_found": 412,
+          "status": "ok",
+          "average_precision": 0.3221165590900443,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.350210970464135,
+          "precision": 0.267741935483871,
+          "recall": 0.5060975609756098,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 191,
+          "negatives_found": 809,
+          "status": "ok",
+          "average_precision": 0.4041382846239053,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.44389027431421446,
+          "precision": 0.3755274261603376,
+          "recall": 0.5426829268292683,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 3,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 190,
+        "negatives_found": 810
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 3,
+          "negatives_found": 247,
+          "status": "ok",
+          "average_precision": 0.01209586929472904,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.025806451612903226,
+          "precision": 0.0273972602739726,
+          "recall": 0.024390243902439025,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 82,
+          "negatives_found": 418,
+          "status": "ok",
+          "average_precision": 0.31298552777135547,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.2991596638655462,
+          "precision": 0.20649651972157773,
+          "recall": 0.5426829268292683,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 190,
+          "negatives_found": 810,
+          "status": "ok",
+          "average_precision": 0.3973232627817295,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.43795620437956206,
+          "precision": 0.3643724696356275,
+          "recall": 0.5487804878048781,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 4,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 191,
+        "negatives_found": 809
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.011966216418127874,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 90,
+          "negatives_found": 410,
+          "status": "ok",
+          "average_precision": 0.3144340193999811,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3326488706365503,
+          "precision": 0.25077399380804954,
+          "recall": 0.49390243902439024,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 191,
+          "negatives_found": 809,
+          "status": "ok",
+          "average_precision": 0.3989374103088672,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.44168734491315137,
+          "precision": 0.3723849372384937,
+          "recall": 0.5426829268292683,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 5,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 193,
+        "negatives_found": 807
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.011207422849793092,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 89,
+          "negatives_found": 411,
+          "status": "ok",
+          "average_precision": 0.31769251706734275,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.32595573440643866,
+          "precision": 0.24324324324324326,
+          "recall": 0.49390243902439024,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 193,
+          "negatives_found": 807,
+          "status": "ok",
+          "average_precision": 0.39570874902919695,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.44110275689223055,
+          "precision": 0.37446808510638296,
+          "recall": 0.5365853658536586,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 6,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 192,
+        "negatives_found": 808
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.012756577992391044,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 90,
+          "negatives_found": 410,
+          "status": "ok",
+          "average_precision": 0.31181678004011026,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.33617021276595743,
+          "precision": 0.2581699346405229,
+          "recall": 0.4817073170731707,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 192,
+          "negatives_found": 808,
+          "status": "ok",
+          "average_precision": 0.40441085637908597,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.445,
+          "precision": 0.3771186440677966,
+          "recall": 0.5426829268292683,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 7,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 192,
+        "negatives_found": 808
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.012775079138992222,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 88,
+          "negatives_found": 412,
+          "status": "ok",
+          "average_precision": 0.3265876264773298,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3483606557377049,
+          "precision": 0.2623456790123457,
+          "recall": 0.5182926829268293,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 192,
+          "negatives_found": 808,
+          "status": "ok",
+          "average_precision": 0.3992990129826172,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.435,
+          "precision": 0.3686440677966102,
+          "recall": 0.5304878048780488,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 8,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 192,
+        "negatives_found": 808
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 0,
+          "negatives_found": 100,
+          "status": "single_class_failure",
+          "average_precision": null,
+          "prevalence_adjusted_ap": null,
+          "f1": null,
+          "precision": null,
+          "recall": null,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 2,
+          "negatives_found": 248,
+          "status": "ok",
+          "average_precision": 0.011819004043021197,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 90,
+          "negatives_found": 410,
+          "status": "ok",
+          "average_precision": 0.30811388737308726,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.32577319587628867,
+          "precision": 0.24610591900311526,
+          "recall": 0.4817073170731707,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 192,
+          "negatives_found": 808,
+          "status": "ok",
+          "average_precision": 0.3919523707525718,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.43544303797468353,
+          "precision": 0.3722943722943723,
+          "recall": 0.524390243902439,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q2_intent",
+      "seed": 9,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 213,
+        "negatives_found": 787
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 15,
+          "negatives_found": 85,
+          "status": "ok",
+          "average_precision": 0.27899733051296066,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.33714285714285713,
+          "precision": 0.3172043010752688,
+          "recall": 0.3597560975609756,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 80,
+          "negatives_found": 170,
+          "status": "ok",
+          "average_precision": 0.319158342380112,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.36551724137931035,
+          "precision": 0.42063492063492064,
+          "recall": 0.3231707317073171,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 151,
+          "negatives_found": 349,
+          "status": "ok",
+          "average_precision": 0.3980832368141157,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4585987261146497,
+          "precision": 0.48,
+          "recall": 0.43902439024390244,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 213,
+          "negatives_found": 787,
+          "status": "ok",
+          "average_precision": 0.41856799037102355,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.45272206303724927,
+          "precision": 0.42702702702702705,
+          "recall": 0.4817073170731707,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 0,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 212,
+        "negatives_found": 788
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 16,
+          "negatives_found": 84,
+          "status": "ok",
+          "average_precision": 0.27625005006125075,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.33613445378151263,
+          "precision": 0.31088082901554404,
+          "recall": 0.36585365853658536,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 80,
+          "negatives_found": 170,
+          "status": "ok",
+          "average_precision": 0.33454930603787786,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3737024221453287,
+          "precision": 0.432,
+          "recall": 0.32926829268292684,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 153,
+          "negatives_found": 347,
+          "status": "ok",
+          "average_precision": 0.4017992039351726,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.44936708860759494,
+          "precision": 0.46710526315789475,
+          "recall": 0.4329268292682927,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 212,
+          "negatives_found": 788,
+          "status": "ok",
+          "average_precision": 0.41611484430284545,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4584527220630373,
+          "precision": 0.43243243243243246,
+          "recall": 0.4878048780487805,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 1,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 212,
+        "negatives_found": 788
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 17,
+          "negatives_found": 83,
+          "status": "ok",
+          "average_precision": 0.26593484911397713,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.2974828375286041,
+          "precision": 0.23809523809523808,
+          "recall": 0.39634146341463417,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 82,
+          "negatives_found": 168,
+          "status": "ok",
+          "average_precision": 0.321946837632366,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4,
+          "precision": 0.4326241134751773,
+          "recall": 0.3719512195121951,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 152,
+          "negatives_found": 348,
+          "status": "ok",
+          "average_precision": 0.3938236667958333,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4423676012461059,
+          "precision": 0.45222929936305734,
+          "recall": 0.4329268292682927,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 212,
+          "negatives_found": 788,
+          "status": "ok",
+          "average_precision": 0.41696055255000014,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4619883040935672,
+          "precision": 0.4438202247191011,
+          "recall": 0.4817073170731707,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 2,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 212,
+        "negatives_found": 788
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 17,
+          "negatives_found": 83,
+          "status": "ok",
+          "average_precision": 0.27589370855186235,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3305785123966942,
+          "precision": 0.3015075376884422,
+          "recall": 0.36585365853658536,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 81,
+          "negatives_found": 169,
+          "status": "ok",
+          "average_precision": 0.33503526392247207,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3890784982935154,
+          "precision": 0.4418604651162791,
+          "recall": 0.3475609756097561,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 152,
+          "negatives_found": 348,
+          "status": "ok",
+          "average_precision": 0.39646970278295784,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.45569620253164556,
+          "precision": 0.47368421052631576,
+          "recall": 0.43902439024390244,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 212,
+          "negatives_found": 788,
+          "status": "ok",
+          "average_precision": 0.4149008979460625,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.45664739884393063,
+          "precision": 0.4340659340659341,
+          "recall": 0.4817073170731707,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 3,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 212,
+        "negatives_found": 788
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 16,
+          "negatives_found": 84,
+          "status": "ok",
+          "average_precision": 0.271473631514119,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.2850574712643678,
+          "precision": 0.22878228782287824,
+          "recall": 0.3780487804878049,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 82,
+          "negatives_found": 168,
+          "status": "ok",
+          "average_precision": 0.32626639615842556,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3841059602649007,
+          "precision": 0.42028985507246375,
+          "recall": 0.35365853658536583,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 151,
+          "negatives_found": 349,
+          "status": "ok",
+          "average_precision": 0.396580677790638,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4339622641509434,
+          "precision": 0.44805194805194803,
+          "recall": 0.42073170731707316,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 212,
+          "negatives_found": 788,
+          "status": "ok",
+          "average_precision": 0.4158264703767358,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4579710144927536,
+          "precision": 0.43646408839779005,
+          "recall": 0.4817073170731707,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 4,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 212,
+        "negatives_found": 788
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 16,
+          "negatives_found": 84,
+          "status": "ok",
+          "average_precision": 0.2774419498115234,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.31382978723404253,
+          "precision": 0.2783018867924528,
+          "recall": 0.3597560975609756,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 80,
+          "negatives_found": 170,
+          "status": "ok",
+          "average_precision": 0.32737791150984225,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3819444444444444,
+          "precision": 0.4435483870967742,
+          "recall": 0.3353658536585366,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 149,
+          "negatives_found": 351,
+          "status": "ok",
+          "average_precision": 0.39331660561962684,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4472843450479233,
+          "precision": 0.4697986577181208,
+          "recall": 0.4268292682926829,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 212,
+          "negatives_found": 788,
+          "status": "ok",
+          "average_precision": 0.4153783038912744,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.45930232558139533,
+          "precision": 0.4388888888888889,
+          "recall": 0.4817073170731707,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 5,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 213,
+        "negatives_found": 787
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 16,
+          "negatives_found": 84,
+          "status": "ok",
+          "average_precision": 0.2800826921013719,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3333333333333333,
+          "precision": 0.30612244897959184,
+          "recall": 0.36585365853658536,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 82,
+          "negatives_found": 168,
+          "status": "ok",
+          "average_precision": 0.3350913804591265,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3973941368078176,
+          "precision": 0.42657342657342656,
+          "recall": 0.3719512195121951,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 154,
+          "negatives_found": 346,
+          "status": "ok",
+          "average_precision": 0.3989509183348979,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.43478260869565216,
+          "precision": 0.4430379746835443,
+          "recall": 0.4268292682926829,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 213,
+          "negatives_found": 787,
+          "status": "ok",
+          "average_precision": 0.4175438939510079,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.46511627906976744,
+          "precision": 0.4444444444444444,
+          "recall": 0.4878048780487805,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 6,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 212,
+        "negatives_found": 788
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 16,
+          "negatives_found": 84,
+          "status": "ok",
+          "average_precision": 0.2759737083588198,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.29484029484029484,
+          "precision": 0.24691358024691357,
+          "recall": 0.36585365853658536,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 81,
+          "negatives_found": 169,
+          "status": "ok",
+          "average_precision": 0.3286868034467264,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3879598662207358,
+          "precision": 0.42962962962962964,
+          "recall": 0.35365853658536583,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 150,
+          "negatives_found": 350,
+          "status": "ok",
+          "average_precision": 0.3964260929118344,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.45141065830721006,
+          "precision": 0.4645161290322581,
+          "recall": 0.43902439024390244,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 212,
+          "negatives_found": 788,
+          "status": "ok",
+          "average_precision": 0.4170442786542783,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.45977011494252873,
+          "precision": 0.43478260869565216,
+          "recall": 0.4878048780487805,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 7,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 214,
+        "negatives_found": 786
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 16,
+          "negatives_found": 84,
+          "status": "ok",
+          "average_precision": 0.2766584552654303,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3054892601431981,
+          "precision": 0.25098039215686274,
+          "recall": 0.3902439024390244,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 83,
+          "negatives_found": 167,
+          "status": "ok",
+          "average_precision": 0.3324139958083637,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.40789473684210525,
+          "precision": 0.44285714285714284,
+          "recall": 0.3780487804878049,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 157,
+          "negatives_found": 343,
+          "status": "ok",
+          "average_precision": 0.39526831989728856,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4472049689440994,
+          "precision": 0.45569620253164556,
+          "recall": 0.43902439024390244,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 214,
+          "negatives_found": 786,
+          "status": "ok",
+          "average_precision": 0.4163322492624453,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4584527220630373,
+          "precision": 0.43243243243243246,
+          "recall": 0.4878048780487805,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 8,
+      "full_acquired_ids_n": 1000
+    },
+    {
+      "method": "S3_explore",
+      "oracle": "SIMULATED GOLD-LABEL ACQUISITION \u2014 NOT LLM LABELING",
+      "max_budget": 1000,
+      "reconciled": true,
+      "store_stats": {
+        "oracle": "SIMULATED GOLD-LABEL ORACLE \u2014 NOT LLM LABELING",
+        "budget": 1000,
+        "n_revealed": 1000,
+        "reveal_calls": 1000,
+        "positives_found": 212,
+        "negatives_found": 788
+      },
+      "checkpoints": [
+        {
+          "budget": 100,
+          "positives_found": 17,
+          "negatives_found": 83,
+          "status": "ok",
+          "average_precision": 0.26840125329736086,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.3050847457627119,
+          "precision": 0.25301204819277107,
+          "recall": 0.38414634146341464,
+          "acquired_ids_n": 100
+        },
+        {
+          "budget": 250,
+          "positives_found": 81,
+          "negatives_found": 169,
+          "status": "ok",
+          "average_precision": 0.32875109253041623,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.4161073825503356,
+          "precision": 0.4626865671641791,
+          "recall": 0.3780487804878049,
+          "acquired_ids_n": 250
+        },
+        {
+          "budget": 500,
+          "positives_found": 152,
+          "negatives_found": 348,
+          "status": "ok",
+          "average_precision": 0.3980061084145147,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.45141065830721006,
+          "precision": 0.4645161290322581,
+          "recall": 0.43902439024390244,
+          "acquired_ids_n": 500
+        },
+        {
+          "budget": 1000,
+          "positives_found": 212,
+          "negatives_found": 788,
+          "status": "ok",
+          "average_precision": 0.41596883877582813,
+          "prevalence_adjusted_ap": null,
+          "f1": 0.45977011494252873,
+          "precision": 0.43478260869565216,
+          "recall": 0.4878048780487805,
+          "acquired_ids_n": 1000
+        }
+      ],
+      "query_id": "q3_direct",
+      "seed": 9,
+      "full_acquired_ids_n": 1000
+    }
+  ],
+  "run_time_s": 121.6099029580364,
+  "note": "S2/S3 only (Stage 3B-1); matched controls + near-dup deferred to 3B-3"
+}

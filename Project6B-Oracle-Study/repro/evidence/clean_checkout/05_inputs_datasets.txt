@@ -1,0 +1,155 @@
+[PASS] sha256 configs/jigsaw_threat_random.yaml
+[PASS] sha256 configs/queries_20newsgroups_rec.yaml
+[PASS] sha256 configs/queries_civil_comments_toxic.yaml
+[PASS] sha256 configs/queries_cuad_restrictive.yaml
+[PASS] sha256 configs/queries_jigsaw_threat.yaml
+[PASS] sha256 configs/step3a_jigsaw_threat.yaml
+[PASS] sha256 configs/step3b_jigsaw_threat.yaml
+[PASS] sha256 docs/PREREGISTRATION.md
+[PASS] sha256 docs/PROTOCOL.md
+[PASS] sha256 docs/RESULTS_PACKAGE.md
+[PASS] sha256 figures/step3b/20ng_s0_s2_s3.png
+[PASS] sha256 figures/step3b/civil_s0_s2_s3.png
+[PASS] sha256 figures/step3b/jigsaw_s0_s2_s3.png
+[PASS] sha256 figures/step3b/jigsaw_threat_s2_vs_s3_ap.png
+[PASS] sha256 results/archive_2026-11-30/README.md
+[PASS] sha256 results/archive_2026-11-30/step3b_study_20ng_histories_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_20ng_summary_15884ab_preP0.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_20ng_summary_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_civil_histories_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_civil_summary_15884ab_preP0.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_civil_summary_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_jigsaw_histories_1ddc490.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_jigsaw_summary_15884ab_preP0.json
+[PASS] sha256 results/archive_2026-11-30/step3b_study_jigsaw_summary_1ddc490.json
+[PASS] sha256 results/chung_anchor_civil/summary.json
+[PASS] sha256 results/cuad/INVALID.md
+[PASS] sha256 results/cuad/bootstrap.json
+[PASS] sha256 results/cuad/coverage.json
+[PASS] sha256 results/cuad/kinds_of_id.json
+[PASS] sha256 results/cuad/meta.json
+[PASS] sha256 results/cuad/readonly_report.json
+[PASS] sha256 results/cuad/summary.json
+[PASS] sha256 results/cuad_v2/bootstrap.json
+[PASS] sha256 results/cuad_v2/coverage.json
+[PASS] sha256 results/cuad_v2/summary.json
+[PASS] sha256 results/fastlts_eval/20ng/bootstrap.json
+[PASS] sha256 results/fastlts_eval/20ng/coverage_20ng.json
+[PASS] sha256 results/fastlts_eval/20ng/metrics.json
+[PASS] sha256 results/fastlts_eval/civil/bootstrap.json
+[PASS] sha256 results/fastlts_eval/civil/metrics.json
+[PASS] sha256 results/fastlts_eval/jigsaw/bootstrap.json
+[PASS] sha256 results/fastlts_eval/jigsaw/metrics.json
+[PASS] sha256 results/fastlts_eval/provenance.json
+[PASS] sha256 results/fastlts_eval/timings/20ng.json
+[PASS] sha256 results/fastlts_eval/timings/civil.json
+[PASS] sha256 results/fastlts_eval/timings/compare_jigsaw.json
+[PASS] sha256 results/fastlts_eval/timings/jigsaw.json
+[PASS] sha256 results/fastlts_eval/timings/provenance.json
+[PASS] sha256 results/step3a_jigsaw_threat/RESULTS_TABLE.md
+[PASS] sha256 results/step3a_jigsaw_threat/s0_runs.json
+[PASS] sha256 results/step3a_jigsaw_threat/summary.json
+[PASS] sha256 results/step3b3_diagnostics/full_pool_reference.json
+[PASS] sha256 results/step3b3_diagnostics/matched_controls.json
+[PASS] sha256 results/step3b3_diagnostics/matched_controls_raw_draws.json
+[PASS] sha256 results/step3b3_diagnostics/near_duplicate_jigsaw.json
+[PASS] sha256 results/step3b3_diagnostics/subtype_coverage_20ng.json
+[PASS] sha256 results/step3b_jigsaw_threat/acquisition_histories.json
+[PASS] sha256 results/step3b_jigsaw_threat/summary.json
+[PASS] sha256 results/step3b_jigsaw_threat_v1_coldstart_deviation/DEVIATION.md
+[PASS] sha256 results/step3b_jigsaw_threat_v1_coldstart_deviation/acquisition_histories.json
+[PASS] sha256 results/step3b_jigsaw_threat_v1_coldstart_deviation/summary.json
+[PASS] sha256 results/step3b_study_20ng/acquisition_histories.json
+[PASS] sha256 results/step3b_study_20ng/summary.json
+[PASS] sha256 results/step3b_study_civil/acquisition_histories.json
+[PASS] sha256 results/step3b_study_civil/summary.json
+[PASS] sha256 results/step3b_study_jigsaw/acquisition_histories.json
+[PASS] sha256 results/step3b_study_jigsaw/summary.json
+[PASS] 20ng train.n  -- got 9467 want 9467
+[PASS] 20ng train.n_positive  -- got 95 want 95
+[PASS] 20ng test.n  -- got 6388 want 6388
+[PASS] 20ng test.n_positive  -- got 1341 want 1341
+[PASS] 20ng split_fingerprint  -- got 5ad9f1d48fb10d0b
+[PASS] 20ng dataset_manifest.n_rows
+[PASS] 20ng dataset_manifest.ids_sha256
+[PASS] 20ng dataset_manifest.texts_sha256
+[PASS] 20ng dataset_manifest.labels_sha256
+[PASS] 20ng dataset_manifest.n_positive
+[PASS] 20ng test_fingerprint.n_rows
+[PASS] 20ng test_fingerprint.ids_sha256
+[PASS] 20ng test_fingerprint.texts_sha256
+[PASS] 20ng test_fingerprint.labels_sha256
+[PASS] 20ng test_fingerprint.n_positive
+Downloading readme:   0%|          | 0.00/28.0 [00:00<?, ?B/s]Downloading readme: 100%|██████████| 28.0/28.0 [00:00<00:00, 402B/s]
+Downloading data:   0%|          | 0.00/68.8M [00:00<?, ?B/s]Downloading data:  15%|█▌        | 10.5M/68.8M [00:03<00:19, 2.99MB/s]Downloading data:  30%|███       | 21.0M/68.8M [00:06<00:13, 3.46MB/s]Downloading data:  46%|████▌     | 31.5M/68.8M [00:08<00:10, 3.73MB/s]Downloading data:  61%|██████    | 41.9M/68.8M [00:11<00:06, 4.01MB/s]Downloading data:  76%|███████▌  | 52.4M/68.8M [00:13<00:03, 4.11MB/s]Downloading data:  91%|█████████▏| 62.9M/68.8M [00:15<00:01, 4.25MB/s]Downloading data: 100%|██████████| 68.8M/68.8M [00:17<00:00, 4.24MB/s]Downloading data: 100%|██████████| 68.8M/68.8M [00:17<00:00, 3.99MB/s]
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 100000 examples [00:00, 823397.40 examples/s]Generating train split: 159571 examples [00:00, 814200.73 examples/s]
+[PASS] jigsaw train.n  -- got 103550 want 103550
+[PASS] jigsaw train.n_positive  -- got 306 want 306
+[PASS] jigsaw test.n  -- got 55757 want 55757
+[PASS] jigsaw test.n_positive  -- got 164 want 164
+[PASS] jigsaw split_fingerprint  -- got 31b92dad9bc03e1d
+[PASS] jigsaw dataset_manifest.n_rows
+[PASS] jigsaw dataset_manifest.ids_sha256
+[PASS] jigsaw dataset_manifest.texts_sha256
+[PASS] jigsaw dataset_manifest.labels_sha256
+[PASS] jigsaw dataset_manifest.n_positive
+[PASS] jigsaw test_fingerprint.n_rows
+[PASS] jigsaw test_fingerprint.ids_sha256
+[PASS] jigsaw test_fingerprint.texts_sha256
+[PASS] jigsaw test_fingerprint.labels_sha256
+[PASS] jigsaw test_fingerprint.n_positive
+[PASS] jigsaw hf_revision
+Downloading readme:   0%|          | 0.00/7.73k [00:00<?, ?B/s]Downloading readme: 100%|██████████| 7.73k/7.73k [00:00<00:00, 106kB/s]
+Downloading data:   0%|          | 0.00/194M [00:00<?, ?B/s]Downloading data:   5%|▌         | 10.5M/194M [00:02<00:38, 4.77MB/s]Downloading data:  11%|█         | 21.0M/194M [00:04<00:35, 4.80MB/s]Downloading data:  16%|█▋        | 31.5M/194M [00:06<00:34, 4.68MB/s]Downloading data:  22%|██▏       | 41.9M/194M [00:08<00:32, 4.63MB/s]Downloading data:  27%|██▋       | 52.4M/194M [00:11<00:32, 4.40MB/s]Downloading data:  33%|███▎      | 62.9M/194M [00:13<00:29, 4.47MB/s]Downloading data:  38%|███▊      | 73.4M/194M [00:16<00:27, 4.41MB/s]Downloading data:  43%|████▎     | 83.9M/194M [00:18<00:25, 4.24MB/s]Downloading data:  49%|████▉     | 94.4M/194M [00:21<00:24, 4.06MB/s]Downloading data:  54%|█████▍    | 105M/194M [00:23<00:20, 4.26MB/s] Downloading data:  60%|█████▉    | 115M/194M [00:26<00:17, 4.49MB/s]Downloading data:  65%|██████▌   | 126M/194M [00:28<00:14, 4.59MB/s]Downloading data:  70%|███████   | 136M/194M [00:30<00:12, 4.57MB/s]Downloading data:  76%|███████▌  | 147M/194M [00:32<00:10, 4.49MB/s]Downloading data:  81%|████████▏ | 157M/194M [00:35<00:08, 4.43MB/s]Downloading data:  87%|████████▋ | 168M/194M [00:37<00:05, 4.47MB/s]Downloading data:  92%|█████████▏| 178M/194M [00:39<00:03, 4.57MB/s]Downloading data:  98%|█████████▊| 189M/194M [00:42<00:01, 4.56MB/s]Downloading data: 100%|██████████| 194M/194M [00:43<00:00, 4.32MB/s]Downloading data: 100%|██████████| 194M/194M [00:43<00:00, 4.44MB/s]
+Downloading data:   0%|          | 0.00/187M [00:00<?, ?B/s]Downloading data:   6%|▌         | 10.5M/187M [00:02<00:36, 4.85MB/s]Downloading data:  11%|█         | 21.0M/187M [00:04<00:36, 4.52MB/s]Downloading data:  17%|█▋        | 31.5M/187M [00:06<00:34, 4.52MB/s]Downloading data:  22%|██▏       | 41.9M/187M [00:09<00:35, 4.09MB/s]Downloading data:  28%|██▊       | 52.4M/187M [00:12<00:35, 3.82MB/s]Downloading data:  34%|███▎      | 62.9M/187M [00:15<00:32, 3.78MB/s]Downloading data:  39%|███▉      | 73.4M/187M [00:18<00:28, 3.94MB/s]Downloading data:  45%|████▍     | 83.9M/187M [00:20<00:24, 4.25MB/s]Downloading data:  51%|█████     | 94.4M/187M [00:22<00:22, 4.14MB/s]Downloading data:  56%|█████▌    | 105M/187M [00:26<00:21, 3.82MB/s] Downloading data:  62%|██████▏   | 115M/187M [00:28<00:18, 3.85MB/s]Downloading data:  67%|██████▋   | 126M/187M [00:31<00:15, 3.98MB/s]Downloading data:  73%|███████▎  | 136M/187M [00:33<00:12, 4.20MB/s]Downloading data:  79%|███████▊  | 147M/187M [00:36<00:09, 4.04MB/s]Downloading data:  84%|████████▍ | 157M/187M [00:38<00:07, 4.12MB/s]Downloading data:  90%|████████▉ | 168M/187M [00:40<00:04, 4.38MB/s]Downloading data:  95%|█████████▌| 178M/187M [00:43<00:01, 4.41MB/s]Downloading data: 100%|██████████| 187M/187M [00:45<00:00, 4.36MB/s]Downloading data: 100%|██████████| 187M/187M [00:45<00:00, 4.14MB/s]
+Downloading data:   0%|          | 0.00/21.0M [00:00<?, ?B/s]Downloading data:  50%|█████     | 10.5M/21.0M [00:02<00:02, 4.84MB/s]Downloading data: 100%|██████████| 21.0M/21.0M [00:05<00:00, 4.07MB/s]Downloading data: 100%|██████████| 21.0M/21.0M [00:05<00:00, 4.17MB/s]
+Downloading data:   0%|          | 0.00/20.8M [00:00<?, ?B/s]Downloading data:  50%|█████     | 10.5M/20.8M [00:02<00:02, 4.17MB/s]Downloading data: 100%|██████████| 20.8M/20.8M [00:05<00:00, 3.97MB/s]Downloading data: 100%|██████████| 20.8M/20.8M [00:05<00:00, 3.99MB/s]
+Generating train split:   0%|          | 0/1804874 [00:00<?, ? examples/s]Generating train split:   4%|▍         | 74000/1804874 [00:00<00:02, 587376.39 examples/s]Generating train split:  11%|█         | 196000/1804874 [00:00<00:01, 871991.98 examples/s]Generating train split:  17%|█▋        | 311000/1804874 [00:00<00:01, 906960.02 examples/s]Generating train split:  25%|██▌       | 453000/1804874 [00:00<00:01, 1087143.78 examples/s]Generating train split:  31%|███▏      | 566000/1804874 [00:00<00:01, 1060495.10 examples/s]Generating train split:  39%|███▉      | 709000/1804874 [00:00<00:01, 982194.98 examples/s] Generating train split:  48%|████▊     | 873000/1804874 [00:00<00:00, 937328.62 examples/s]Generating train split:  56%|█████▌    | 1004437/1804874 [00:01<00:00, 864990.44 examples/s]Generating train split:  61%|██████    | 1100437/1804874 [00:01<00:00, 856272.36 examples/s]Generating train split:  67%|██████▋   | 1204437/1804874 [00:01<00:00, 851678.81 examples/s]Generating train split:  73%|███████▎  | 1309437/1804874 [00:01<00:00, 846700.11 examples/s]Generating train split:  80%|███████▉  | 1439437/1804874 [00:01<00:00, 937634.53 examples/s]Generating train split:  88%|████████▊ | 1582437/1804874 [00:01<00:00, 1058585.87 examples/s]Generating train split:  96%|█████████▋| 1739437/1804874 [00:01<00:00, 872853.93 examples/s] Generating train split: 100%|██████████| 1804874/1804874 [00:02<00:00, 827916.67 examples/s]
+Generating validation split:   0%|          | 0/97320 [00:00<?, ? examples/s]Generating validation split:  78%|███████▊  | 76000/97320 [00:00<00:00, 732713.72 examples/s]Generating validation split: 100%|██████████| 97320/97320 [00:00<00:00, 762885.78 examples/s]
+Generating test split:   0%|          | 0/97320 [00:00<?, ? examples/s]Generating test split:  79%|███████▉  | 77000/97320 [00:00<00:00, 539080.33 examples/s]Generating test split: 100%|██████████| 97320/97320 [00:00<00:00, 564101.75 examples/s]
+[PASS] civil train.n  -- got 71653 want 71653
+[PASS] civil train.n_positive  -- got 215 want 215
+[PASS] civil test.n  -- got 41806 want 41806
+[PASS] civil test.n_positive  -- got 3339 want 3339
+[PASS] civil split_fingerprint  -- got 3515bac8f86f2df1
+[PASS] civil dataset_manifest.n_rows
+[PASS] civil dataset_manifest.ids_sha256
+[PASS] civil dataset_manifest.texts_sha256
+[PASS] civil dataset_manifest.labels_sha256
+[PASS] civil dataset_manifest.n_positive
+[PASS] civil test_fingerprint.n_rows
+[PASS] civil test_fingerprint.ids_sha256
+[PASS] civil test_fingerprint.texts_sha256
+[PASS] civil test_fingerprint.labels_sha256
+[PASS] civil test_fingerprint.n_positive
+[PASS] civil hf_revision
+[PASS] civil_natural train.n  -- got 77639 want 77639
+[PASS] civil_natural train.n_positive  -- got 6201 want 6201
+[PASS] civil_natural test.n  -- got 41806 want 41806
+[PASS] civil_natural test.n_positive  -- got 3339 want 3339
+[PASS] civil_natural split_fingerprint  -- got 0e8f2d13f0619138
+[PASS] civil_natural dataset_manifest.n_rows
+[PASS] civil_natural dataset_manifest.ids_sha256
+[PASS] civil_natural dataset_manifest.texts_sha256
+[PASS] civil_natural dataset_manifest.labels_sha256
+[PASS] civil_natural dataset_manifest.n_positive
+[PASS] civil_natural hf_revision
+[PASS] sha256 CUAD_v1.json  -- got ed0b77d85bdf4014d7495800e8e4a70565b48ee6f8a2e5dca9cf8655dbf10eae
+Token indices sequence length is longer than the specified maximum sequence length for this model (778 > 512). Running this sequence through the model will result in indexing errors
+[PASS] cuad train.n  -- got 17121 want 17121
+[PASS] cuad train.n_positive  -- got 384 want 384
+[PASS] cuad test.n  -- got 7977 want 7977
+[PASS] cuad test.n_positive  -- got 218 want 218
+[PASS] cuad split_fingerprint  -- got 066416523bc1759f
+[PASS] cuad dataset_manifest.n_rows
+[PASS] cuad dataset_manifest.ids_sha256
+[PASS] cuad dataset_manifest.texts_sha256
+[PASS] cuad dataset_manifest.labels_sha256
+[PASS] cuad dataset_manifest.n_positive
+[PASS] cuad test_fingerprint.n_rows
+[PASS] cuad test_fingerprint.ids_sha256
+[PASS] cuad test_fingerprint.texts_sha256
+[PASS] cuad test_fingerprint.labels_sha256
+[PASS] cuad test_fingerprint.n_positive
+
+SUMMARY: 141 passed, 0 failed, 141 checks

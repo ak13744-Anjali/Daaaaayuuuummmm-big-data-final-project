@@ -1,0 +1,87 @@
+# FROZEN query predicates for CUAD competitive-restriction family (confirmatory).
+#
+# Positive union = CUAD's own competitive-restriction family, exactly 3 kinds:
+#   Non-Compete, Exclusivity, No-Solicit Of Customers.
+# CUAD's "Competitive Restriction Exception" category is defined as carve-outs
+# to precisely these three categories, so CUAD itself groups these three as its
+# competitive restrictions. No-Solicit Of Employees is deliberately excluded
+# (CUAD does not group it as a competitive restriction). This kind set is frozen
+# BEFORE the download; there is NO data-dependent removal of any category.
+#
+# The paraphrases below are written from CUAD's OWN category definitions
+# (as published for the CUAD categories via the LegalBench task descriptions),
+# paraphrased so the query matches the annotation target rather than our reading.
+# Category definitions used (paraphrased for licensing compliance; sources cited
+# in annotation_definition.sources):
+#   - Non-Compete: restricts a party's ability to compete with the counterparty,
+#     or to operate in a given geography, business, or technology sector.
+#   - Exclusivity: an exclusive-dealing commitment with the counterparty — e.g.
+#     sourcing all requirements of a good/service from one party, or barring
+#     licensing/selling to, or collaborating with, third parties.
+#   - No-Solicit Of Customers: restricts a party from contracting with or
+#     soliciting the counterparty's customers or partners, during and/or after
+#     the contract term.
+# Content was rephrased for compliance with licensing restrictions.
+#
+# FROZEN: do not edit wording based on observed test AP/F1 or results. Any change
+# requires a new file + new hash + a DECISION_LOG entry. This file's SHA-256 and
+# the committing commit hash are recorded in EXPERIMENT_LOG and referenced in
+# every CUAD result.
+#
+# BGE query instruction: bge-*-v1.5 retrieval expects queries prefixed with the
+# official instruction below; passages (documents) are embedded with NO prefix.
+
+target: competitive_restriction
+dataset: cuad
+positive_kinds:
+  - "Non-Compete"
+  - "Exclusivity"
+  - "No-Solicit Of Customers"
+annotation_definition:
+  predicate: >
+    Does this contract passage restrict a party's competitive conduct — i.e. is
+    it a Non-Compete, an Exclusivity / exclusive-dealing commitment, or a
+    No-Solicit of Customers restriction, as CUAD defines those categories?
+  per_kind:
+    Non-Compete: >
+      Restricts a party's ability to compete with the counterparty, or to
+      operate in a certain geography, line of business, or technology sector.
+    Exclusivity: >
+      An exclusive-dealing commitment with the counterparty: e.g. procuring all
+      requirements of a technology/good/service from one party, or a prohibition
+      on licensing/selling to third parties or on collaborating with others,
+      during and/or after the term.
+    No-Solicit Of Customers: >
+      Restricts a party from contracting with or soliciting the counterparty's
+      customers or partners, during and/or after the contract term.
+  sources:
+    - "CUAD v1 (Hendrycks et al., 2021, arXiv:2103.06268), Atticus Project, CC BY 4.0"
+    - "LegalBench CUAD task descriptions (cuad_non-compete, cuad_exclusivity, cuad_no-solicit_of_customers)"
+
+bge_query_instruction: "Represent this sentence for searching relevant passages: "
+embed_documents_with_instruction: false   # passages embedded without a prefix
+
+paraphrases:
+  - id: q1_plain
+    text: >-
+      This contract clause restricts a party's competitive conduct: a
+      non-compete, an exclusive-dealing or exclusivity commitment, or a
+      restriction on soliciting the other party's customers.
+  - id: q2_scope
+    text: >-
+      A clause that limits competition — barring a party from competing with the
+      counterparty or operating in a given market or territory, requiring
+      exclusive dealing, or prohibiting solicitation of the counterparty's
+      customers or partners.
+  - id: q3_legal
+    text: >-
+      A restrictive covenant imposing a non-compete, an exclusivity or
+      requirements/exclusive-license commitment, or a no-solicitation-of-customers
+      obligation on a contracting party, during or after the term.
+
+notes: >
+  Three paraphrases are reported SEPARATELY as deterministic query variants
+  (PROTOCOL §6); they are NOT independent stochastic seeds or a random sample of
+  the query universe. Per PREREGISTRATION.md §5, H2 is tested per paraphrase and
+  passes on CUAD only if at least 2 of 3 pass; eligibility uses the median of
+  S2's F1_pi at budget 1000 across these 3 paraphrases.

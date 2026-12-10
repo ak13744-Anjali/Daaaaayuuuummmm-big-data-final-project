@@ -1,0 +1,46 @@
+# ============================================================
+# Minimal dependencies for Query-Guided Adaptive Sampling.
+# Pinned loosely to the versions verified present on the dev
+# machine (Python 3.13.7, macOS arm64, Apple M4). See
+# the lock file for the exact environment.
+#
+# Install:  pip install -r requirements.txt
+# ============================================================
+
+# --- Core scientific stack (already present on dev machine) ---
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5        # LogisticRegression, KMeans, metrics
+pandas>=2.2
+
+# --- Embeddings ---
+# sentence-transformers pulls torch + transformers; BGE-small-en-v1.5 runs
+# on CPU/MPS. Keep torch as the backend already installed (2.8.0).
+sentence-transformers>=3.0
+torch>=2.3
+transformers>=4.40
+
+# --- Datasets ---
+# NOTE (Step 1.5): datasets>=3 pulls huggingface-hub>=2.0, which BREAKS the
+# installed transformers 4.56.1 (needs huggingface-hub<1.0). Pin both.
+# Verified working set: datasets 2.21.0 + huggingface-hub 0.36.2 + transformers 4.56.1.
+datasets>=2.19,<3.0
+huggingface-hub>=0.34.0,<1.0
+
+# --- Nearest-neighbour search (query-guided + SEALS-style retrieval) ---
+# faiss-cpu is optional; sklearn NearestNeighbors is a fallback for Step 2.
+faiss-cpu>=1.8 ; platform_system != "Darwin" or platform_machine != "arm64"
+# NOTE: faiss-cpu wheels for macOS arm64 can lag; fallback = sklearn.
+
+# --- Config & reproducibility ---
+pyyaml>=6.0              # experiment config files
+python-dotenv>=1.0       # load .env (never commit secrets)
+
+# --- PDF text extraction (used in Step 1 for literature review) ---
+pypdf>=5.0
+
+# --- Testing ---
+pytest>=8.0
+
+# --- Plotting (figures for the paper) ---
+matplotlib>=3.8

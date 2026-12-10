@@ -1,0 +1,39 @@
+# Step 3A config — BGE S0 (random) + S1 (query top-K), Jigsaw `threat`.
+dataset:
+  name: jigsaw
+  source: hf                        # verified public mirror, pinned revision
+  target: threat
+  split_seed: 0
+  test_frac: 0.35                   # 65/35, NO val (PROTOCOL)
+  max_rows: null                    # FULL dataset
+  conflict_policy: drop_conflicts   # Step-3A policy (D-019)
+
+embedding:
+  model: BAAI/bge-small-en-v1.5
+  # revision pinned in code (BGEEmbedder.PINNED_REVISION = 5c38ec7c...)
+  max_length: 256
+  normalize: true
+  pooling: cls
+  batch_size: 64
+  cache_dir: .cache_embeddings
+
+query_config: configs/queries_jigsaw_threat.yaml
+
+proxy:
+  class_weight: balanced
+  C: 1.0
+  max_iter: 1000
+
+budgets: [100, 250, 500, 1000]
+seeds: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]   # 20 (S0 only)
+threshold: 0.5
+
+matched_composition:
+  enabled: true
+  n_draws: 200                      # target; driver benchmarks 20 first
+  benchmark_draws: 20
+  s1_diagnostics: true
+
+output_dir: results/step3a_jigsaw_threat
+figures_dir: figures/step3a
+oracle: "SIMULATED GOLD-LABEL ACQUISITION — NOT LLM LABELING"

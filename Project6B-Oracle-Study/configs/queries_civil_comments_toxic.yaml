@@ -1,0 +1,30 @@
+# FROZEN query predicates for Civil Comments toxicity (Step 3B).
+# Predicate: the comment is TOXIC, operationalised as Civil Comments
+# toxicity >= 0.5 (aggregate human annotator fraction). The paraphrases below
+# describe the SAME target concept (a rude, disrespectful, or unreasonable
+# comment likely to make someone leave a discussion — the Perspective/Civil
+# Comments toxicity definition). They do NOT redefine or broaden it.
+#
+# FROZEN: do not edit wording based on observed test AP. BGE query instruction
+# prefix applied to queries only; documents embedded without a prefix.
+
+target: toxicity_ge_0.5
+dataset: civil_comments
+annotation_definition: >
+  Civil Comments toxicity: a rude, disrespectful, or unreasonable comment that
+  is likely to make someone leave a discussion; binarised at toxicity >= 0.5.
+
+bge_query_instruction: "Represent this sentence for searching relevant passages: "
+embed_documents_with_instruction: false
+
+paraphrases:
+  - id: q1_plain
+    text: "This comment is toxic, rude, or disrespectful toward someone."
+  - id: q2_hostile
+    text: "A hateful, insulting, or abusive comment likely to make someone leave the discussion."
+  - id: q3_attack
+    text: "The comment attacks or demeans a person or group with hostile language."
+
+notes: >
+  Reported separately as deterministic query variants (PROTOCOL §6); not random
+  seeds, not a representative sample of the query universe.

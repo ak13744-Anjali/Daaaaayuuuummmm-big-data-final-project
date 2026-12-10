@@ -1,0 +1,174 @@
+{
+ "jigsaw": {
+  "split_fingerprint": "31b92dad9bc03e1d",
+  "source": "hf",
+  "source_ref": "tasksource/jigsaw_toxicity",
+  "hf_revision": "d72c9a21492fe5db98cebb029f4fb0ec20e78e30",
+  "dataset_manifest": {
+   "n_rows": 159307,
+   "ids_sha256": "7fedd3a688cb9b411fd98d965bde8b764e6e296ddca0acc3d24e3e182ea828f4",
+   "texts_sha256": "34c5714e0fb18a49fcbd5103293061015b032a3d242d1eb0447d414b85d3ff36",
+   "labels_sha256": "08deeb9bc86c95246f82bba13d3cb32903c4148a9ee4ac95e9a1ba73a79ca1dd",
+   "n_positive": 470
+  },
+  "distribution": {
+   "train": {
+    "n": 103550,
+    "n_positive": 306,
+    "n_negative": 103244,
+    "prevalence": 0.0029550941574118784
+   },
+   "test": {
+    "n": 55757,
+    "n_positive": 164,
+    "n_negative": 55593,
+    "prevalence": 0.002941334720304177
+   }
+  },
+  "test_label_fingerprint": {
+   "n_rows": 55757,
+   "ids_sha256": "077b304517b7909bc7a50041c2edf8719bdf22f35a237f01f1ad147af43a4c9e",
+   "texts_sha256": "a935adfb292987751e34327e24ba18ae871deab014eec1ad2b7637cf6f7b8b67",
+   "labels_sha256": "99846c8c990867d72f3e7ff03909fb25c9a710fd69624561d41faf9ab62d3462",
+   "n_positive": 164
+  },
+  "authoritative_summary": "results/step3b_study_jigsaw/summary.json"
+ },
+ "civil": {
+  "split_fingerprint": "3515bac8f86f2df1",
+  "source": "google/civil_comments",
+  "source_ref": null,
+  "hf_revision": "f2970eb3a55777454c94069077cc8d9b5866312d",
+  "dataset_manifest": {
+   "n_rows": 119445,
+   "ids_sha256": "6a8a37aef93c74f143b926ced20d16ce07f96fba3cfc4f7de8a928a047ec102b",
+   "texts_sha256": "a0168937ac0486b2c9b91875b51756af00901fc5b9911a78900db59a771d3fb5",
+   "labels_sha256": "59f0561ca08c623566c1b66c70a01cc386a45ac3b7789fc40d18348fe79728a7",
+   "n_positive": 9540
+  },
+  "distribution": {
+   "train": {
+    "n": 71653,
+    "n_positive": 215,
+    "n_negative": 71438,
+    "prevalence": 0.0030005722021408734
+   },
+   "test": {
+    "n": 41806,
+    "n_positive": 3339,
+    "n_negative": 38467,
+    "prevalence": 0.0798689183370808
+   }
+  },
+  "test_label_fingerprint": {
+   "n_rows": 41806,
+   "ids_sha256": "7097747a36c47fddcf6efcf0c31a5b2353bf89b2db385f00e77219bf21edfbc0",
+   "texts_sha256": "c4e006e212781b8a2325d2c3d769405a65f6f0774e3258fff0884bf874b130ce",
+   "labels_sha256": "e19eb3555a3faacd9a12d9ffe71020cabe1509e10ebe67cb455706e9de59dcb5",
+   "n_positive": 3339
+  },
+  "authoritative_summary": "results/step3b_study_civil/summary.json"
+ },
+ "20ng": {
+  "split_fingerprint": "5ad9f1d48fb10d0b",
+  "source": "sklearn.datasets.fetch_20newsgroups",
+  "source_ref": null,
+  "hf_revision": null,
+  "dataset_manifest": {
+   "n_rows": 18251,
+   "ids_sha256": "b2f246c7b72b463d1111c2cf8ef18bba715b5aa7c571fb20f0b762197ed60326",
+   "texts_sha256": "a4809c53093b24b968d7bd20051b103f20d24629a85b3911661dfeac13d3a3d5",
+   "labels_sha256": "d1dec5de57672f73979864e3d4a74f001023a9992aef9f7bb537f1daf7d31900",
+   "n_positive": 3832
+  },
+  "distribution": {
+   "train": {
+    "n": 9467,
+    "n_positive": 95,
+    "n_negative": 9372,
+    "prevalence": 0.010034857927537763
+   },
+   "test": {
+    "n": 6388,
+    "n_positive": 1341,
+    "n_negative": 5047,
+    "prevalence": 0.2099248591108328
+   }
+  },
+  "test_label_fingerprint": {
+   "n_rows": 6388,
+   "ids_sha256": "6d770b26064428c8988a743f81b2e3e1f609aee0d1fb2cb6c0866b380bc914bc",
+   "texts_sha256": "a77bdd0cbe8073706436fb3875bc10e8be7f8ced33ad31785a91401e3166b93d",
+   "labels_sha256": "69f068f71da8a4eaebab64215c374add564184ee23048a1f5dab5cf6fed873b8",
+   "n_positive": 1341
+  },
+  "authoritative_summary": "results/step3b_study_20ng/summary.json"
+ },
+ "civil_natural": {
+  "split_fingerprint": "0e8f2d13f0619138",
+  "hf_revision": "f2970eb3a55777454c94069077cc8d9b5866312d",
+  "dataset_manifest": {
+   "n_rows": 119445,
+   "ids_sha256": "6a8a37aef93c74f143b926ced20d16ce07f96fba3cfc4f7de8a928a047ec102b",
+   "texts_sha256": "a0168937ac0486b2c9b91875b51756af00901fc5b9911a78900db59a771d3fb5",
+   "labels_sha256": "59f0561ca08c623566c1b66c70a01cc386a45ac3b7789fc40d18348fe79728a7",
+   "n_positive": 9540
+  },
+  "distribution": {
+   "train": {
+    "n": 77639,
+    "n_positive": 6201,
+    "n_negative": 71438,
+    "prevalence": 0.07986965313824237
+   },
+   "test": {
+    "n": 41806,
+    "n_positive": 3339,
+    "n_negative": 38467,
+    "prevalence": 0.0798689183370808
+   }
+  },
+  "authoritative_summary": "results/chung_anchor_civil/summary.json"
+ },
+ "cuad": {
+  "split_fingerprint": "066416523bc1759f",
+  "dataset_manifest": {
+   "n_rows": 25098,
+   "ids_sha256": "3b9d6fa5268f6ae5889093afab1643d4611b336b4b9c9874c3abe78b5f441c9d",
+   "texts_sha256": "1b3b884a190d06ef932603e8fc88fffdfe96ac112456b369df80454b64b0942c",
+   "labels_sha256": "7931170e3536c4e8aa0e82505e6af05a0dcb6dae4550dbb43329dcd3baf5f8f7",
+   "n_positive": 602
+  },
+  "distribution": {
+   "train": {
+    "n": 17121,
+    "n_positive": 384,
+    "n_negative": 16737,
+    "prevalence": 0.022428596460487123
+   },
+   "test": {
+    "n": 7977,
+    "n_positive": 218,
+    "n_negative": 7759,
+    "prevalence": 0.02732856963770841
+   }
+  },
+  "test_label_fingerprint": {
+   "n_rows": 7977,
+   "ids_sha256": "ebbf48fea0c4cf9bd647f1cb295b21af9277325efac380d17e69fa992e11731b",
+   "texts_sha256": "2929030c80e60faa472a5f29073c5e9ed2327006df9b82dd212f5199ada44947",
+   "labels_sha256": "7ec048a18e43cbc17b9f70a62bdc9530ce59dae785e09ed42debd77558b91f3a",
+   "n_positive": 218
+  },
+  "pool_kind_counts": {
+   "Non-Compete": 153,
+   "Exclusivity": 227,
+   "No-Solicit Of Customers": 36
+  },
+  "authoritative_summary": "results/cuad_v2/summary.json",
+  "raw_file": "data/raw/cuad/CUAD_v1/CUAD_v1.json",
+  "raw_sha256": "ed0b77d85bdf4014d7495800e8e4a70565b48ee6f8a2e5dca9cf8655dbf10eae",
+  "zip_url": "https://zenodo.org/records/4595826/files/CUAD_v1.zip",
+  "zip_sha256": "88b694d99007d39777fa44cd72daf8297773d285dc3eab0091ba32078888d18e"
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "dataset": "jigsaw",
+  "threshold": 0.99,
+  "n_test": 55757,
+  "n_near_dup": 716,
+  "near_dup_fraction": 0.012841436949620675,
+  "near_dup_positive_prevalence": 0.0013966480446927375,
+  "test_positive_prevalence": 0.002941334720304177,
+  "s2q3_ap_full_test": 0.42259995772506814,
+  "s2q3_ap_excluding_near_dups": 0.4260391615618231
+}
