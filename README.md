@@ -15,6 +15,21 @@ over 5 paired seeds. Student: logistic regression (balanced class weights) on fr
 Teachers: Gemini 3.5 Flash-Lite (main run) and Inkling Small (full rerun); a pilot also compares Nemotron 3 Ultra.
 Total spend: $25.61.
 
+Both of our studies share the same setup (embed each row with bge-small, train a logistic-regression proxy
+on a small labelled sample, grade it against gold labels on a held-out test set) but fork on where the labels come
+from:
+
+- **[Track A](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/Track-A)** (this README):
+  labels from a real LLM teacher (Gemini 3.5 Flash-Lite, repeated with Inkling Small). Searching samplers find 4–13×
+  more true positives than random and improve F1, but no sampler wins everywhere.
+- **[Track B](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/track-b/Project6B-Oracle-Study)**:
+  labels from the datasets' human gold annotations, so sampling is tested without teacher errors. Greedy relevance
+  feedback triples random sampling's average precision on Jigsaw threat; added exploration or a cluster bandit did
+  not reliably improve on it.
+
+Both tracks show that spending labels where positives are likely matters most when positives are rare. Their
+protocols differ, so compare them qualitatively, not number for number.
+
 ## Repository layout
 
 ```
@@ -45,9 +60,14 @@ Total spend: $25.61.
 │   ├── README.md                   every Cell 1 output, its size, and why it is not in git
 │   ├── cuad_clause.json            the CUAD clause used (Non-Compete) and its definition
 │   └── embeddings/scifact/         earlier embeddings (pre-restart); not used by the results
-├── pipeline/, docs/PIPELINE.md     earlier pipeline design; not used by the results
-├── pyproject.toml, uv.lock     packages and locked versions (see "Installation and setup")
-├── LICENSE                     MIT
+├── docs/
+│   ├── ARCHITECTURE.md             how the study code fits together
+│   ├── EXTENDING.md                how to add a sampler, predicate or teacher
+│   └── PIPELINE.md                 earlier pipeline design; not used by the results
+├── pipeline/                       earlier pipeline package and tests; not used by the results
+├── CONTRIBUTING.md                 setup, rules for results and secrets, pull requests
+├── pyproject.toml, uv.lock         packages and locked versions (see "Installation and setup")
+├── LICENSE                         MIT
 └── .gitignore
 ```
 
@@ -86,7 +106,7 @@ packages.
 Put `uv run` in front of any command to run it with the project's Python and packages:
 
 | To... | Run |
-|---|---|
+| --- | --- |
 | Open the notebooks and explore `results/` | `uv run jupyter lab` |
 | Run the pipeline tests | `uv run pytest` |
 | Run the synthetic smoke test (no API key, ~25 s) | `cd pipeline && uv run python -m tests.run_smoke` |
@@ -122,7 +142,7 @@ Everything in `results/` was produced by **one notebook, `notebooks/project6_stu
 Google Colab (outputs are saved in the notebook). Data lives in a Google Drive folder `MyDrive/p6/`.
 
 | Cell | What it does | Runtime | Cost | Writes (Drive `p6/`) | In this repo |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 1 | Downloads Jigsaw, Civil Comments, CUAD, SciFact from Hugging Face; builds the 5 predicate tables; embeds them with bge-small (fp16, T4 GPU) | 30–60 min | $0 | `data/*.parquet`, `data/*.npy`, `data/scifact_cluster.npy`, `data/cuad_clause.json` | `data/cuad_clause.json` (the rest is too large, see `data/README.md`) |
 | 2 | Study code: splits, teacher + label cache, samplers, loop, evaluation (definitions only) | 1 s | $0 | | |
 | 3 | Teacher pilot on the eval sets (kappa, precision at prevalence, projected cost) | ~5 min | $0.36 | `labels.sqlite`, `results/pilot.csv` | `results/gemini_teacher/pilot.csv` |
