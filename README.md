@@ -34,7 +34,7 @@ protocols differ, so compare them qualitatively, not number for number.
 
 The code and results live on two branches, one per track.
 
-### [`Track-A`](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/Track-A): real LLM teacher
+### [Track A](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/Track-A):
 
 ```
 .
@@ -60,7 +60,7 @@ The code and results live on two branches, one per track.
 └── pyproject.toml, uv.lock         dependencies (see "Installation and setup")
 ```
 
-### [`track-b`](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/track-b/Project6B-Oracle-Study): gold-label oracle
+### [Track B](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/track-b/Project6B-Oracle-Study):
 
 Everything is in `Project6B-Oracle-Study/`, which has its own README and `REPRODUCE.md`.
 
