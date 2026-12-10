@@ -19,7 +19,7 @@ Both of our studies share the same setup (embed each row with bge-small, train a
 on a small labelled sample, grade it against gold labels on a held-out test set) but fork on where the labels come
 from:
 
-- **[Track A](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/Track-A)** (this README):
+- **[Track A](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/Track-A)**:
   labels from a real LLM teacher (Gemini 3.5 Flash-Lite, repeated with Inkling Small). Searching samplers find 4–13×
   more true positives than random and improve F1, but no sampler wins everywhere.
 - **[Track B](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/track-b/Project6B-Oracle-Study)**:
