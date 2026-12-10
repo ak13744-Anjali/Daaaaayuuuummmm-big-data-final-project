@@ -19,7 +19,7 @@ Both of our studies share the same setup (embed each row with bge-small, train a
 on a small labelled sample, grade it against gold labels on a held-out test set) but fork on where the labels come
 from:
 
-- **[Track A](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/Track-A)**:
+- **[Track A](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/Track-A)** (this README):
   labels from a real LLM teacher (Gemini 3.5 Flash-Lite, repeated with Inkling Small). Searching samplers find 4–13×
   more true positives than random and improve F1, but no sampler wins everywhere.
 - **[Track B](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/track-b/Project6B-Oracle-Study)**:
@@ -32,43 +32,52 @@ protocols differ, so compare them qualitatively, not number for number.
 
 ## Repository layout
 
+The code and results live on two branches, one per track.
+
+### [`Track-A`](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/Track-A): real LLM teacher
+
 ```
 .
 ├── notebooks/
-│   ├── project6_study.ipynb        THE STUDY: cells 1–9 below, with their printed outputs
+│   ├── project6_study.ipynb        THE STUDY: cells 1–9, with their printed outputs
 │   ├── embeddings/                 earlier embedding notebooks; not used by the results
 │   └── run_pipeline_colab.ipynb    launcher for the earlier pipeline/ design; not used by the results
 ├── results/
-│   ├── gemini_teacher/             = Drive p6/results/   (Cells 3–7)
+│   ├── gemini_teacher/             main run (Cells 3–7)
 │   │   ├── results.csv             raw: 340 rows (85 trajectories × 4 budgets)
 │   │   ├── pilot.csv, gold_ceiling.csv
 │   │   ├── tables/                 summary.csv, paired_vs_random.csv, teacher_pilot.csv, gold_ceiling.csv
-│   │   ├── figures/                per predicate: f1, ap, positives_found, precision_recall, f1_vs_random;
-│   │   │                           overview: f1/ap at 2,000, gate pass rate, selection time
-│   │   ├── yield_check/            Cell 6: results_lts_yield.csv (80 rows), summary_at_2000.csv, paired_wins.csv
-│   │   └── teacher_compare/        Cell 7: teacher_compare.csv
-│   │   (summary.csv and paired_vs_random.csv at this level are older copies; use tables/)
-│   ├── inkling_teacher/            = Drive p6/results_inkling/   (Cells 8–9)
-│   │   ├── results.csv             raw: 420 rows (105 trajectories × 4 budgets)
-│   │   ├── pilot.csv, gold_ceiling.csv
-│   │   └── compare_vs_gemini/      summary_at_2000.csv, inkling_minus_gemini.csv, best_arm_by_ap.csv
-│   └── label_cache/
-│       ├── labels.sqlite           Gemini label cache + spend ledger (main run, pilot, yield check)
-│       ├── labels_inkling.sqlite   Inkling label cache + spend ledger (rerun)
-│       └── teacher_compare.sqlite  Inkling + Nemotron answers on the pilot rows (Cell 7)
+│   │   ├── figures/                per predicate and overview plots
+│   │   ├── yield_check/            Cell 6: LTS with the yield reward
+│   │   └── teacher_compare/        Cell 7: Inkling and Nemotron vs Gemini on the pilot rows
+│   ├── inkling_teacher/            full rerun with Inkling Small (Cells 8–9)
+│   └── label_cache/                every teacher answer + spend ledger (labels.sqlite, labels_inkling.sqlite,
+│                                   teacher_compare.sqlite); a rerun with these costs nothing
 ├── data/
 │   ├── README.md                   every Cell 1 output, its size, and why it is not in git
-│   ├── cuad_clause.json            the CUAD clause used (Non-Compete) and its definition
-│   └── embeddings/scifact/         earlier embeddings (pre-restart); not used by the results
-├── docs/
-│   ├── ARCHITECTURE.md             how the study code fits together
-│   ├── EXTENDING.md                how to add a sampler, predicate or teacher
-│   └── PIPELINE.md                 earlier pipeline design; not used by the results
-├── pipeline/                       earlier pipeline package and tests; not used by the results
-├── CONTRIBUTING.md                 setup, rules for results and secrets, pull requests
-├── pyproject.toml, uv.lock         packages and locked versions (see "Installation and setup")
-├── LICENSE                         MIT
-└── .gitignore
+│   └── cuad_clause.json            the CUAD clause used (Non-Compete) and its definition
+├── pipeline/, docs/PIPELINE.md     earlier pipeline design and tests; not used by the results
+└── pyproject.toml, uv.lock         dependencies (see "Installation and setup")
+```
+
+### [`track-b`](https://github.com/ak13744-Anjali/Daaaaayuuuummmm-big-data-final-project/tree/track-b/Project6B-Oracle-Study): gold-label oracle
+
+Everything is in `Project6B-Oracle-Study/`, which has its own README and `REPRODUCE.md`.
+
+```
+Project6B-Oracle-Study/
+├── src/                            data loaders, samplers (S0–S3, FAST-LTS), proxy, metrics, bootstrap
+├── scripts/                        experiment entry points, repro.py, figure and table generators
+├── configs/                        query paraphrases and run configurations
+├── tests/                          offline tests
+├── results/                        saved results per study (Jigsaw, Civil, 20NG, CUAD, diagnostics)
+├── figures/                        plots generated from the saved results
+├── analysis/                       S2 vs full-pool check; data and script for the paper's summary figures
+├── repro/                          claim index, input checksums, run driver, cache manifest
+├── docs/                           protocol, pre-registration, results package, reproducibility guide
+├── MANIFEST.sha256                 checksums of the released files
+├── pyproject.toml, uv.lock         dependencies for uv (see "Installation and setup")
+└── requirements.txt, requirements.lock.txt   the same environment for pip
 ```
 
 ## Installation and setup
@@ -89,41 +98,51 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-### 2. Set up the project
+### 2. Set up a track
 
-From the repo folder:
+Each track is its own uv project. Switch to its branch and run `uv sync` in its folder:
 
 ```bash
+# Track A: Python 3.12 (the version Colab uses), from the repo folder
+git switch Track-A
+uv sync
+
+# Track B: Python 3.13.7 (the exact environment its results were verified in)
+git switch track-b
+cd Project6B-Oracle-Study
 uv sync
 ```
 
-This downloads Python 3.12 (the version Colab uses) and installs everything the notebooks need: pandas,
-scikit-learn, matplotlib, the Gemini and OpenAI clients, and Jupyter. Run it again whenever someone changes the
-packages.
+`uv sync` downloads the right Python and installs every package at the version in `uv.lock`. Run it again whenever
+someone changes the packages.
 
 ### 3. Use it
 
 Put `uv run` in front of any command to run it with the project's Python and packages:
 
-| To... | Run |
-| --- | --- |
-| Open the notebooks and explore `results/` | `uv run jupyter lab` |
-| Run the pipeline tests | `uv run pytest` |
-| Run the synthetic smoke test (no API key, ~25 s) | `cd pipeline && uv run python -m tests.run_smoke` |
+| Track | To... | Run |
+| --- | --- | --- |
+| A | Open the notebooks and explore `results/` | `uv run jupyter lab` |
+| A | Run the pipeline tests | `uv run pytest` |
+| A | Run the synthetic smoke test (no API key, ~25 s) | `cd pipeline && uv run python -m tests.run_smoke` |
+| B | Check the saved results against the paper's claims | `uv run python scripts/repro.py claims` |
+| B | Run the offline tests (~1–5 min) | `uv run python -m pytest tests -q` |
 
-The study notebook reads its data from Google Drive, so the full study (Cells 1–9) only runs in Colab.
-Locally you can read the notebook and its outputs, load the CSVs in `results/`, and run the tests.
+Track A's study notebook reads its data from Google Drive, so the full study (Cells 1–9) only runs in Colab. Locally
+you can read the notebook and its outputs, load the CSVs in `results/`, and run the tests. For Track B, first run
+`export TOKENIZERS_PARALLELISM=false HF_HOME="$PWD/.hf_home"`; its `REPRODUCE.md` has every check and how to
+regenerate the results.
 
 ### Adding a package
 
 ```bash
 uv add seaborn                   # add a package to the project
-uv add --group notebooks seaborn # or only for notebook use
+uv add --group notebooks seaborn # Track A: only for notebook use
 ```
 
 Commit the updated `pyproject.toml` and `uv.lock` so the rest of the team gets it on their next `uv sync`.
 
-### Optional: embedding notebooks
+### Optional: Track A embedding notebooks
 
 The notebooks in `notebooks/embeddings/` need PyTorch and FlagEmbedding (large downloads, GPU recommended):
 
@@ -133,7 +152,7 @@ uv sync --group embeddings
 
 ### On Colab
 
-Don't run `uv sync` on Colab. Colab already has most packages installed (including a GPU build of PyTorch), and the
+Track A runs on Colab without uv: don't run `uv sync` there. Colab already has most packages installed (including a GPU build of PyTorch), and the
 notebook installs the few that are missing with `!uv pip install --system ...`. Just open the notebook and run it.
 
 ## How the results were produced
